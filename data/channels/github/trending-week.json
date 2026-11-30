@@ -1,323 +1,179 @@
 {
-  "week_start": "2026-11-23",
+  "week_start": "2026-11-30",
   "repos": {
     "firecrawl/firecrawl": {
       "best_rank": 1,
-      "appearances": 7,
-      "total_today_stars": 6550,
+      "appearances": 1,
+      "total_today_stars": 655,
       "language": "TypeScript",
       "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/135057108?v=4",
       "html_url": "https://github.com/firecrawl/firecrawl"
     },
-    "XiaoYouChR/Ghost-Downloader-3": {
-      "best_rank": 1,
-      "appearances": 7,
-      "total_today_stars": 6210,
-      "language": "Python",
-      "description": "The only downloader you need. 下载器的集大成者。",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/87308195?v=4",
-      "html_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
-    },
     "HKUDS/CLI-Anything": {
       "best_rank": 2,
-      "appearances": 7,
-      "total_today_stars": 5642,
+      "appearances": 1,
+      "total_today_stars": 622,
       "language": "Python",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
       "html_url": "https://github.com/HKUDS/CLI-Anything"
     },
-    "mvanhorn/last30days-skill": {
+    "XiaoYouChR/Ghost-Downloader-3": {
+      "best_rank": 3,
+      "appearances": 1,
+      "total_today_stars": 614,
+      "language": "Python",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/87308195?v=4",
+      "html_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+    },
+    "zhouxiaoka/autoclip": {
       "best_rank": 4,
-      "appearances": 7,
-      "total_today_stars": 5060,
+      "appearances": 1,
+      "total_today_stars": 557,
+      "language": "Python",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/78066887?v=4",
+      "html_url": "https://github.com/zhouxiaoka/autoclip"
+    },
+    "mvanhorn/last30days-skill": {
+      "best_rank": 5,
+      "appearances": 1,
+      "total_today_stars": 552,
       "language": "Python",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "owner_avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
       "html_url": "https://github.com/mvanhorn/last30days-skill"
     },
-    "zhouxiaoka/autoclip": {
-      "best_rank": 3,
-      "appearances": 7,
-      "total_today_stars": 5413,
-      "language": "Python",
-      "description": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/78066887?v=4",
-      "html_url": "https://github.com/zhouxiaoka/autoclip"
-    },
-    "google-labs-code/stitch-skills": {
-      "best_rank": 6,
-      "appearances": 7,
-      "total_today_stars": 2587,
-      "language": "TypeScript",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/161364575?v=4",
-      "html_url": "https://github.com/google-labs-code/stitch-skills"
-    },
     "jingyaogong/minimind": {
-      "best_rank": 4,
-      "appearances": 7,
-      "total_today_stars": 4611,
+      "best_rank": 6,
+      "appearances": 1,
+      "total_today_stars": 353,
       "language": "Python",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/62287848?v=4",
       "html_url": "https://github.com/jingyaogong/minimind"
     },
-    "microsoft/markitdown": {
-      "best_rank": 8,
-      "appearances": 7,
-      "total_today_stars": 1578,
-      "language": "Python",
-      "description": "Python tool for converting files and office documents to Markdown.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-      "html_url": "https://github.com/microsoft/markitdown"
+    "google-labs-code/stitch-skills": {
+      "best_rank": 7,
+      "appearances": 1,
+      "total_today_stars": 332,
+      "language": "TypeScript",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/161364575?v=4",
+      "html_url": "https://github.com/google-labs-code/stitch-skills"
     },
     "Tracer-Cloud/opensre": {
-      "best_rank": 7,
-      "appearances": 7,
-      "total_today_stars": 2508,
+      "best_rank": 8,
+      "appearances": 1,
+      "total_today_stars": 309,
       "language": "Python",
       "description": "The open-source agent for CI/CD reliability.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/196393879?v=4",
       "html_url": "https://github.com/Tracer-Cloud/opensre"
     },
-    "cursor/plugins": {
-      "best_rank": 7,
-      "appearances": 7,
-      "total_today_stars": 2195,
-      "language": "TypeScript",
-      "description": "Cursor plugin specification and official plugins",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/126759922?v=4",
-      "html_url": "https://github.com/cursor/plugins"
-    },
-    "google-research/paper-orchestra": {
-      "best_rank": 11,
-      "appearances": 7,
-      "total_today_stars": 1141,
-      "language": "Python",
-      "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/43830688?v=4",
-      "html_url": "https://github.com/google-research/paper-orchestra"
-    },
-    "FlashML-org/FreeVideo": {
-      "best_rank": 10,
-      "appearances": 6,
-      "total_today_stars": 1089,
-      "language": "Python",
-      "description": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/286493426?v=4",
-      "html_url": "https://github.com/FlashML-org/FreeVideo"
-    },
-    "nginx/nginx": {
-      "best_rank": 13,
-      "appearances": 7,
-      "total_today_stars": 1102,
-      "language": "C",
-      "description": "The official NGINX Open Source repository.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/1412239?v=4",
-      "html_url": "https://github.com/nginx/nginx"
-    },
-    "earendil-works/pi": {
-      "best_rank": 11,
-      "appearances": 7,
-      "total_today_stars": 1410,
-      "language": "TypeScript",
-      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/207902832?v=4",
-      "html_url": "https://github.com/earendil-works/pi"
-    },
-    "openvinotoolkit/openvino": {
-      "best_rank": 12,
-      "appearances": 7,
-      "total_today_stars": 1158,
-      "language": "C++",
-      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/55443902?v=4",
-      "html_url": "https://github.com/openvinotoolkit/openvino"
-    },
-    "Tencent/LoopForge": {
-      "best_rank": 14,
-      "appearances": 6,
-      "total_today_stars": 829,
-      "language": "Go",
-      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/18461506?v=4",
-      "html_url": "https://github.com/Tencent/LoopForge"
-    },
-    "jquery/jquery": {
-      "best_rank": 17,
-      "appearances": 1,
-      "total_today_stars": 141,
-      "language": "JavaScript",
-      "description": "jQuery JavaScript Library",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/70142?v=4",
-      "html_url": "https://github.com/jquery/jquery"
-    },
-    "p-e-w/heretic": {
-      "best_rank": 11,
-      "appearances": 7,
-      "total_today_stars": 1226,
-      "language": "Python",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
-      "html_url": "https://github.com/p-e-w/heretic"
-    },
-    "appwrite/appwrite": {
-      "best_rank": 19,
-      "appearances": 1,
-      "total_today_stars": 121,
-      "language": "TypeScript",
-      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/25003669?v=4",
-      "html_url": "https://github.com/appwrite/appwrite"
-    },
-    "multica-ai/multica": {
-      "best_rank": 9,
-      "appearances": 7,
-      "total_today_stars": 1313,
-      "language": "Go",
-      "description": "Make humans and AI agents work as one team — open-source and self-hostable.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/254743058?v=4",
-      "html_url": "https://github.com/multica-ai/multica"
-    },
-    "Imbad0202/academic-research-skills": {
-      "best_rank": 16,
-      "appearances": 7,
-      "total_today_stars": 984,
-      "language": "Python",
-      "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/132531341?v=4",
-      "html_url": "https://github.com/Imbad0202/academic-research-skills"
-    },
     "github/spec-kit": {
-      "best_rank": 4,
-      "appearances": 7,
-      "total_today_stars": 1785,
+      "best_rank": 9,
+      "appearances": 1,
+      "total_today_stars": 284,
       "language": "Python",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
       "owner_avatar": "https://avatars.githubusercontent.com/u/9919?v=4",
       "html_url": "https://github.com/github/spec-kit"
     },
-    "colbymchenry/codegraph": {
-      "best_rank": 15,
-      "appearances": 7,
-      "total_today_stars": 808,
-      "language": "TypeScript",
-      "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/18431132?v=4",
-      "html_url": "https://github.com/colbymchenry/codegraph"
-    },
-    "datazip-inc/olake-go": {
-      "best_rank": 24,
+    "p-e-w/heretic": {
+      "best_rank": 10,
       "appearances": 1,
-      "total_today_stars": 85,
-      "language": "Go",
-      "description": "OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/141394827?v=4",
-      "html_url": "https://github.com/datazip-inc/olake-go"
+      "total_today_stars": 265,
+      "language": "Python",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
+      "html_url": "https://github.com/p-e-w/heretic"
     },
-    "vercel-labs/agent-skills": {
-      "best_rank": 25,
+    "earendil-works/pi": {
+      "best_rank": 11,
       "appearances": 1,
-      "total_today_stars": 80,
-      "language": "JavaScript",
-      "description": "Vercel's official collection of agent skills",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/108547162?v=4",
-      "html_url": "https://github.com/vercel-labs/agent-skills"
-    },
-    "Fission-AI/OpenSpec": {
-      "best_rank": 21,
-      "appearances": 2,
-      "total_today_stars": 202,
+      "total_today_stars": 192,
       "language": "TypeScript",
-      "description": "Spec-driven development (SDD) for AI coding assistants.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/203414896?v=4",
-      "html_url": "https://github.com/Fission-AI/OpenSpec"
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/207902832?v=4",
+      "html_url": "https://github.com/earendil-works/pi"
     },
-    "t8y2/dbx": {
-      "best_rank": 16,
-      "appearances": 5,
-      "total_today_stars": 579,
-      "language": "Rust",
-      "description": "25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/77960507?v=4",
-      "html_url": "https://github.com/t8y2/dbx"
+    "cursor/plugins": {
+      "best_rank": 12,
+      "appearances": 1,
+      "total_today_stars": 175,
+      "language": "TypeScript",
+      "description": "Cursor plugin specification and official plugins",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/126759922?v=4",
+      "html_url": "https://github.com/cursor/plugins"
     },
     "phone-harness/phone-harness": {
       "best_rank": 13,
-      "appearances": 6,
-      "total_today_stars": 782,
+      "appearances": 1,
+      "total_today_stars": 140,
       "language": "Python",
       "description": "let your agent control your phone",
       "owner_avatar": "https://avatars.githubusercontent.com/u/325502100?v=4",
       "html_url": "https://github.com/phone-harness/phone-harness"
     },
-    "agentscope-ai/agentscope": {
-      "best_rank": 25,
-      "appearances": 2,
-      "total_today_stars": 167,
+    "microsoft/markitdown": {
+      "best_rank": 14,
+      "appearances": 1,
+      "total_today_stars": 132,
       "language": "Python",
-      "description": "Build and run agents you can see, understand and trust.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/211762292?v=4",
-      "html_url": "https://github.com/agentscope-ai/agentscope"
+      "description": "Python tool for converting files and office documents to Markdown.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
+      "html_url": "https://github.com/microsoft/markitdown"
     },
-    "qqxpee/antigravity2-cn": {
-      "best_rank": 11,
+    "google-research/paper-orchestra": {
+      "best_rank": 15,
       "appearances": 1,
-      "total_today_stars": 219,
-      "language": "JavaScript",
-      "description": "🚀 Antigravity 2.0 Chinese Localization Suite & Injector. 专为 2.0 新版 Electron 架构量身定制的零依赖中文汉化包。基于 ASAR 物理层动态包注入机制，完美汉化界面、系统菜单、任务栏托盘及设置面板，支持一键极速安装与无痕还原。",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/32694477?v=4",
-      "html_url": "https://github.com/qqxpee/antigravity2-cn"
-    },
-    "vxcontrol/pentagi": {
-      "best_rank": 25,
-      "appearances": 1,
-      "total_today_stars": 81,
-      "language": "Go",
-      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/39194251?v=4",
-      "html_url": "https://github.com/vxcontrol/pentagi"
-    },
-    "superdesigndev/treg": {
-      "best_rank": 7,
-      "appearances": 3,
-      "total_today_stars": 922,
+      "total_today_stars": 107,
       "language": "Python",
-      "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/217153862?v=4",
-      "html_url": "https://github.com/superdesigndev/treg"
+      "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/43830688?v=4",
+      "html_url": "https://github.com/google-research/paper-orchestra"
     },
-    "getarcaneapp/arcane": {
-      "best_rank": 25,
+    "colbymchenry/codegraph": {
+      "best_rank": 16,
       "appearances": 1,
-      "total_today_stars": 95,
-      "language": "Go",
-      "description": "Modern Docker Management, Designed for Everyone",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
-      "html_url": "https://github.com/getarcaneapp/arcane"
+      "total_today_stars": 104,
+      "language": "TypeScript",
+      "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/18431132?v=4",
+      "html_url": "https://github.com/colbymchenry/codegraph"
+    },
+    "openvinotoolkit/openvino": {
+      "best_rank": 17,
+      "appearances": 1,
+      "total_today_stars": 101,
+      "language": "C++",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/55443902?v=4",
+      "html_url": "https://github.com/openvinotoolkit/openvino"
     },
     "NYLLON-SOFTWARE/SignuDoc": {
-      "best_rank": 8,
-      "appearances": 2,
-      "total_today_stars": 512,
+      "best_rank": 18,
+      "appearances": 1,
+      "total_today_stars": 98,
       "language": "TypeScript",
       "description": "Open-source document signature platform. Not affiliated with DocuSign. ",
       "owner_avatar": "https://avatars.githubusercontent.com/u/244198923?v=4",
       "html_url": "https://github.com/NYLLON-SOFTWARE/SignuDoc"
     },
-    "agent-substrate/substrate": {
-      "best_rank": 22,
+    "multica-ai/multica": {
+      "best_rank": 19,
       "appearances": 1,
-      "total_today_stars": 119,
+      "total_today_stars": 98,
       "language": "Go",
-      "description": "Agent Substrate: the core system",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/280516639?v=4",
-      "html_url": "https://github.com/agent-substrate/substrate"
+      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/254743058?v=4",
+      "html_url": "https://github.com/multica-ai/multica"
     },
     "malisper/pgrust": {
-      "best_rank": 22,
+      "best_rank": 20,
       "appearances": 1,
       "total_today_stars": 98,
       "language": "Rust",
@@ -325,10 +181,46 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/6210567?v=4",
       "html_url": "https://github.com/malisper/pgrust"
     },
-    "tianma-if/edgeever": {
+    "nginx/nginx": {
+      "best_rank": 21,
+      "appearances": 1,
+      "total_today_stars": 94,
+      "language": "C",
+      "description": "The official NGINX Open Source repository.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1412239?v=4",
+      "html_url": "https://github.com/nginx/nginx"
+    },
+    "FlashML-org/FreeVideo": {
+      "best_rank": 22,
+      "appearances": 1,
+      "total_today_stars": 94,
+      "language": "Python",
+      "description": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/286493426?v=4",
+      "html_url": "https://github.com/FlashML-org/FreeVideo"
+    },
+    "Imbad0202/academic-research-skills": {
+      "best_rank": 23,
+      "appearances": 1,
+      "total_today_stars": 84,
+      "language": "Python",
+      "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/132531341?v=4",
+      "html_url": "https://github.com/Imbad0202/academic-research-skills"
+    },
+    "vercel-labs/agent-skills": {
       "best_rank": 24,
       "appearances": 1,
-      "total_today_stars": 89,
+      "total_today_stars": 70,
+      "language": "JavaScript",
+      "description": "Vercel's official collection of agent skills",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/108547162?v=4",
+      "html_url": "https://github.com/vercel-labs/agent-skills"
+    },
+    "tianma-if/edgeever": {
+      "best_rank": 25,
+      "appearances": 1,
+      "total_today_stars": 68,
       "language": "TypeScript",
       "description": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/5895871?v=4",
