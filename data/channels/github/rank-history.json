@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-10-31": {
-      "pbakaus/impeccable": 1,
-      "HKUDS/DeepTutor": 2,
-      "togg53192-cmd/jailbreaks": 3,
-      "Renhuai123/ziwei-doushu": 4,
-      "Orkas-AI/Orkas": 5,
-      "pingdotgg/t3code": 6,
-      "JetBrains/thinkrail": 7,
-      "CopilotKit/OpenBot": 8,
-      "lightpanda-io/browser": 9,
-      "nightly-labs/openbot": 10,
-      "hmjz100/LinkSwift": 11,
-      "vectorize-io/hindsight": 12,
-      "anthropics/skills": 13,
-      "addyosmani/agent-skills": 14,
-      "MemPalace/mempalace": 15,
-      "KeygraphHQ/shannon": 16,
-      "ruvnet/RuView": 17,
-      "alibaba/open-code-review": 18,
-      "n8n-io/n8n": 19,
-      "multica-ai/multica": 20,
-      "daeuniverse/honk": 21,
-      "AdguardTeam/AdGuardHome": 22,
-      "infiniflow/ragflow": 23,
-      "lfnovo/open-notebook": 24,
-      "Crosstalk-Solutions/project-nomad": 25
-    },
     "2026-11-01": {
       "pbakaus/impeccable": 1,
       "pingdotgg/t3code": 2,
@@ -836,6 +809,33 @@
       "Imbad0202/academic-research-skills": 23,
       "vercel-labs/agent-skills": 24,
       "tianma-if/edgeever": 25
+    },
+    "2026-12-01": {
+      "XiaoYouChR/Ghost-Downloader-3": 1,
+      "firecrawl/firecrawl": 2,
+      "zhouxiaoka/autoclip": 3,
+      "mvanhorn/last30days-skill": 4,
+      "jingyaogong/minimind": 5,
+      "HKUDS/CLI-Anything": 6,
+      "google-labs-code/stitch-skills": 7,
+      "Tracer-Cloud/opensre": 8,
+      "github/spec-kit": 9,
+      "cursor/plugins": 10,
+      "earendil-works/pi": 11,
+      "FlashML-org/FreeVideo": 12,
+      "openvinotoolkit/openvino": 13,
+      "p-e-w/heretic": 14,
+      "microsoft/markitdown": 15,
+      "multica-ai/multica": 16,
+      "nginx/nginx": 17,
+      "t8y2/dbx": 18,
+      "Imbad0202/academic-research-skills": 19,
+      "Tencent/LoopForge": 20,
+      "google-research/paper-orchestra": 21,
+      "colbymchenry/codegraph": 22,
+      "Fission-AI/OpenSpec": 23,
+      "phone-harness/phone-harness": 24,
+      "vercel-labs/agent-skills": 25
     }
   }
 }
