@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-01": {
-      "pbakaus/impeccable": 1,
-      "pingdotgg/t3code": 2,
-      "Renhuai123/ziwei-doushu": 3,
-      "Orkas-AI/Orkas": 4,
-      "HKUDS/DeepTutor": 5,
-      "lightpanda-io/browser": 6,
-      "anthropics/skills": 7,
-      "openai/codex": 8,
-      "stablyai/orca": 9,
-      "Graphify-Labs/graphify": 10,
-      "CopilotKit/OpenBot": 11,
-      "tashfeenahmed/freellmapi": 12,
-      "paperclipai/paperclip": 13,
-      "bilawalsidhu/gods-eye-view": 14,
-      "superdesigndev/treg": 15,
-      "herdrdev/herdr": 16,
-      "addyosmani/agent-skills": 17,
-      "Nasiko-Labs/nasiko": 18,
-      "github/spec-kit": 19,
-      "The-PR-Agent/pr-agent": 20,
-      "THU-MAIC/OpenMAIC": 21,
-      "daeuniverse/honk": 22,
-      "Billionmail/BillionMail": 23,
-      "Crosstalk-Solutions/project-nomad": 24,
-      "Tencent/WeKnora": 25
-    },
     "2026-11-02": {
       "pingdotgg/t3code": 1,
       "ifixai-ai/iFixAi": 2,
@@ -836,6 +809,33 @@
       "Fission-AI/OpenSpec": 23,
       "phone-harness/phone-harness": 24,
       "vercel-labs/agent-skills": 25
+    },
+    "2026-12-02": {
+      "firecrawl/firecrawl": 1,
+      "zhouxiaoka/autoclip": 2,
+      "XiaoYouChR/Ghost-Downloader-3": 3,
+      "mvanhorn/last30days-skill": 4,
+      "HKUDS/CLI-Anything": 5,
+      "jingyaogong/minimind": 6,
+      "p-e-w/heretic": 7,
+      "google-labs-code/stitch-skills": 8,
+      "Tracer-Cloud/opensre": 9,
+      "cursor/plugins": 10,
+      "earendil-works/pi": 11,
+      "microsoft/markitdown": 12,
+      "github/spec-kit": 13,
+      "multica-ai/multica": 14,
+      "Tencent/LoopForge": 15,
+      "openvinotoolkit/openvino": 16,
+      "Imbad0202/academic-research-skills": 17,
+      "vxcontrol/pentagi": 18,
+      "nginx/nginx": 19,
+      "t8y2/dbx": 20,
+      "Fission-AI/OpenSpec": 21,
+      "colbymchenry/codegraph": 22,
+      "FlashML-org/FreeVideo": 23,
+      "vercel-labs/agent-skills": 24,
+      "google-research/paper-orchestra": 25
     }
   }
 }
