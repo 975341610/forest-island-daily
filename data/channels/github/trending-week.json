@@ -3,8 +3,8 @@
   "repos": {
     "firecrawl/firecrawl": {
       "best_rank": 1,
-      "appearances": 3,
-      "total_today_stars": 2311,
+      "appearances": 4,
+      "total_today_stars": 3277,
       "language": "TypeScript",
       "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/135057108?v=4",
@@ -12,8 +12,8 @@
     },
     "HKUDS/CLI-Anything": {
       "best_rank": 2,
-      "appearances": 3,
-      "total_today_stars": 1817,
+      "appearances": 4,
+      "total_today_stars": 2402,
       "language": "Python",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
@@ -21,8 +21,8 @@
     },
     "XiaoYouChR/Ghost-Downloader-3": {
       "best_rank": 1,
-      "appearances": 3,
-      "total_today_stars": 2211,
+      "appearances": 4,
+      "total_today_stars": 3044,
       "language": "Python",
       "description": "The only downloader you need. 下载器的集大成者。",
       "owner_avatar": "https://avatars.githubusercontent.com/u/87308195?v=4",
@@ -30,8 +30,8 @@
     },
     "zhouxiaoka/autoclip": {
       "best_rank": 2,
-      "appearances": 3,
-      "total_today_stars": 2146,
+      "appearances": 4,
+      "total_today_stars": 2840,
       "language": "Python",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "owner_avatar": "https://avatars.githubusercontent.com/u/78066887?v=4",
@@ -39,8 +39,8 @@
     },
     "mvanhorn/last30days-skill": {
       "best_rank": 4,
-      "appearances": 3,
-      "total_today_stars": 1997,
+      "appearances": 4,
+      "total_today_stars": 2686,
       "language": "Python",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "owner_avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
@@ -48,8 +48,8 @@
     },
     "jingyaogong/minimind": {
       "best_rank": 5,
-      "appearances": 3,
-      "total_today_stars": 1606,
+      "appearances": 4,
+      "total_today_stars": 2119,
       "language": "Python",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/62287848?v=4",
@@ -57,8 +57,8 @@
     },
     "google-labs-code/stitch-skills": {
       "best_rank": 7,
-      "appearances": 3,
-      "total_today_stars": 1199,
+      "appearances": 4,
+      "total_today_stars": 1689,
       "language": "TypeScript",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/161364575?v=4",
@@ -66,8 +66,8 @@
     },
     "Tracer-Cloud/opensre": {
       "best_rank": 8,
-      "appearances": 3,
-      "total_today_stars": 928,
+      "appearances": 4,
+      "total_today_stars": 1293,
       "language": "Python",
       "description": "The open-source agent for CI/CD reliability.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/196393879?v=4",
@@ -75,8 +75,8 @@
     },
     "github/spec-kit": {
       "best_rank": 9,
-      "appearances": 3,
-      "total_today_stars": 722,
+      "appearances": 4,
+      "total_today_stars": 920,
       "language": "Python",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
       "owner_avatar": "https://avatars.githubusercontent.com/u/9919?v=4",
@@ -84,8 +84,8 @@
     },
     "p-e-w/heretic": {
       "best_rank": 7,
-      "appearances": 3,
-      "total_today_stars": 905,
+      "appearances": 4,
+      "total_today_stars": 1147,
       "language": "Python",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "owner_avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
@@ -93,17 +93,17 @@
     },
     "earendil-works/pi": {
       "best_rank": 11,
-      "appearances": 3,
-      "total_today_stars": 623,
+      "appearances": 4,
+      "total_today_stars": 838,
       "language": "TypeScript",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "owner_avatar": "https://avatars.githubusercontent.com/u/207902832?v=4",
       "html_url": "https://github.com/earendil-works/pi"
     },
     "cursor/plugins": {
-      "best_rank": 10,
-      "appearances": 3,
-      "total_today_stars": 638,
+      "best_rank": 9,
+      "appearances": 4,
+      "total_today_stars": 928,
       "language": "TypeScript",
       "description": "Cursor plugin specification and official plugins",
       "owner_avatar": "https://avatars.githubusercontent.com/u/126759922?v=4",
@@ -119,9 +119,9 @@
       "html_url": "https://github.com/phone-harness/phone-harness"
     },
     "microsoft/markitdown": {
-      "best_rank": 12,
-      "appearances": 3,
-      "total_today_stars": 483,
+      "best_rank": 11,
+      "appearances": 4,
+      "total_today_stars": 704,
       "language": "Python",
       "description": "Python tool for converting files and office documents to Markdown.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
@@ -138,8 +138,8 @@
     },
     "colbymchenry/codegraph": {
       "best_rank": 16,
-      "appearances": 3,
-      "total_today_stars": 323,
+      "appearances": 4,
+      "total_today_stars": 406,
       "language": "TypeScript",
       "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
       "owner_avatar": "https://avatars.githubusercontent.com/u/18431132?v=4",
@@ -147,8 +147,8 @@
     },
     "openvinotoolkit/openvino": {
       "best_rank": 13,
-      "appearances": 3,
-      "total_today_stars": 423,
+      "appearances": 4,
+      "total_today_stars": 549,
       "language": "C++",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "owner_avatar": "https://avatars.githubusercontent.com/u/55443902?v=4",
@@ -165,8 +165,8 @@
     },
     "multica-ai/multica": {
       "best_rank": 14,
-      "appearances": 3,
-      "total_today_stars": 427,
+      "appearances": 4,
+      "total_today_stars": 591,
       "language": "Go",
       "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/254743058?v=4",
@@ -183,8 +183,8 @@
     },
     "nginx/nginx": {
       "best_rank": 17,
-      "appearances": 3,
-      "total_today_stars": 369,
+      "appearances": 4,
+      "total_today_stars": 488,
       "language": "C",
       "description": "The official NGINX Open Source repository.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1412239?v=4",
@@ -192,17 +192,17 @@
     },
     "FlashML-org/FreeVideo": {
       "best_rank": 12,
-      "appearances": 3,
-      "total_today_stars": 381,
+      "appearances": 4,
+      "total_today_stars": 461,
       "language": "Python",
       "description": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/286493426?v=4",
       "html_url": "https://github.com/FlashML-org/FreeVideo"
     },
     "Imbad0202/academic-research-skills": {
-      "best_rank": 17,
-      "appearances": 3,
-      "total_today_stars": 361,
+      "best_rank": 15,
+      "appearances": 4,
+      "total_today_stars": 510,
       "language": "Python",
       "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
       "owner_avatar": "https://avatars.githubusercontent.com/u/132531341?v=4",
@@ -227,9 +227,9 @@
       "html_url": "https://github.com/tianma-if/edgeever"
     },
     "t8y2/dbx": {
-      "best_rank": 18,
-      "appearances": 2,
-      "total_today_stars": 274,
+      "best_rank": 17,
+      "appearances": 3,
+      "total_today_stars": 404,
       "language": "Rust",
       "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "owner_avatar": "https://avatars.githubusercontent.com/u/77960507?v=4",
@@ -237,8 +237,8 @@
     },
     "Tencent/LoopForge": {
       "best_rank": 15,
-      "appearances": 2,
-      "total_today_stars": 286,
+      "appearances": 3,
+      "total_today_stars": 404,
       "language": "Go",
       "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/18461506?v=4",
@@ -246,8 +246,8 @@
     },
     "Fission-AI/OpenSpec": {
       "best_rank": 21,
-      "appearances": 2,
-      "total_today_stars": 205,
+      "appearances": 3,
+      "total_today_stars": 286,
       "language": "TypeScript",
       "description": "Spec-driven development (SDD) for AI coding assistants.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/203414896?v=4",
@@ -255,12 +255,30 @@
     },
     "vxcontrol/pentagi": {
       "best_rank": 18,
-      "appearances": 1,
-      "total_today_stars": 134,
+      "appearances": 2,
+      "total_today_stars": 222,
       "language": "Go",
       "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "owner_avatar": "https://avatars.githubusercontent.com/u/39194251?v=4",
       "html_url": "https://github.com/vxcontrol/pentagi"
+    },
+    "jiwoochris/artex-global": {
+      "best_rank": 16,
+      "appearances": 1,
+      "total_today_stars": 135,
+      "language": "Go",
+      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/83687471?v=4",
+      "html_url": "https://github.com/jiwoochris/artex-global"
+    },
+    "superdesigndev/treg": {
+      "best_rank": 21,
+      "appearances": 1,
+      "total_today_stars": 88,
+      "language": "Python",
+      "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/217153862?v=4",
+      "html_url": "https://github.com/superdesigndev/treg"
     }
   }
 }
