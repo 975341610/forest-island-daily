@@ -101,9 +101,9 @@
       "html_url": "https://github.com/earendil-works/pi"
     },
     "cursor/plugins": {
-      "best_rank": 9,
-      "appearances": 4,
-      "total_today_stars": 928,
+      "best_rank": 5,
+      "appearances": 5,
+      "total_today_stars": 1207,
       "language": "TypeScript",
       "description": "Cursor plugin specification and official plugins",
       "owner_avatar": "https://avatars.githubusercontent.com/u/126759922?v=4",
@@ -164,9 +164,9 @@
       "html_url": "https://github.com/NYLLON-SOFTWARE/SignuDoc"
     },
     "multica-ai/multica": {
-      "best_rank": 14,
-      "appearances": 4,
-      "total_today_stars": 591,
+      "best_rank": 13,
+      "appearances": 5,
+      "total_today_stars": 788,
       "language": "Go",
       "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/254743058?v=4",
@@ -255,17 +255,17 @@
     },
     "vxcontrol/pentagi": {
       "best_rank": 18,
-      "appearances": 2,
-      "total_today_stars": 222,
+      "appearances": 3,
+      "total_today_stars": 298,
       "language": "Go",
       "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "owner_avatar": "https://avatars.githubusercontent.com/u/39194251?v=4",
       "html_url": "https://github.com/vxcontrol/pentagi"
     },
     "jiwoochris/artex-global": {
-      "best_rank": 16,
-      "appearances": 1,
-      "total_today_stars": 135,
+      "best_rank": 12,
+      "appearances": 2,
+      "total_today_stars": 338,
       "language": "Go",
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "owner_avatar": "https://avatars.githubusercontent.com/u/83687471?v=4",
@@ -279,6 +279,195 @@
       "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
       "owner_avatar": "https://avatars.githubusercontent.com/u/217153862?v=4",
       "html_url": "https://github.com/superdesigndev/treg"
+    },
+    "stablyai/orca": {
+      "best_rank": 1,
+      "appearances": 1,
+      "total_today_stars": 2327,
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
+      "html_url": "https://github.com/stablyai/orca"
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+      "best_rank": 2,
+      "appearances": 1,
+      "total_today_stars": 611,
+      "language": "Python",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/246974152?v=4",
+      "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    "tt-a1i/archify": {
+      "best_rank": 3,
+      "appearances": 1,
+      "total_today_stars": 452,
+      "language": "JavaScript",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/53142663?v=4",
+      "html_url": "https://github.com/tt-a1i/archify"
+    },
+    "andrewyng/openworker": {
+      "best_rank": 4,
+      "appearances": 1,
+      "total_today_stars": 297,
+      "language": "Python",
+      "description": "",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/3710007?v=4",
+      "html_url": "https://github.com/andrewyng/openworker"
+    },
+    "WhiteTowerAI/ohmygame": {
+      "best_rank": 6,
+      "appearances": 1,
+      "total_today_stars": 266,
+      "language": "TypeScript",
+      "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/188963868?v=4",
+      "html_url": "https://github.com/WhiteTowerAI/ohmygame"
+    },
+    "meta/astryx": {
+      "best_rank": 7,
+      "appearances": 1,
+      "total_today_stars": 243,
+      "language": "TypeScript",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/69631?v=4",
+      "html_url": "https://github.com/meta/astryx"
+    },
+    "addyosmani/agent-skills": {
+      "best_rank": 8,
+      "appearances": 1,
+      "total_today_stars": 235,
+      "language": "JavaScript",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/110953?v=4",
+      "html_url": "https://github.com/addyosmani/agent-skills"
+    },
+    "thesysdev/openui": {
+      "best_rank": 9,
+      "appearances": 1,
+      "total_today_stars": 231,
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/155424887?v=4",
+      "html_url": "https://github.com/thesysdev/openui"
+    },
+    "TauricResearch/TradingAgents": {
+      "best_rank": 10,
+      "appearances": 1,
+      "total_today_stars": 215,
+      "language": "TypeScript",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/192884433?v=4",
+      "html_url": "https://github.com/TauricResearch/TradingAgents"
+    },
+    "usestrix/strix": {
+      "best_rank": 11,
+      "appearances": 1,
+      "total_today_stars": 204,
+      "language": "Python",
+      "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/187630752?v=4",
+      "html_url": "https://github.com/usestrix/strix"
+    },
+    "vercel-labs/agent-browser": {
+      "best_rank": 14,
+      "appearances": 1,
+      "total_today_stars": 190,
+      "language": "Rust",
+      "description": "Browser automation CLI for AI agents",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/108547162?v=4",
+      "html_url": "https://github.com/vercel-labs/agent-browser"
+    },
+    "ChromeDevTools/chrome-devtools-mcp": {
+      "best_rank": 15,
+      "appearances": 1,
+      "total_today_stars": 158,
+      "language": "TypeScript",
+      "description": "Chrome DevTools for coding agents",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/11260967?v=4",
+      "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    "magnitudedev/magnitude": {
+      "best_rank": 16,
+      "appearances": 1,
+      "total_today_stars": 152,
+      "language": "Rust",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/199500616?v=4",
+      "html_url": "https://github.com/magnitudedev/magnitude"
+    },
+    "flyhero/antumi": {
+      "best_rank": 17,
+      "appearances": 1,
+      "total_today_stars": 151,
+      "language": "TypeScript",
+      "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/18030804?v=4",
+      "html_url": "https://github.com/flyhero/antumi"
+    },
+    "Shubhamsaboo/awesome-llm-apps": {
+      "best_rank": 18,
+      "appearances": 1,
+      "total_today_stars": 143,
+      "language": "Python",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/31396011?v=4",
+      "html_url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+    },
+    "ravindu644/Droidspaces-OSS": {
+      "best_rank": 19,
+      "appearances": 1,
+      "total_today_stars": 135,
+      "language": "Kotlin",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/126038496?v=4",
+      "html_url": "https://github.com/ravindu644/Droidspaces-OSS"
+    },
+    "Hao0321/Editkin": {
+      "best_rank": 20,
+      "appearances": 1,
+      "total_today_stars": 133,
+      "language": "TypeScript",
+      "description": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/126182090?v=4",
+      "html_url": "https://github.com/Hao0321/Editkin"
+    },
+    "ManimCommunity/manim": {
+      "best_rank": 21,
+      "appearances": 1,
+      "total_today_stars": 102,
+      "language": "Python",
+      "description": "A community-maintained Python framework for creating mathematical animations. ",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/65579849?v=4",
+      "html_url": "https://github.com/ManimCommunity/manim"
+    },
+    "Tencent/WeKnora": {
+      "best_rank": 22,
+      "appearances": 1,
+      "total_today_stars": 92,
+      "language": "Go",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/18461506?v=4",
+      "html_url": "https://github.com/Tencent/WeKnora"
+    },
+    "margelo/nitro-ui": {
+      "best_rank": 23,
+      "appearances": 1,
+      "total_today_stars": 88,
+      "language": "TypeScript",
+      "description": "Build native iOS and Android apps with React and TypeScript.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/91980534?v=4",
+      "html_url": "https://github.com/margelo/nitro-ui"
+    },
+    "PaddlePaddle/PaddleOCR": {
+      "best_rank": 24,
+      "appearances": 1,
+      "total_today_stars": 79,
+      "language": "Python",
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/23534030?v=4",
+      "html_url": "https://github.com/PaddlePaddle/PaddleOCR"
     }
   }
 }

@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-04": {
-      "vercel-labs/agent-desktop": 1,
-      "pingdotgg/t3code": 2,
-      "JustVugg/colibri": 3,
-      "p-e-w/heretic": 4,
-      "tashfeenahmed/freellmapi": 5,
-      "FlashML-org/FreeToken": 6,
-      "shiyu-coder/Kronos": 7,
-      "karpathy/nanochat": 8,
-      "max-sixty/worktrunk": 9,
-      "public-apis/public-apis": 10,
-      "blader/humanizer": 11,
-      "DeanChensj/jiangshan-map": 12,
-      "herdrdev/herdr": 13,
-      "lexmount/moli": 14,
-      "Usagi-org/ai-goofish-monitor": 15,
-      "Crosstalk-Solutions/project-nomad": 16,
-      "Yuan1z0825/nature-skills": 17,
-      "liguobao/ds-harness-remote": 18,
-      "vercel-labs/agent-browser": 19,
-      "vxcontrol/pentagi": 20,
-      "multica-ai/multica": 21,
-      "Fission-AI/OpenSpec": 22,
-      "leepokai/Codync": 23,
-      "CNCKitchen/ScanRuler": 24,
-      "MakazhanAlpamys/Soup": 25
-    },
     "2026-11-05": {
       "vercel-labs/agent-desktop": 1,
       "NVIDIA/auto-ontology": 2,
@@ -809,6 +782,33 @@
       "colbymchenry/codegraph": 23,
       "Fission-AI/OpenSpec": 24,
       "FlashML-org/FreeVideo": 25
+    },
+    "2026-12-05": {
+      "stablyai/orca": 1,
+      "nextlevelbuilder/ui-ux-pro-max-skill": 2,
+      "tt-a1i/archify": 3,
+      "andrewyng/openworker": 4,
+      "cursor/plugins": 5,
+      "WhiteTowerAI/ohmygame": 6,
+      "meta/astryx": 7,
+      "addyosmani/agent-skills": 8,
+      "thesysdev/openui": 9,
+      "TauricResearch/TradingAgents": 10,
+      "usestrix/strix": 11,
+      "jiwoochris/artex-global": 12,
+      "multica-ai/multica": 13,
+      "vercel-labs/agent-browser": 14,
+      "ChromeDevTools/chrome-devtools-mcp": 15,
+      "magnitudedev/magnitude": 16,
+      "flyhero/antumi": 17,
+      "Shubhamsaboo/awesome-llm-apps": 18,
+      "ravindu644/Droidspaces-OSS": 19,
+      "Hao0321/Editkin": 20,
+      "ManimCommunity/manim": 21,
+      "Tencent/WeKnora": 22,
+      "margelo/nitro-ui": 23,
+      "PaddlePaddle/PaddleOCR": 24,
+      "vxcontrol/pentagi": 25
     }
   }
 }
