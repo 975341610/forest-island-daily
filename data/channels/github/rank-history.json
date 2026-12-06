@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-05": {
-      "vercel-labs/agent-desktop": 1,
-      "NVIDIA/auto-ontology": 2,
-      "JiaFeiMiao-K-Cat/DiscImageStudio": 3,
-      "Usagi-org/ai-goofish-monitor": 4,
-      "Renhuai123/ziwei-doushu": 5,
-      "github/spec-kit": 6,
-      "harry0703/MoneyPrinterTurbo": 7,
-      "max-sixty/worktrunk": 8,
-      "shiyu-coder/Kronos": 9,
-      "FareedKhan-dev/kimi-k3-in-c": 10,
-      "garrytan/gstack": 11,
-      "The-PR-Agent/pr-agent": 12,
-      "liguobao/ds-harness-remote": 13,
-      "spotify/portal-ai-plugins": 14,
-      "scenario-labs/skills": 15,
-      "ConardLi/garden-skills": 16,
-      "Crosstalk-Solutions/project-nomad": 17,
-      "elie222/rakazo": 18,
-      "t8y2/dbx": 19,
-      "FlashML-org/FreeToken": 20,
-      "vercel-labs/agent-browser": 21,
-      "vercel/next.js": 22,
-      "Thysrael/Horizon": 23,
-      "Tencent/WeKnora": 24,
-      "michael-denyer/pstack-claude": 25
-    },
     "2026-11-06": {
       "NVIDIA/auto-ontology": 1,
       "vercel-labs/agent-desktop": 2,
@@ -809,6 +782,33 @@
       "margelo/nitro-ui": 23,
       "PaddlePaddle/PaddleOCR": 24,
       "vxcontrol/pentagi": 25
+    },
+    "2026-12-06": {
+      "stablyai/orca": 1,
+      "thesysdev/openui": 2,
+      "TauricResearch/TradingAgents": 3,
+      "nextlevelbuilder/ui-ux-pro-max-skill": 4,
+      "andrewyng/openworker": 5,
+      "Alishahryar1/free-claude-code": 6,
+      "ChromeDevTools/chrome-devtools-mcp": 7,
+      "bitcoin/bitcoin": 8,
+      "karpathy/autoresearch": 9,
+      "cursor/plugins": 10,
+      "google-labs-code/stitch-skills": 11,
+      "Vincentwei1021/video-shotcraft": 12,
+      "Hao0321/Editkin": 13,
+      "ggml-org/llama.cpp": 14,
+      "ArnasDon/wacrm": 15,
+      "Jakeschincariol/instagram-agent-skill": 16,
+      "ollama/ollama": 17,
+      "alibaba/open-code-review": 18,
+      "meta/astryx": 19,
+      "jundot/omlx": 20,
+      "multica-ai/multica": 21,
+      "datawhalechina/hello-agents": 22,
+      "donutbrowser/donutbrowser": 23,
+      "juanfont/headscale": 24,
+      "flyhero/antumi": 25
     }
   }
 }
