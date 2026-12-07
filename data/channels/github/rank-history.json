@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-06": {
-      "NVIDIA/auto-ontology": 1,
-      "vercel-labs/agent-desktop": 2,
-      "pingdotgg/t3code": 3,
-      "pbakaus/impeccable": 4,
-      "HunYiSage/dsh-purge": 5,
-      "JiaFeiMiao-K-Cat/DiscImageStudio": 6,
-      "harry0703/MoneyPrinterTurbo": 7,
-      "github/spec-kit": 8,
-      "scenario-labs/skills": 9,
-      "garrytan/gstack": 10,
-      "max-sixty/worktrunk": 11,
-      "The-PR-Agent/pr-agent": 12,
-      "longbridge/gpui-kit": 13,
-      "Usagi-org/ai-goofish-monitor": 14,
-      "microsoft/VibeVoice": 15,
-      "liguobao/ds-harness-remote": 16,
-      "tembo/voxl": 17,
-      "google/skills": 18,
-      "derv82/wifit3": 19,
-      "tester-army/e2e": 20,
-      "sandbox-quantum/switch": 21,
-      "Anil-matcha/Open-Generative-AI": 22,
-      "ConardLi/garden-skills": 23,
-      "openai/codex": 24,
-      "elie222/rakazo": 25
-    },
     "2026-11-07": {
       "cloudflare/security-audit-skill": 1,
       "NVIDIA/auto-ontology": 2,
@@ -809,6 +782,33 @@
       "donutbrowser/donutbrowser": 23,
       "juanfont/headscale": 24,
       "flyhero/antumi": 25
+    },
+    "2026-12-07": {
+      "RinDig/icm-architect": 1,
+      "thesysdev/openui": 2,
+      "Alishahryar1/free-claude-code": 3,
+      "nextlevelbuilder/ui-ux-pro-max-skill": 4,
+      "andrewyng/openworker": 5,
+      "ChromeDevTools/chrome-devtools-mcp": 6,
+      "ArnasDon/wacrm": 7,
+      "jundot/omlx": 8,
+      "bitcoin/bitcoin": 9,
+      "Hao0321/Editkin": 10,
+      "cursor/plugins": 11,
+      "cheaper-inference/OmniRoute": 12,
+      "donutbrowser/donutbrowser": 13,
+      "TauricResearch/TradingAgents": 14,
+      "every-app/open-seo": 15,
+      "figma/mcp-server-guide": 16,
+      "LadybirdBrowser/ladybird": 17,
+      "ollama/ollama": 18,
+      "karpathy/autoresearch": 19,
+      "GopeedLab/gopeed": 20,
+      "laoma528/awesome-zhuiju-free": 21,
+      "krillinai/OpenCreator": 22,
+      "ashishpatel26/500-AI-Agents-Projects": 23,
+      "BitterSecurity/Decepticon": 24,
+      "4ian/GDevelop": 25
     }
   }
 }
