@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-07": {
-      "cloudflare/security-audit-skill": 1,
-      "NVIDIA/auto-ontology": 2,
-      "sherlock-project/sherlock": 3,
-      "stablyai/orca": 4,
-      "microsoft/VibeVoice": 5,
-      "vercel-labs/agent-browser": 6,
-      "google/skills": 7,
-      "ConardLi/garden-skills": 8,
-      "max-sixty/worktrunk": 9,
-      "Anil-matcha/Open-Generative-AI": 10,
-      "lz4/lz4": 11,
-      "microsoft/vscode": 12,
-      "react/react": 13,
-      "elder-plinius/T3MP3ST": 14,
-      "kubernetes/kubernetes": 15,
-      "meta/astryx": 16,
-      "pandas-dev/pandas": 17,
-      "rust-lang/rust": 18,
-      "golang/go": 19,
-      "astral-sh/ruff": 20,
-      "vuejs/vue": 21,
-      "rivet-dev/rivet": 22,
-      "tailwindlabs/tailwindcss": 23,
-      "prometheus/prometheus": 24,
-      "denoland/deno": 25
-    },
     "2026-11-08": {
       "morluto/rea": 1,
       "cloudflare/security-audit-skill": 2,
@@ -809,6 +782,33 @@
       "ashishpatel26/500-AI-Agents-Projects": 23,
       "BitterSecurity/Decepticon": 24,
       "4ian/GDevelop": 25
+    },
+    "2026-12-08": {
+      "lukasz-madon/awesome-remote-job": 1,
+      "thesysdev/openui": 2,
+      "RinDig/icm-architect": 3,
+      "magnitudedev/magnitude": 4,
+      "andrewyng/openworker": 5,
+      "tt-a1i/archify": 6,
+      "BitterSecurity/Decepticon": 7,
+      "bitcoin/bitcoin": 8,
+      "ChromeDevTools/chrome-devtools-mcp": 9,
+      "ArnasDon/wacrm": 10,
+      "langbot-app/LangBot": 11,
+      "datawhalechina/hello-agents": 12,
+      "jundot/omlx": 13,
+      "yt-dlp/yt-dlp": 14,
+      "cheaper-inference/OmniRoute": 15,
+      "storytold/photocraft": 16,
+      "GopeedLab/gopeed": 17,
+      "ollama/ollama": 18,
+      "upscayl/upscayl": 19,
+      "ruvnet/ruflo": 20,
+      "Anil-matcha/Open-Generative-AI": 21,
+      "laoma528/awesome-zhuiju-free": 22,
+      "donutbrowser/donutbrowser": 23,
+      "ManimCommunity/manim": 24,
+      "microsoft/graphrag": 25
     }
   }
 }
