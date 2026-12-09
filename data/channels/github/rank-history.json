@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-08": {
-      "morluto/rea": 1,
-      "cloudflare/security-audit-skill": 2,
-      "sherlock-project/sherlock": 3,
-      "NVIDIA/auto-ontology": 4,
-      "stablyai/orca": 5,
-      "google/skills": 6,
-      "anthropics/skills": 7,
-      "jamiepine/voicebox": 8,
-      "astral-sh/ruff": 9,
-      "rust-lang/rust": 10,
-      "microsoft/vscode": 11,
-      "prometheus/prometheus": 12,
-      "cheaper-inference/OmniRoute": 13,
-      "angular/angular": 14,
-      "react/react": 15,
-      "garrytan/gstack": 16,
-      "microsoft/VibeVoice": 17,
-      "donnemartin/system-design-primer": 18,
-      "ranxianglei/billion-context": 19,
-      "vercel-labs/agent-browser": 20,
-      "Unleash/unleash": 21,
-      "longbridge/gpui-kit": 22,
-      "etcd-io/etcd": 23,
-      "max-sixty/worktrunk": 24,
-      "Anil-matcha/Open-Generative-AI": 25
-    },
     "2026-11-09": {
       "sherlock-project/sherlock": 1,
       "cloudflare/security-audit-skill": 2,
@@ -809,6 +782,33 @@
       "donutbrowser/donutbrowser": 23,
       "ManimCommunity/manim": 24,
       "microsoft/graphrag": 25
+    },
+    "2026-12-09": {
+      "RinDig/icm-architect": 1,
+      "magnitudedev/magnitude": 2,
+      "thesysdev/openui": 3,
+      "tt-a1i/archify": 4,
+      "Panniantong/Agent-Reach": 5,
+      "BitterSecurity/Decepticon": 6,
+      "ChromeDevTools/chrome-devtools-mcp": 7,
+      "langbot-app/LangBot": 8,
+      "alibaba/open-code-review": 9,
+      "vinta/awesome-python": 10,
+      "andrewyng/openworker": 11,
+      "GopeedLab/gopeed": 12,
+      "ruvnet/ruflo": 13,
+      "ArnasDon/wacrm": 14,
+      "jamiepine/voicebox": 15,
+      "koala73/worldmonitor": 16,
+      "cactus-compute/cactus": 17,
+      "rust-lang/rust": 18,
+      "prometheus/prometheus": 19,
+      "golang/go": 20,
+      "grafana/loki": 21,
+      "zeux/meshoptimizer": 22,
+      "k3s-io/k3s": 23,
+      "apache/superset": 24,
+      "grafana/grafana": 25
     }
   }
 }
