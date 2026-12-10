@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-09": {
-      "sherlock-project/sherlock": 1,
-      "cloudflare/security-audit-skill": 2,
-      "meta/astryx": 3,
-      "vercel-labs/agent-browser": 4,
-      "anthropics/skills": 5,
-      "jub0t/Concat": 6,
-      "ranxianglei/billion-context": 7,
-      "Anil-matcha/Open-Generative-AI": 8,
-      "dsx-ai-factory/nvke": 9,
-      "herdrdev/herdr": 10,
-      "storytold/artcraft": 11,
-      "hmjz100/LinkSwift": 12,
-      "tailwindlabs/tailwindcss": 13,
-      "astral-sh/ruff": 14,
-      "Albert-Weasker/niubigeo": 15,
-      "prometheus/prometheus": 16,
-      "jamiepine/voicebox": 17,
-      "ruvnet/RuView": 18,
-      "vercel-labs/json-render": 19,
-      "poco-ai/Agentero": 20,
-      "elie222/rakazo": 21,
-      "googlecolab/google-colab-cli": 22,
-      "henrygd/beszel": 23,
-      "vxcontrol/pentagi": 24,
-      "bradautomates/claude-video": 25
-    },
     "2026-11-10": {
       "sherlock-project/sherlock": 1,
       "meta/astryx": 2,
@@ -809,6 +782,33 @@
       "k3s-io/k3s": 23,
       "apache/superset": 24,
       "grafana/grafana": 25
+    },
+    "2026-12-10": {
+      "stablyai/orca": 1,
+      "hindsightai/hindsight": 2,
+      "magnitudedev/magnitude": 3,
+      "pingdotgg/t3code": 4,
+      "XiaomingX/ai-money-maker-handbook": 5,
+      "BitterSecurity/Decepticon": 6,
+      "langbot-app/LangBot": 7,
+      "Graphify-Labs/graphify": 8,
+      "ruvnet/ruflo": 9,
+      "nightly-labs/openbot": 10,
+      "NousResearch/hermes-agent": 11,
+      "THU-MAIC/OpenMAIC": 12,
+      "jamiepine/voicebox": 13,
+      "genspark-ai/genoffice": 14,
+      "ahmedkhaleel2004/gitdiagram": 15,
+      "elastic/elasticsearch": 16,
+      "addyosmani/agent-skills": 17,
+      "juspay/hyperswitch": 18,
+      "bilawalsidhu/gods-eye-view": 19,
+      "apify/apify-mcp-server": 20,
+      "MiniMax-AI/minimax-code": 21,
+      "goharbor/harbor": 22,
+      "multica-ai/multica": 23,
+      "grafana/loki": 24,
+      "anthropics/claude-code": 25
     }
   }
 }
