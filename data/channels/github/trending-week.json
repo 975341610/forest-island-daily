@@ -165,8 +165,8 @@
     },
     "karpathy/autoresearch": {
       "best_rank": 19,
-      "appearances": 1,
-      "total_today_stars": 139,
+      "appearances": 2,
+      "total_today_stars": 276,
       "language": "Python",
       "description": "AI agents running research on single-GPU nanochat training automatically",
       "owner_avatar": "https://avatars.githubusercontent.com/u/241138?v=4",
@@ -237,8 +237,8 @@
     },
     "magnitudedev/magnitude": {
       "best_rank": 2,
-      "appearances": 4,
-      "total_today_stars": 5658,
+      "appearances": 5,
+      "total_today_stars": 7080,
       "language": "Rust",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/199500616?v=4",
@@ -255,8 +255,8 @@
     },
     "langbot-app/LangBot": {
       "best_rank": 2,
-      "appearances": 4,
-      "total_today_stars": 3020,
+      "appearances": 5,
+      "total_today_stars": 3946,
       "language": "Python",
       "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
       "owner_avatar": "https://avatars.githubusercontent.com/u/189527454?v=4",
@@ -371,9 +371,9 @@
       "html_url": "https://github.com/jamiepine/voicebox"
     },
     "koala73/worldmonitor": {
-      "best_rank": 9,
-      "appearances": 2,
-      "total_today_stars": 766,
+      "best_rank": 8,
+      "appearances": 3,
+      "total_today_stars": 1374,
       "language": "TypeScript",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/996596?v=4",
@@ -471,8 +471,8 @@
     },
     "hindsightai/hindsight": {
       "best_rank": 2,
-      "appearances": 2,
-      "total_today_stars": 3524,
+      "appearances": 3,
+      "total_today_stars": 4583,
       "language": "Python",
       "description": "Hindsight: Agent Memory That Learns",
       "owner_avatar": "https://avatars.githubusercontent.com/u/255575677?v=4",
@@ -516,8 +516,8 @@
     },
     "NousResearch/hermes-agent": {
       "best_rank": 11,
-      "appearances": 1,
-      "total_today_stars": 376,
+      "appearances": 2,
+      "total_today_stars": 712,
       "language": "Python",
       "description": "The agent that grows with you",
       "owner_avatar": "https://avatars.githubusercontent.com/u/134168893?v=4",
@@ -533,9 +533,9 @@
       "html_url": "https://github.com/THU-MAIC/OpenMAIC"
     },
     "genspark-ai/genoffice": {
-      "best_rank": 14,
-      "appearances": 2,
-      "total_today_stars": 540,
+      "best_rank": 9,
+      "appearances": 3,
+      "total_today_stars": 985,
       "language": "TypeScript",
       "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/242390443?v=4",
@@ -560,9 +560,9 @@
       "html_url": "https://github.com/elastic/elasticsearch"
     },
     "addyosmani/agent-skills": {
-      "best_rank": 17,
-      "appearances": 2,
-      "total_today_stars": 444,
+      "best_rank": 16,
+      "appearances": 3,
+      "total_today_stars": 694,
       "language": "JavaScript",
       "description": "Production-grade engineering skills for AI coding agents.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/110953?v=4",
@@ -597,8 +597,8 @@
     },
     "MiniMax-AI/minimax-code": {
       "best_rank": 15,
-      "appearances": 2,
-      "total_today_stars": 613,
+      "appearances": 3,
+      "total_today_stars": 876,
       "language": "TypeScript",
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "owner_avatar": "https://avatars.githubusercontent.com/u/194880281?v=4",
@@ -623,18 +623,18 @@
       "html_url": "https://github.com/multica-ai/multica"
     },
     "anthropics/claude-code": {
-      "best_rank": 25,
-      "appearances": 2,
-      "total_today_stars": 382,
+      "best_rank": 20,
+      "appearances": 3,
+      "total_today_stars": 584,
       "language": "TypeScript",
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
       "html_url": "https://github.com/anthropics/claude-code"
     },
     "BaaRai/ARTEX": {
-      "best_rank": 4,
-      "appearances": 1,
-      "total_today_stars": 1370,
+      "best_rank": 2,
+      "appearances": 2,
+      "total_today_stars": 2871,
       "language": "Go",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
@@ -659,27 +659,27 @@
       "html_url": "https://github.com/usemoss/moss"
     },
     "serhii-londar/open-source-mac-os-apps": {
-      "best_rank": 12,
-      "appearances": 1,
-      "total_today_stars": 498,
+      "best_rank": 11,
+      "appearances": 2,
+      "total_today_stars": 848,
       "language": "JavaScript",
       "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "owner_avatar": "https://avatars.githubusercontent.com/u/15808174?v=4",
       "html_url": "https://github.com/serhii-londar/open-source-mac-os-apps"
     },
     "cloudflare/security-audit-skill": {
-      "best_rank": 13,
-      "appearances": 1,
-      "total_today_stars": 453,
+      "best_rank": 4,
+      "appearances": 2,
+      "total_today_stars": 1871,
       "language": "JavaScript",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "owner_avatar": "https://avatars.githubusercontent.com/u/314135?v=4",
       "html_url": "https://github.com/cloudflare/security-audit-skill"
     },
     "jub0t/Concat": {
-      "best_rank": 14,
-      "appearances": 1,
-      "total_today_stars": 419,
+      "best_rank": 10,
+      "appearances": 2,
+      "total_today_stars": 798,
       "language": "Rust",
       "description": "The open-source CapCut alternative (with MCP).",
       "owner_avatar": "https://avatars.githubusercontent.com/u/57962439?v=4",
@@ -731,13 +731,103 @@
       "html_url": "https://github.com/citrolabs/ego-lite"
     },
     "forcedotcom/sf-skills": {
-      "best_rank": 23,
-      "appearances": 1,
-      "total_today_stars": 213,
+      "best_rank": 21,
+      "appearances": 2,
+      "total_today_stars": 356,
       "language": "Python",
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/464563?v=4",
       "html_url": "https://github.com/forcedotcom/sf-skills"
+    },
+    "twobirdsfly/Hentai-Park": {
+      "best_rank": 1,
+      "appearances": 1,
+      "total_today_stars": 1638,
+      "language": "TypeScript",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/96719161?v=4",
+      "html_url": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    "Ray-lea/Argus": {
+      "best_rank": 5,
+      "appearances": 1,
+      "total_today_stars": 1408,
+      "language": "Rust",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/101520596?v=4",
+      "html_url": "https://github.com/Ray-lea/Argus"
+    },
+    "KKKKhazix/khazix-skills": {
+      "best_rank": 13,
+      "appearances": 1,
+      "total_today_stars": 321,
+      "language": "Python",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/239590580?v=4",
+      "html_url": "https://github.com/KKKKhazix/khazix-skills"
+    },
+    "weave-os/router": {
+      "best_rank": 14,
+      "appearances": 1,
+      "total_today_stars": 293,
+      "language": "Go",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/174961884?v=4",
+      "html_url": "https://github.com/weave-os/router"
+    },
+    "CopilotKit/OpenBot": {
+      "best_rank": 17,
+      "appearances": 1,
+      "total_today_stars": 223,
+      "language": "TypeScript",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/131273140?v=4",
+      "html_url": "https://github.com/CopilotKit/OpenBot"
+    },
+    "Prism-Shadow/penguin-harness": {
+      "best_rank": 18,
+      "appearances": 1,
+      "total_today_stars": 210,
+      "language": "TypeScript",
+      "description": "🐧 Self-Evolving Harness OS for RSI",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/236323912?v=4",
+      "html_url": "https://github.com/Prism-Shadow/penguin-harness"
+    },
+    "MervinPraison/PraisonAI": {
+      "best_rank": 19,
+      "appearances": 1,
+      "total_today_stars": 203,
+      "language": "Python",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/454862?v=4",
+      "html_url": "https://github.com/MervinPraison/PraisonAI"
+    },
+    "mitmproxy/mitmproxy": {
+      "best_rank": 23,
+      "appearances": 1,
+      "total_today_stars": 134,
+      "language": "Python",
+      "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/4652787?v=4",
+      "html_url": "https://github.com/mitmproxy/mitmproxy"
+    },
+    "RuoJi6/ARTEX": {
+      "best_rank": 24,
+      "appearances": 1,
+      "total_today_stars": 115,
+      "language": "Go",
+      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/79234113?v=4",
+      "html_url": "https://github.com/RuoJi6/ARTEX"
+    },
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+      "best_rank": 25,
+      "appearances": 1,
+      "total_today_stars": 108,
+      "language": "Lua",
+      "description": "",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/60926656?v=4",
+      "html_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
     }
   }
 }

@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-11": {
-      "meta/astryx": 1,
-      "sherlock-project/sherlock": 2,
-      "anthropics/skills": 3,
-      "cloudflare/security-audit-skill": 4,
-      "ZhuLinsen/daily_stock_analysis": 5,
-      "homeassistant-ai/ha-mcp": 6,
-      "vercel-labs/agent-browser": 7,
-      "ruvnet/RuView": 8,
-      "anthropics/claude-quickstarts": 9,
-      "addyosmani/agent-skills": 10,
-      "garrytan/gbrain": 11,
-      "google-deepmind/mujoco": 12,
-      "ranxianglei/billion-context": 13,
-      "opensandbox-group/OpenSandbox": 14,
-      "Anil-matcha/Open-Generative-AI": 15,
-      "bilawalsidhu/gods-eye-view": 16,
-      "DeanChensj/jiangshan-map": 17,
-      "Imbad0202/academic-research-skills": 18,
-      "WhiteTowerAI/ohmygame": 19,
-      "we-promise/sure": 20,
-      "every-app/open-seo": 21,
-      "OpenBMB/VoxCPM": 22,
-      "ashishpatel26/500-AI-Agents-Projects": 23,
-      "Tencent/WeKnora": 24,
-      "trufflesecurity/trufflehog": 25
-    },
     "2026-11-12": {
       "meta/astryx": 1,
       "sherlock-project/sherlock": 2,
@@ -809,6 +782,33 @@
       "forcedotcom/sf-skills": 23,
       "THU-MAIC/OpenMAIC": 24,
       "anthropics/claude-code": 25
+    },
+    "2026-12-12": {
+      "twobirdsfly/Hentai-Park": 1,
+      "BaaRai/ARTEX": 2,
+      "magnitudedev/magnitude": 3,
+      "cloudflare/security-audit-skill": 4,
+      "Ray-lea/Argus": 5,
+      "hindsightai/hindsight": 6,
+      "langbot-app/LangBot": 7,
+      "koala73/worldmonitor": 8,
+      "genspark-ai/genoffice": 9,
+      "jub0t/Concat": 10,
+      "serhii-londar/open-source-mac-os-apps": 11,
+      "NousResearch/hermes-agent": 12,
+      "KKKKhazix/khazix-skills": 13,
+      "weave-os/router": 14,
+      "MiniMax-AI/minimax-code": 15,
+      "addyosmani/agent-skills": 16,
+      "CopilotKit/OpenBot": 17,
+      "Prism-Shadow/penguin-harness": 18,
+      "MervinPraison/PraisonAI": 19,
+      "anthropics/claude-code": 20,
+      "forcedotcom/sf-skills": 21,
+      "karpathy/autoresearch": 22,
+      "mitmproxy/mitmproxy": 23,
+      "RuoJi6/ARTEX": 24,
+      "PathOfBuildingCommunity/PathOfBuilding-PoE2": 25
     }
   }
 }
