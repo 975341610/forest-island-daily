@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-12": {
-      "meta/astryx": 1,
-      "sherlock-project/sherlock": 2,
-      "we-promise/sure": 3,
-      "anthropics/skills": 4,
-      "addyosmani/agent-skills": 5,
-      "ranxianglei/billion-context": 6,
-      "vercel-labs/agent-browser": 7,
-      "homeassistant-ai/ha-mcp": 8,
-      "Alishahryar1/free-claude-code": 9,
-      "experientiallabs/experiential": 10,
-      "anthropics/claude-quickstarts": 11,
-      "ZhuLinsen/daily_stock_analysis": 12,
-      "garrytan/gbrain": 13,
-      "Anil-matcha/Open-Generative-AI": 14,
-      "ruvnet/RuView": 15,
-      "multica-ai/multica": 16,
-      "LibreSpark/LibreTV": 17,
-      "browser-use/browser-use": 18,
-      "GoogleChrome/modern-web-guidance-src": 19,
-      "dream-num/univer": 20,
-      "NapNeko/NapCatQQ": 21,
-      "Tencent/WeKnora": 22,
-      "ShayanAbbas1/dbdelve": 23,
-      "opensandbox-group/OpenSandbox": 24,
-      "shy3130/tick-stock-panel": 25
-    },
     "2026-11-13": {
       "meta/astryx": 1,
       "ZhuLinsen/daily_stock_analysis": 2,
@@ -809,6 +782,33 @@
       "mitmproxy/mitmproxy": 23,
       "RuoJi6/ARTEX": 24,
       "PathOfBuildingCommunity/PathOfBuilding-PoE2": 25
+    },
+    "2026-12-13": {
+      "heygen-com/hyperframes": 1,
+      "twobirdsfly/Hentai-Park": 2,
+      "Ray-lea/Argus": 3,
+      "hindsightai/hindsight": 4,
+      "BaaRai/ARTEX": 5,
+      "tt-a1i/archify": 6,
+      "cloudflare/security-audit-skill": 7,
+      "langbot-app/LangBot": 8,
+      "koala73/worldmonitor": 9,
+      "tashfeenahmed/freellmapi": 10,
+      "NousResearch/hermes-agent": 11,
+      "GeorgeXie2333/usque-app": 12,
+      "weave-os/router": 13,
+      "jub0t/Concat": 14,
+      "Shubhamsaboo/awesome-llm-apps": 15,
+      "CopilotKit/OpenBot": 16,
+      "bookorbit/bookorbit": 17,
+      "openai/codex": 18,
+      "AgnesAI-Labs/agnes-harness": 19,
+      "Wan-Video/Wan2.2": 20,
+      "ruvnet/RuView": 21,
+      "RuoJi6/ARTEX": 22,
+      "Crosstalk-Solutions/project-nomad": 23,
+      "charmbracelet/crush": 24,
+      "KeygraphHQ/shannon": 25
     }
   }
 }
