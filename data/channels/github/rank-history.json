@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-13": {
-      "meta/astryx": 1,
-      "ZhuLinsen/daily_stock_analysis": 2,
-      "we-promise/sure": 3,
-      "addyosmani/agent-skills": 4,
-      "GoogleChrome/modern-web-guidance-src": 5,
-      "homeassistant-ai/ha-mcp": 6,
-      "openai/codex-security": 7,
-      "vercel-labs/agent-browser": 8,
-      "Alishahryar1/free-claude-code": 9,
-      "CopilotKit/OpenBot": 10,
-      "NVIDIA/SkillSpector": 11,
-      "pookjw/HermesEnabler": 12,
-      "Tencent/LoopForge": 13,
-      "ggml-org/llama.cpp": 14,
-      "tailscale/tailcat": 15,
-      "n8n-io/n8n": 16,
-      "QwenLM/qwen-code": 17,
-      "multica-ai/multica": 18,
-      "every-app/open-seo": 19,
-      "laoma528/awesome-zhuiju-free": 20,
-      "OpenWhispr/openwhispr": 21,
-      "openai/whisper": 22,
-      "mvanhorn/last30days-skill": 23,
-      "NVIDIA/SkillEvaluator": 24,
-      "ShayanAbbas1/dbdelve": 25
-    },
     "2026-11-14": {
       "GoogleChrome/modern-web-guidance-src": 1,
       "we-promise/sure": 2,
@@ -809,6 +782,33 @@
       "Crosstalk-Solutions/project-nomad": 23,
       "charmbracelet/crush": 24,
       "KeygraphHQ/shannon": 25
+    },
+    "2026-12-14": {
+      "twobirdsfly/Hentai-Park": 1,
+      "heygen-com/hyperframes": 2,
+      "Ray-lea/Argus": 3,
+      "BaaRai/ARTEX": 4,
+      "tt-a1i/archify": 5,
+      "koala73/worldmonitor": 6,
+      "cloudflare/security-audit-skill": 7,
+      "NousResearch/hermes-agent": 8,
+      "KeygraphHQ/shannon": 9,
+      "antoniaci/blackbird": 10,
+      "Alishahryar1/free-claude-code": 11,
+      "tashfeenahmed/freellmapi": 12,
+      "shiyu-coder/Kronos": 13,
+      "paperclipai/paperclip": 14,
+      "arjun988/blender-skills": 15,
+      "MervinPraison/PraisonAI": 16,
+      "google-research/harness2": 17,
+      "CopilotKit/OpenBot": 18,
+      "Shubhamsaboo/awesome-llm-apps": 19,
+      "bookorbit/bookorbit": 20,
+      "openai/codex": 21,
+      "weave-os/router": 22,
+      "addyosmani/agent-skills": 23,
+      "k2-fsa/OmniVoice": 24,
+      "Jakeschincariol/youtube-agent-skill": 25
     }
   }
 }
