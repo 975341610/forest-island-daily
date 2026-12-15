@@ -3,17 +3,17 @@
   "repos": {
     "twobirdsfly/Hentai-Park": {
       "best_rank": 1,
-      "appearances": 1,
-      "total_today_stars": 3388,
+      "appearances": 2,
+      "total_today_stars": 6043,
       "language": "TypeScript",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "owner_avatar": "https://avatars.githubusercontent.com/u/96719161?v=4",
       "html_url": "https://github.com/twobirdsfly/Hentai-Park"
     },
     "heygen-com/hyperframes": {
-      "best_rank": 2,
-      "appearances": 1,
-      "total_today_stars": 2731,
+      "best_rank": 1,
+      "appearances": 2,
+      "total_today_stars": 5919,
       "language": "TypeScript",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/65394575?v=4",
@@ -30,8 +30,8 @@
     },
     "BaaRai/ARTEX": {
       "best_rank": 4,
-      "appearances": 1,
-      "total_today_stars": 1170,
+      "appearances": 2,
+      "total_today_stars": 2466,
       "language": "Go",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
@@ -66,8 +66,8 @@
     },
     "NousResearch/hermes-agent": {
       "best_rank": 8,
-      "appearances": 1,
-      "total_today_stars": 676,
+      "appearances": 2,
+      "total_today_stars": 1347,
       "language": "Python",
       "description": "The agent that grows with you",
       "owner_avatar": "https://avatars.githubusercontent.com/u/134168893?v=4",
@@ -75,8 +75,8 @@
     },
     "KeygraphHQ/shannon": {
       "best_rank": 9,
-      "appearances": 1,
-      "total_today_stars": 672,
+      "appearances": 2,
+      "total_today_stars": 1280,
       "language": "TypeScript",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/182008209?v=4",
@@ -92,9 +92,9 @@
       "html_url": "https://github.com/antoniaci/blackbird"
     },
     "Alishahryar1/free-claude-code": {
-      "best_rank": 11,
-      "appearances": 1,
-      "total_today_stars": 500,
+      "best_rank": 7,
+      "appearances": 2,
+      "total_today_stars": 1261,
       "language": "Python",
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "owner_avatar": "https://avatars.githubusercontent.com/u/20476625?v=4",
@@ -111,8 +111,8 @@
     },
     "shiyu-coder/Kronos": {
       "best_rank": 13,
-      "appearances": 1,
-      "total_today_stars": 352,
+      "appearances": 2,
+      "total_today_stars": 461,
       "language": "Python",
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "owner_avatar": "https://avatars.githubusercontent.com/u/65760973?v=4",
@@ -120,8 +120,8 @@
     },
     "paperclipai/paperclip": {
       "best_rank": 14,
-      "appearances": 1,
-      "total_today_stars": 352,
+      "appearances": 2,
+      "total_today_stars": 635,
       "language": "TypeScript",
       "description": "The open-source app everyone uses to manage agents at work",
       "owner_avatar": "https://avatars.githubusercontent.com/u/264498616?v=4",
@@ -146,9 +146,9 @@
       "html_url": "https://github.com/MervinPraison/PraisonAI"
     },
     "google-research/harness2": {
-      "best_rank": 17,
-      "appearances": 1,
-      "total_today_stars": 304,
+      "best_rank": 15,
+      "appearances": 2,
+      "total_today_stars": 550,
       "language": "Python",
       "description": "",
       "owner_avatar": "https://avatars.githubusercontent.com/u/43830688?v=4",
@@ -182,9 +182,9 @@
       "html_url": "https://github.com/bookorbit/bookorbit"
     },
     "openai/codex": {
-      "best_rank": 21,
-      "appearances": 1,
-      "total_today_stars": 255,
+      "best_rank": 17,
+      "appearances": 2,
+      "total_today_stars": 448,
       "language": "Rust",
       "description": "Lightweight coding agent that runs in your terminal",
       "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
@@ -225,6 +225,141 @@
       "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/196724947?v=4",
       "html_url": "https://github.com/Jakeschincariol/youtube-agent-skill"
+    },
+    "BitterSecurity/Decepticon": {
+      "best_rank": 3,
+      "appearances": 1,
+      "total_today_stars": 1689,
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/211282590?v=4",
+      "html_url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    "horizon-rust/horizon": {
+      "best_rank": 5,
+      "appearances": 1,
+      "total_today_stars": 1215,
+      "language": "Rust",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/349008135?v=4",
+      "html_url": "https://github.com/horizon-rust/horizon"
+    },
+    "cursor/plugins": {
+      "best_rank": 6,
+      "appearances": 1,
+      "total_today_stars": 780,
+      "language": "TypeScript",
+      "description": "Cursor plugin specification and official plugins",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/126759922?v=4",
+      "html_url": "https://github.com/cursor/plugins"
+    },
+    "danieldaeschle/rusty-teams": {
+      "best_rank": 9,
+      "appearances": 1,
+      "total_today_stars": 616,
+      "language": "Rust",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/30751516?v=4",
+      "html_url": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    "openai/skills": {
+      "best_rank": 11,
+      "appearances": 1,
+      "total_today_stars": 509,
+      "language": "Python",
+      "description": "Skills Catalog for Codex",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
+      "html_url": "https://github.com/openai/skills"
+    },
+    "longbridge/gpui-kit": {
+      "best_rank": 12,
+      "appearances": 1,
+      "total_today_stars": 490,
+      "language": "Rust",
+      "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/68419756?v=4",
+      "html_url": "https://github.com/longbridge/gpui-kit"
+    },
+    "microsoft/markitdown": {
+      "best_rank": 13,
+      "appearances": 1,
+      "total_today_stars": 299,
+      "language": "Python",
+      "description": "Python tool for converting files and office documents to Markdown.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
+      "html_url": "https://github.com/microsoft/markitdown"
+    },
+    "openai/plugins": {
+      "best_rank": 16,
+      "appearances": 1,
+      "total_today_stars": 232,
+      "language": "JavaScript",
+      "description": "OpenAI Plugins",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
+      "html_url": "https://github.com/openai/plugins"
+    },
+    "AgnesAI-Labs/agnes-harness": {
+      "best_rank": 18,
+      "appearances": 1,
+      "total_today_stars": 182,
+      "language": "TypeScript",
+      "description": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/208017515?v=4",
+      "html_url": "https://github.com/AgnesAI-Labs/agnes-harness"
+    },
+    "motiondivision/motion": {
+      "best_rank": 19,
+      "appearances": 1,
+      "total_today_stars": 157,
+      "language": "TypeScript",
+      "description": "A modern animation library for React and JavaScript",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/84441432?v=4",
+      "html_url": "https://github.com/motiondivision/motion"
+    },
+    "ocsjs/ocsjs": {
+      "best_rank": 20,
+      "appearances": 1,
+      "total_today_stars": 136,
+      "language": "TypeScript",
+      "description": "OCS 网课助手，刷课脚本，网课脚本，帮助大学生解决网课难题，支持【超星学习通】【知道智慧树】【职教云】【智慧职教】【中国大学MOOC】等网课  ， 可以在 脚本猫 以及 油猴 等开源脚本管理器下运行。",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/106396465?v=4",
+      "html_url": "https://github.com/ocsjs/ocsjs"
+    },
+    "DeanChensj/jiangshan-map": {
+      "best_rank": 22,
+      "appearances": 1,
+      "total_today_stars": 107,
+      "language": "JavaScript",
+      "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/9414763?v=4",
+      "html_url": "https://github.com/DeanChensj/jiangshan-map"
+    },
+    "Anjok07/ultimatevocalremovergui": {
+      "best_rank": 23,
+      "appearances": 1,
+      "total_today_stars": 106,
+      "language": "Python",
+      "description": " GUI for a Vocal Remover that uses Deep Neural Networks.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/68268275?v=4",
+      "html_url": "https://github.com/Anjok07/ultimatevocalremovergui"
+    },
+    "gotify/server": {
+      "best_rank": 24,
+      "appearances": 1,
+      "total_today_stars": 101,
+      "language": "Go",
+      "description": "A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/36410427?v=4",
+      "html_url": "https://github.com/gotify/server"
+    },
+    "motion-canvas/motion-canvas": {
+      "best_rank": 25,
+      "appearances": 1,
+      "total_today_stars": 88,
+      "language": "TypeScript",
+      "description": "Visualize Your Ideas With Code",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/107069270?v=4",
+      "html_url": "https://github.com/motion-canvas/motion-canvas"
     }
   }
 }

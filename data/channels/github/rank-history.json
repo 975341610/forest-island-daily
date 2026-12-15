@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-14": {
-      "GoogleChrome/modern-web-guidance-src": 1,
-      "we-promise/sure": 2,
-      "Alishahryar1/free-claude-code": 3,
-      "openai/codex-security": 4,
-      "CopilotKit/OpenBot": 5,
-      "addyosmani/agent-skills": 6,
-      "QwenLM/qwen-code": 7,
-      "tailscale/tailcat": 8,
-      "Likely7/Veyra-NRVideo": 9,
-      "alibaba/open-code-review": 10,
-      "NVIDIA/SkillSpector": 11,
-      "Tencent/LoopForge": 12,
-      "multica-ai/multica": 13,
-      "ModernRelay/omnigraph": 14,
-      "ollama/ollama": 15,
-      "anthropics/claude-plugins-official": 16,
-      "headroomlabs-ai/headroom": 17,
-      "a2ui-project/a2ui": 18,
-      "volcengine/OpenViking": 19,
-      "mvanhorn/last30days-skill": 20,
-      "backnotprop/plannotator": 21,
-      "ShayanAbbas1/dbdelve": 22,
-      "block/buzz": 23,
-      "shanliuling/dsh-image-gen": 24,
-      "Tencent/WeKnora": 25
-    },
     "2026-11-15": {
       "GoogleChrome/modern-web-guidance-src": 1,
       "alibaba/open-code-review": 2,
@@ -809,6 +782,33 @@
       "addyosmani/agent-skills": 23,
       "k2-fsa/OmniVoice": 24,
       "Jakeschincariol/youtube-agent-skill": 25
+    },
+    "2026-12-15": {
+      "heygen-com/hyperframes": 1,
+      "twobirdsfly/Hentai-Park": 2,
+      "BitterSecurity/Decepticon": 3,
+      "BaaRai/ARTEX": 4,
+      "horizon-rust/horizon": 5,
+      "cursor/plugins": 6,
+      "Alishahryar1/free-claude-code": 7,
+      "NousResearch/hermes-agent": 8,
+      "danieldaeschle/rusty-teams": 9,
+      "KeygraphHQ/shannon": 10,
+      "openai/skills": 11,
+      "longbridge/gpui-kit": 12,
+      "microsoft/markitdown": 13,
+      "paperclipai/paperclip": 14,
+      "google-research/harness2": 15,
+      "openai/plugins": 16,
+      "openai/codex": 17,
+      "AgnesAI-Labs/agnes-harness": 18,
+      "motiondivision/motion": 19,
+      "ocsjs/ocsjs": 20,
+      "shiyu-coder/Kronos": 21,
+      "DeanChensj/jiangshan-map": 22,
+      "Anjok07/ultimatevocalremovergui": 23,
+      "gotify/server": 24,
+      "motion-canvas/motion-canvas": 25
     }
   }
 }
