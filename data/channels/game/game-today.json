@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-15T19:42:25.920624+00:00",
+  "generated_at": "2026-12-16T11:49:54.514036+00:00",
   "source": "rss-auto",
   "releases": [
     {
@@ -227,97 +227,118 @@
   ],
   "hot": [
     {
-      "title": "Danganronpa 2×2 Is Leaking A Month Ahead Of Launch",
-      "category": "爆料",
-      "summary": "Spike Chunsoft’s long-awaited return to the murder mystery series is floating around the internet",
+      "title": "Witcher 4 devs don't just cast celebrities for the sake of i",
+      "category": "行业活动",
+      "summary": "The Game Awards ended up being a big night for the developers at CD Projekt Red, who showed off a new cinematic trailer ahead of The Witcher 4's tentative 2028 release. Fans of the series were drawn in by celebrities such as musician Lady Gaga and actor Travis Fimmel, who will pl",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/witcher-4-zayin-celebrity-characters"
+    },
+    {
+      "title": "007 First Light Is Now Free For Amazon Prime Users, If You C",
+      "category": "重磅新闻",
+      "summary": "Amazon's game streaming service continues to live in the shadows",
       "source": "Kotaku",
-      "url": "https://kotaku.com/danganronpa-2x2-spoilers-leak-survivors-killers-murders-chapters-2001009418"
+      "url": "https://kotaku.com/007-first-light-james-bond-now-free-for-amazon-prime-users-luna-2001009863"
     },
     {
-      "title": "Robert Downey Jr.’s 157-Minute Crime Thriller Deserves a Sec",
+      "title": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Ea",
       "category": "重磅新闻",
-      "summary": "'Avengers: Doomsday' is heading to theaters and fans are back on their Robert Downey Jr. beat! But one thriller deserves its time to shine again.",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/robert-downey-jr-zodiac-best-crime-thriller/"
-    },
-    {
-      "title": "Spider-Verse Officially Gets New Release Ahead of 2027 Film",
-      "category": "重磅新闻",
-      "summary": "Marvel just announced Edge of Spider-Verse, a five-issue anthology comic set in the Spider-Verse continuity.",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/spider-verse-comic-series-2027-marvel/"
-    },
-    {
-      "title": "Path of Exile 2 Players Are Realizing They'll Have to Play a",
-      "category": "重磅新闻",
-      "summary": "After two years of early access, Path of Exile 2 is fully out, with a completed 6-act campaign. And while plenty of players will likely be satisfied after going through the story once, this is the kind of game that people will be coming back to experience seasonally.",
+      "summary": "The song that we help write in GTA 6 has finally been released, and the credits include a nod to Jason's contributions to the very NSFW lyrics.",
       "source": "IGN",
-      "url": "https://www.ign.com/articles/path-of-exile-2-players-are-realizing-theyll-have-to-play-a-long-campaign-over-and-over"
+      "url": "https://www.ign.com/articles/gta-6-real-dimez-song-released-easter-egg-jason-credits"
     },
     {
-      "title": "'We probably made an easy and fun-to-use game engine at the ",
+      "title": "Forget 'Avengers: Doomsday,' a 10-Year-Old Superhero Special",
       "category": "重磅新闻",
-      "summary": "\"Game development is a completely different world to how it was six months ago,\" says Facepunch Studios founder Garry Newman.",
-      "source": "PC Gamer",
-      "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/"
+      "summary": "If you miss the time when the MCU had heart, look no further than another sci-fi franchise's take on the superhero genre.",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/avengers-doomsday-doctor-who-the-return-of-doctor-mysterio-2016-christmas-special/"
     },
     {
-      "title": "Roblox Is Forcing Ads Into Mobile Games And Devs Are Furious",
+      "title": "How Magic: The Gathering's Mirage Block Tutors Changed the G",
       "category": "重磅新闻",
-      "summary": "Pre-roll ads are now starting to appear in some free games as Roblox rolls out the feature on mobile",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/roblox-is-forcing-ads-into-mobile-games-and-devs-are-furious-i-dont-want-this-crap-2001009394"
+      "summary": "Mystical, Worldly, Enlightened, and Vampiric: four spells, thirty years of consequences.",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/magic-the-gathering-mirage-block-tutors/"
     },
     {
-      "title": "The Making of Halo Gets 'Satirical Comedy' Movie Starring Go",
+      "title": "Missing Chapter 1's Carefree Vibe in GTA 6? That's the Point",
       "category": "重磅新闻",
-      "summary": "Halo is finally getting a feature film — well, sort of. The story of how the beloved sci-fi shooter franchise was created is getting the Hollywood treatment in a ‘satirical comedy’ starring Ólafur Darri Ólafsson of Severance fame.",
+      "summary": "The sedate pacing at the start of GTA 6 is a perfect onramp to the Bonnie & Clyde relationship between Jason and Lucia.",
       "source": "IGN",
-      "url": "https://www.ign.com/articles/the-making-of-halo-gets-satirical-comedy-movie-starring-god-of-wars-lafur-darri-lafsson"
+      "url": "https://www.ign.com/articles/missing-chapter-1s-carefree-vibe-in-gta-6-thats-the-point"
     },
     {
-      "title": "Tales Of The Abyss Reprise Brings Back Original Scenario Wri",
+      "title": "Alien: Romulus Sequel Status Remains Uncertain, Report Says",
+      "category": "行业活动",
+      "summary": "The sequel to Alien: Romulus is said to be on hold, with 20th Century Studios going for a new concept from the director of Evil Dead Burn",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/alien-romulus-sequel-status-remains-uncertain/"
+    },
+    {
+      "title": "Arcade Archives Adds A Namco Classic With Ridge Racer 2",
+      "category": "重磅新闻",
+      "summary": "Vroom!Hamster's Arcade Archives has added another title to its growing line-up, and this one's a doozy. Available from 17th December 2026, Ridge Racer 2 will be playable on both Switch 1 and 2.Originally released in June 1994, Ridge Racer 2 was basically more of the same after th",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/arcade-archives-adds-a-namco-classic-with-ridge-racer-2"
+    },
+    {
+      "title": "Fire Emblem: Fortunes Weave's second Expansion Pass update i",
       "category": "游戏更新",
-      "summary": "A glass marble in a patch of sunshine",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/tales-of-the-abyss-reprise-brings-back-original-scenario-writer-composer-and-yes-bump-of-chicken-2001009351"
+      "summary": "As Nintendo teased last week, Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass is now live. The downloadable content, which arrives as part of the 1.2.0 update, is available to add to your game right now. As promised in previous updates, this new bit of the Expansion Pas",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions"
     },
     {
-      "title": "Director of Marvel’s Next Cosmic Adventure Teases an X-Men C",
-      "category": "游戏更新",
-      "summary": "Nova director Michael Waldron gives an update on his MCU film, which is being developed alongside X-Men and other future Marvel movies.",
+      "title": "Armored Core 6 Fires of Rubicon quadruples its player number",
+      "category": "行业活动",
+      "summary": "The reveal of Armored Core Prisoner's Vigil at The Game Awards 2026 last Friday was one of the show's biggest surprises. We'd suspected FromSoftware to be making an announcement, but we didn't expect that to be a new Armored Core game. Read more",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal"
+    },
+    {
+      "title": "8 'Far Side' Comics That Prove Gary Larson Didn’t Need Cows ",
+      "category": "重磅新闻",
+      "summary": "Gary Larson featured cows frequently in his comic strip The Far Side, but he also poked fun at other farm animals. Here are eight examples.",
       "source": "Polygon",
-      "url": "https://www.polygon.com/marvel-nova-movie-potential-x-men-charcters/"
+      "url": "https://www.polygon.com/funniest-far-side-farm-animals-comic-strips-withou-cows/"
     },
     {
-      "title": "Exodus: Here’s What Comes in Each Edition",
-      "category": "重磅新闻",
-      "summary": "Exodus: Here’s What Comes in Each Edition",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/exodus-game-where-to-buy"
-    },
-    {
-      "title": "Halo Is Officially Getting a Movie, but Not in the Way We Ex",
-      "category": "重磅新闻",
-      "summary": "Bungie is getting a “satirical comedy” film that documents the origins of Halo.",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/halo-bungie-origin-movie-satirical-comedy/"
-    },
-    {
-      "title": "10 Things We Just Learned About The Witcher 4",
-      "category": "重磅新闻",
-      "summary": "It's Ciri's time to shine",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/10-things-we-know-about-the-witcher-4-2001009383"
+      "title": "Pragmata Has Just Hit Another Sales Milestone",
+      "category": "市场热点",
+      "summary": "Three million sales and counting.Capcom has delivered an outstanding lineup of games in 2026, and one of the many highlights was its new IP Pragmata.Read the full article on nintendolife.com",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone"
     }
   ],
   "studios": [
     {
+      "company": "Take-Two / Rockstar",
+      "title": "Between the recording-breaking launch of GTA 6 and a renewed",
+      "summary": "The Game Awards 2026 showed that there's still a big appetite for single-player games. With Grand Theft Auto 6 taking home the vast majority of awards it was nominated for - and multiple developers speaking on the continued appeal of single player experiences - it felt like a ral",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact"
+    },
+    {
+      "company": "微软 / Xbox",
+      "title": "Pragmata surpasses 3 million copies sold, proving that playe",
+      "summary": "What they want is Xbox 360-era third-person shooters with a cool twist.",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/"
+    },
+    {
+      "company": "索尼 / SIE",
+      "title": "Until Dawn 2 isn't going to run at 60fps even on PS5 Pro, th",
+      "summary": "Until Dawn 2, the sequel to 2015's Until Dawn, is only going to run at 30fps, it seems - on both PlayStation 5 and PS5 Pro. The game's PlayStation Store page confirmed it does not offer graphic mode options on either console. Read more",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro"
+    },
+    {
       "company": "任天堂",
-      "title": "Best Buy Has the Legend of Zelda 40th Anniversary Edition Sw",
-      "summary": "The Legend of Zelda 40th Anniversary Edition Switch 2 is available by invitation at Best Buy. If you're hoping to buy it (for $519.99), be quick to put in your request.",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/best-buy-has-the-legend-of-zelda-40th-anniversary-edition-switch-2-available-via-invite"
+      "title": "Guardians Of The Galaxy Update Improves Switch 2 Performance",
+      "summary": "Encore!Eidos Montreal has released a fresh update for Marvel's Guardians of the Galaxy: Encore Edition, and it's all about improving the Switch 2 performance.As shared on the game's social media accounts yesterday, the Encore Edition has been bumped up to ver. 1.3. The good news ",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/guardians-of-the-galaxy-update-improves-switch-2-performance-here-are-the-patch-notes"
     },
     {
       "company": "网易游戏",
@@ -325,34 +346,6 @@
       "summary": "It's a minefield out there.",
       "source": "PC Gamer",
       "url": "https://www.pcgamer.com/games/third-person-shooter/marvel-rivals-has-a-throwing-epidemic-but-netease-has-acted-quickly-banning-several-accounts-found-guilty-of-intentional-deranking/"
-    },
-    {
-      "company": "微软 / Xbox",
-      "title": "Xbox Labs' first project is a faster PC app, which the compa",
-      "summary": "Some suspect the app has been vibe-coded.",
-      "source": "PC Gamer",
-      "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/"
-    },
-    {
-      "company": "Take-Two / Rockstar",
-      "title": "Trying To Get To The Bottom Of One Of GTA 6′s Most Debated F",
-      "summary": "That dark vignette at the top of the screen in GTA 6 isn't there because Jason and Lucia need to sleep",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/trying-to-get-to-the-bottom-of-one-of-gta-6s-most-debated-features-2001009336"
-    },
-    {
-      "company": "索尼 / SIE",
-      "title": "Seasons greetings 2026 from PlayStation Blog and friends",
-      "summary": "2026 may be coming to a close, but we can’t help taking a look back to celebrate this incredible year in gaming. The PlayStation Blog team wants to thank you for your support throughout the year, and wish you happy holidays. Joining us in wishing warm seasons greetings are our ta",
-      "source": "PlayStation Blog",
-      "url": "https://blog.playstation.com/2026/12/15/seasons-greetings-2026-from-playstation-blog-and-friends/"
-    },
-    {
-      "company": "Square Enix",
-      "title": "Square Enix Will Allow AI-Assisted Submissions In New Indie ",
-      "summary": "15 winning entries will receive cash prizes and publishing support, no matter how vibecoded they may be",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/square-enix-will-allow-ai-assisted-submissions-in-new-indie-gaming-contest-2001008735"
     },
     {
       "company": "卡普空 / Capcom",
