@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-15": {
-      "GoogleChrome/modern-web-guidance-src": 1,
-      "alibaba/open-code-review": 2,
-      "ChromeDevTools/chrome-devtools-mcp": 3,
-      "we-promise/sure": 4,
-      "openai/codex-security": 5,
-      "tradermonty/claude-trading-skills": 6,
-      "dream-num/univer": 7,
-      "tailscale/tailcat": 8,
-      "Likely7/Veyra-NRVideo": 9,
-      "addyosmani/agent-skills": 10,
-      "backnotprop/plannotator": 11,
-      "Alishahryar1/free-claude-code": 12,
-      "block/buzz": 13,
-      "martin-olivier/airgorah": 14,
-      "ModernRelay/omnigraph": 15,
-      "CopilotKit/OpenBot": 16,
-      "anthropics/claude-plugins-official": 17,
-      "NVIDIA/SkillEvaluator": 18,
-      "andrewyng/openworker": 19,
-      "headroomlabs-ai/headroom": 20,
-      "pnnbao97/VieNeu-TTS": 21,
-      "aaif-goose/goose": 22,
-      "QwenLM/qwen-code": 23,
-      "tailscale/tailscale": 24,
-      "a2ui-project/a2ui": 25
-    },
     "2026-11-16": {
       "GoogleChrome/modern-web-guidance-src": 1,
       "dream-num/univer": 2,
@@ -809,6 +782,33 @@
       "Anjok07/ultimatevocalremovergui": 23,
       "gotify/server": 24,
       "motion-canvas/motion-canvas": 25
+    },
+    "2026-12-16": {
+      "BitterSecurity/Decepticon": 1,
+      "heygen-com/hyperframes": 2,
+      "twobirdsfly/Hentai-Park": 3,
+      "BaaRai/ARTEX": 4,
+      "horizon-rust/horizon": 5,
+      "openai/plugins": 6,
+      "Zaneris/passenger": 7,
+      "yetone/magpie": 8,
+      "addyosmani/agent-skills": 9,
+      "commaai/openpilot": 10,
+      "t8y2/dbx": 11,
+      "anthropics/knowledge-work-plugins": 12,
+      "jamwithai/production-agentic-rag-course": 13,
+      "ardia-browser/ardia": 14,
+      "shanraisshan/claude-code-best-practice": 15,
+      "beenuar/AiSOC": 16,
+      "maboloshi/github-chinese": 17,
+      "motiondivision/motion": 18,
+      "sqfcyily/deva": 19,
+      "HelixDB/helix-foundry": 20,
+      "Wei-Shaw/sub2api": 21,
+      "motion-canvas/motion-canvas": 22,
+      "google-research/timesfm": 23,
+      "promptfoo/promptfoo": 24,
+      "aquasecurity/trivy": 25
     }
   }
 }
