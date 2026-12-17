@@ -3,8 +3,8 @@
   "repos": {
     "twobirdsfly/Hentai-Park": {
       "best_rank": 1,
-      "appearances": 3,
-      "total_today_stars": 7902,
+      "appearances": 4,
+      "total_today_stars": 9761,
       "language": "TypeScript",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "owner_avatar": "https://avatars.githubusercontent.com/u/96719161?v=4",
@@ -12,8 +12,8 @@
     },
     "heygen-com/hyperframes": {
       "best_rank": 1,
-      "appearances": 3,
-      "total_today_stars": 8045,
+      "appearances": 4,
+      "total_today_stars": 10163,
       "language": "TypeScript",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/65394575?v=4",
@@ -30,8 +30,8 @@
     },
     "BaaRai/ARTEX": {
       "best_rank": 4,
-      "appearances": 3,
-      "total_today_stars": 3769,
+      "appearances": 4,
+      "total_today_stars": 5045,
       "language": "Go",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
@@ -201,8 +201,8 @@
     },
     "addyosmani/agent-skills": {
       "best_rank": 9,
-      "appearances": 2,
-      "total_today_stars": 585,
+      "appearances": 3,
+      "total_today_stars": 949,
       "language": "JavaScript",
       "description": "Production-grade engineering skills for AI coding agents.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/110953?v=4",
@@ -228,8 +228,8 @@
     },
     "BitterSecurity/Decepticon": {
       "best_rank": 1,
-      "appearances": 2,
-      "total_today_stars": 4304,
+      "appearances": 3,
+      "total_today_stars": 6918,
       "language": "Python",
       "description": "Autonomous Hacking Agent for Red Team",
       "owner_avatar": "https://avatars.githubusercontent.com/u/211282590?v=4",
@@ -237,8 +237,8 @@
     },
     "horizon-rust/horizon": {
       "best_rank": 5,
-      "appearances": 2,
-      "total_today_stars": 2255,
+      "appearances": 3,
+      "total_today_stars": 3295,
       "language": "Rust",
       "description": "Minecraft 26.3 rewritten in Rust.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/349008135?v=4",
@@ -291,8 +291,8 @@
     },
     "openai/plugins": {
       "best_rank": 6,
-      "appearances": 2,
-      "total_today_stars": 853,
+      "appearances": 3,
+      "total_today_stars": 1473,
       "language": "JavaScript",
       "description": "OpenAI Plugins",
       "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
@@ -308,9 +308,9 @@
       "html_url": "https://github.com/AgnesAI-Labs/agnes-harness"
     },
     "motiondivision/motion": {
-      "best_rank": 18,
-      "appearances": 2,
-      "total_today_stars": 285,
+      "best_rank": 17,
+      "appearances": 3,
+      "total_today_stars": 405,
       "language": "TypeScript",
       "description": "A modern animation library for React and JavaScript",
       "owner_avatar": "https://avatars.githubusercontent.com/u/84441432?v=4",
@@ -353,9 +353,9 @@
       "html_url": "https://github.com/gotify/server"
     },
     "motion-canvas/motion-canvas": {
-      "best_rank": 22,
-      "appearances": 2,
-      "total_today_stars": 165,
+      "best_rank": 18,
+      "appearances": 3,
+      "total_today_stars": 270,
       "language": "TypeScript",
       "description": "Visualize Your Ideas With Code",
       "owner_avatar": "https://avatars.githubusercontent.com/u/107069270?v=4",
@@ -363,8 +363,8 @@
     },
     "Zaneris/passenger": {
       "best_rank": 7,
-      "appearances": 1,
-      "total_today_stars": 521,
+      "appearances": 2,
+      "total_today_stars": 1044,
       "language": "C#",
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1270698?v=4",
@@ -372,8 +372,8 @@
     },
     "yetone/magpie": {
       "best_rank": 8,
-      "appearances": 1,
-      "total_today_stars": 404,
+      "appearances": 2,
+      "total_today_stars": 808,
       "language": "Go",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
@@ -381,8 +381,8 @@
     },
     "commaai/openpilot": {
       "best_rank": 10,
-      "appearances": 1,
-      "total_today_stars": 314,
+      "appearances": 2,
+      "total_today_stars": 673,
       "language": "Python",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/16128714?v=4",
@@ -390,8 +390,8 @@
     },
     "t8y2/dbx": {
       "best_rank": 11,
-      "appearances": 1,
-      "total_today_stars": 191,
+      "appearances": 2,
+      "total_today_stars": 382,
       "language": "Rust",
       "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "owner_avatar": "https://avatars.githubusercontent.com/u/77960507?v=4",
@@ -399,8 +399,8 @@
     },
     "anthropics/knowledge-work-plugins": {
       "best_rank": 12,
-      "appearances": 1,
-      "total_today_stars": 181,
+      "appearances": 2,
+      "total_today_stars": 377,
       "language": "Python",
       "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
       "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
@@ -408,8 +408,8 @@
     },
     "jamwithai/production-agentic-rag-course": {
       "best_rank": 13,
-      "appearances": 1,
-      "total_today_stars": 170,
+      "appearances": 2,
+      "total_today_stars": 343,
       "language": "Python",
       "description": "",
       "owner_avatar": "https://avatars.githubusercontent.com/u/186450365?v=4",
@@ -417,17 +417,17 @@
     },
     "ardia-browser/ardia": {
       "best_rank": 14,
-      "appearances": 1,
-      "total_today_stars": 166,
+      "appearances": 2,
+      "total_today_stars": 332,
       "language": "Rust",
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/355555179?v=4",
       "html_url": "https://github.com/ardia-browser/ardia"
     },
     "shanraisshan/claude-code-best-practice": {
-      "best_rank": 15,
-      "appearances": 1,
-      "total_today_stars": 160,
+      "best_rank": 6,
+      "appearances": 2,
+      "total_today_stars": 913,
       "language": "HTML",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "owner_avatar": "https://avatars.githubusercontent.com/u/11731897?v=4",
@@ -435,17 +435,17 @@
     },
     "beenuar/AiSOC": {
       "best_rank": 16,
-      "appearances": 1,
-      "total_today_stars": 153,
+      "appearances": 2,
+      "total_today_stars": 207,
       "language": "Python",
       "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/19245630?v=4",
       "html_url": "https://github.com/beenuar/AiSOC"
     },
     "maboloshi/github-chinese": {
-      "best_rank": 17,
-      "appearances": 1,
-      "total_today_stars": 136,
+      "best_rank": 16,
+      "appearances": 2,
+      "total_today_stars": 284,
       "language": "JavaScript",
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "owner_avatar": "https://avatars.githubusercontent.com/u/7850715?v=4",
@@ -453,8 +453,8 @@
     },
     "sqfcyily/deva": {
       "best_rank": 19,
-      "appearances": 1,
-      "total_today_stars": 84,
+      "appearances": 2,
+      "total_today_stars": 166,
       "language": "TypeScript",
       "description": "对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。",
       "owner_avatar": "https://avatars.githubusercontent.com/u/38500955?v=4",
@@ -462,17 +462,17 @@
     },
     "HelixDB/helix-foundry": {
       "best_rank": 20,
-      "appearances": 1,
-      "total_today_stars": 80,
+      "appearances": 2,
+      "total_today_stars": 158,
       "language": "Go",
       "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/189895202?v=4",
       "html_url": "https://github.com/HelixDB/helix-foundry"
     },
     "Wei-Shaw/sub2api": {
-      "best_rank": 21,
-      "appearances": 1,
-      "total_today_stars": 79,
+      "best_rank": 19,
+      "appearances": 2,
+      "total_today_stars": 183,
       "language": "Go",
       "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
       "owner_avatar": "https://avatars.githubusercontent.com/u/26101719?v=4",
@@ -480,8 +480,8 @@
     },
     "google-research/timesfm": {
       "best_rank": 23,
-      "appearances": 1,
-      "total_today_stars": 56,
+      "appearances": 2,
+      "total_today_stars": 106,
       "language": "Python",
       "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/43830688?v=4",
@@ -489,8 +489,8 @@
     },
     "promptfoo/promptfoo": {
       "best_rank": 24,
-      "appearances": 1,
-      "total_today_stars": 52,
+      "appearances": 2,
+      "total_today_stars": 104,
       "language": "TypeScript",
       "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/137907881?v=4",
@@ -504,6 +504,15 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "owner_avatar": "https://avatars.githubusercontent.com/u/12783832?v=4",
       "html_url": "https://github.com/aquasecurity/trivy"
+    },
+    "konvajs/konva": {
+      "best_rank": 22,
+      "appearances": 1,
+      "total_today_stars": 59,
+      "language": "TypeScript",
+      "description": "Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/10717820?v=4",
+      "html_url": "https://github.com/konvajs/konva"
     }
   }
 }

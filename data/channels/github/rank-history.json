@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-16": {
-      "GoogleChrome/modern-web-guidance-src": 1,
-      "dream-num/univer": 2,
-      "backnotprop/plannotator": 3,
-      "ChromeDevTools/chrome-devtools-mcp": 4,
-      "tradermonty/claude-trading-skills": 5,
-      "alibaba/open-code-review": 6,
-      "martin-olivier/airgorah": 7,
-      "tashfeenahmed/freellmapi": 8,
-      "Tencent/LoopForge": 9,
-      "ag-ui-protocol/ag-ui": 10,
-      "maillab/cloud-mail": 11,
-      "google-labs-code/stitch-skills": 12,
-      "tailscale/tailcat": 13,
-      "antithesishq/bombadil": 14,
-      "ModernRelay/omnigraph": 15,
-      "andrewyng/openworker": 16,
-      "SnailSploit/Claude-Red": 17,
-      "bojieli/ai-infra-book": 18,
-      "NVIDIA/SkillEvaluator": 19,
-      "motion-canvas/motion-canvas": 20,
-      "nolly-studio/cult-ui": 21,
-      "HKUDS/Vibe-Trading": 22,
-      "ManimCommunity/manim": 23,
-      "PrefectHQ/fastmcp": 24,
-      "motiondivision/motion": 25
-    },
     "2026-11-17": {
       "dream-num/univer": 1,
       "GoogleChrome/modern-web-guidance-src": 2,
@@ -809,6 +782,33 @@
       "google-research/timesfm": 23,
       "promptfoo/promptfoo": 24,
       "aquasecurity/trivy": 25
+    },
+    "2026-12-17": {
+      "BitterSecurity/Decepticon": 1,
+      "heygen-com/hyperframes": 2,
+      "twobirdsfly/Hentai-Park": 3,
+      "BaaRai/ARTEX": 4,
+      "horizon-rust/horizon": 5,
+      "shanraisshan/claude-code-best-practice": 6,
+      "openai/plugins": 7,
+      "Zaneris/passenger": 8,
+      "yetone/magpie": 9,
+      "addyosmani/agent-skills": 10,
+      "commaai/openpilot": 11,
+      "anthropics/knowledge-work-plugins": 12,
+      "t8y2/dbx": 13,
+      "jamwithai/production-agentic-rag-course": 14,
+      "ardia-browser/ardia": 15,
+      "maboloshi/github-chinese": 16,
+      "motiondivision/motion": 17,
+      "motion-canvas/motion-canvas": 18,
+      "Wei-Shaw/sub2api": 19,
+      "sqfcyily/deva": 20,
+      "HelixDB/helix-foundry": 21,
+      "konvajs/konva": 22,
+      "beenuar/AiSOC": 23,
+      "promptfoo/promptfoo": 24,
+      "google-research/timesfm": 25
     }
   }
 }
