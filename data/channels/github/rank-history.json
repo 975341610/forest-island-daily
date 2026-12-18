@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-17": {
-      "dream-num/univer": 1,
-      "GoogleChrome/modern-web-guidance-src": 2,
-      "Tencent/LoopForge": 3,
-      "alibaba/open-code-review": 4,
-      "NVIDIA/SkillEvaluator": 5,
-      "ChromeDevTools/chrome-devtools-mcp": 6,
-      "tradermonty/claude-trading-skills": 7,
-      "ag-ui-protocol/ag-ui": 8,
-      "backnotprop/plannotator": 9,
-      "google-labs-code/stitch-skills": 10,
-      "google-research/paper-orchestra": 11,
-      "ifixai-ai/iFixAi": 12,
-      "DeanChensj/jiangshan-map": 13,
-      "elie222/rakazo": 14,
-      "bilawalsidhu/gods-eye-view": 15,
-      "martin-olivier/airgorah": 16,
-      "ModernRelay/omnigraph": 17,
-      "rust-lang/rust": 18,
-      "maillab/cloud-mail": 19,
-      "mvanhorn/last30days-skill": 20,
-      "huggingface/transformers": 21,
-      "openai/whisper": 22,
-      "agent-substrate/substrate": 23,
-      "kubernetes/kubernetes": 24,
-      "golang/go": 25
-    },
     "2026-11-18": {
       "dream-num/univer": 1,
       "ag-ui-protocol/ag-ui": 2,
@@ -809,6 +782,33 @@
       "beenuar/AiSOC": 23,
       "promptfoo/promptfoo": 24,
       "google-research/timesfm": 25
+    },
+    "2026-12-18": {
+      "heygen-com/hyperframes": 1,
+      "BitterSecurity/Decepticon": 2,
+      "shanraisshan/claude-code-best-practice": 3,
+      "openai/plugins": 4,
+      "morluto/rea": 5,
+      "horizon-rust/horizon": 6,
+      "yetone/magpie": 7,
+      "Zaneris/passenger": 8,
+      "jamwithai/production-agentic-rag-course": 9,
+      "aquasecurity/trivy": 10,
+      "yikart/AiToEarn": 11,
+      "truefoundry/trueforge": 12,
+      "FortoGraphy/prism-download-manager": 13,
+      "google-gemini/gemini-skills": 14,
+      "t8y2/dbx": 15,
+      "commaai/openpilot": 16,
+      "addyosmani/agent-skills": 17,
+      "maboloshi/github-chinese": 18,
+      "storytold/pdfcraft": 19,
+      "ardia-browser/ardia": 20,
+      "vxcontrol/pentagi": 21,
+      "elder-plinius/T3MP3ST": 22,
+      "anthropics/knowledge-work-plugins": 23,
+      "poteto/hiring-without-whiteboards": 24,
+      "cloudflare/cloudflare-os": 25
     }
   }
 }
