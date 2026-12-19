@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-18": {
-      "dream-num/univer": 1,
-      "ag-ui-protocol/ag-ui": 2,
-      "google-research/paper-orchestra": 3,
-      "stablyai/orca": 4,
-      "DeanChensj/jiangshan-map": 5,
-      "NVIDIA/SkillEvaluator": 6,
-      "alibaba/open-code-review": 7,
-      "pbakaus/impeccable": 8,
-      "tradermonty/claude-trading-skills": 9,
-      "mvanhorn/last30days-skill": 10,
-      "backnotprop/plannotator": 11,
-      "Graphify-Labs/graphify": 12,
-      "getarcaneapp/arcane": 13,
-      "tashfeenahmed/freellmapi": 14,
-      "Tencent/LoopForge": 15,
-      "ChromeDevTools/chrome-devtools-mcp": 16,
-      "antithesishq/bombadil": 17,
-      "google-labs-code/stitch-skills": 18,
-      "nightly-labs/openbot": 19,
-      "usestrix/strix": 20,
-      "citrolabs/ego-lite": 21,
-      "cursor/plugins": 22,
-      "jingyaogong/minimind": 23,
-      "elie222/rakazo": 24,
-      "lodash/lodash": 25
-    },
     "2026-11-19": {
       "google-research/paper-orchestra": 1,
       "pingdotgg/t3code": 2,
@@ -809,6 +782,33 @@
       "anthropics/knowledge-work-plugins": 23,
       "poteto/hiring-without-whiteboards": 24,
       "cloudflare/cloudflare-os": 25
+    },
+    "2026-12-19": {
+      "stablyai/orca": 1,
+      "shanraisshan/claude-code-best-practice": 2,
+      "morluto/rea": 3,
+      "openai/plugins": 4,
+      "commaai/openpilot": 5,
+      "google-gemini/gemini-skills": 6,
+      "0x4m4/hexstrike-ai": 7,
+      "yikart/AiToEarn": 8,
+      "pbakaus/impeccable": 9,
+      "yetone/magpie": 10,
+      "aquasecurity/trivy": 11,
+      "garrytan/gstack": 12,
+      "ardia-browser/ardia": 13,
+      "maboloshi/github-chinese": 14,
+      "longbridge/nsh": 15,
+      "tailscale/tailscale": 16,
+      "grapedjuice/ytm-rs": 17,
+      "davidondrej/cloudroom": 18,
+      "shadcn-ui/ui": 19,
+      "anthropics/claude-plugins-official": 20,
+      "Wei-Shaw/sub2api": 21,
+      "chinese-poetry/chinese-poetry": 22,
+      "langgenius/dify": 23,
+      "Tencent/LoopForge": 24,
+      "unitycatalog/unitycatalog": 25
     }
   }
 }

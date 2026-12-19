@@ -291,8 +291,8 @@
     },
     "openai/plugins": {
       "best_rank": 4,
-      "appearances": 4,
-      "total_today_stars": 2721,
+      "appearances": 5,
+      "total_today_stars": 3857,
       "language": "JavaScript",
       "description": "OpenAI Plugins",
       "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
@@ -372,17 +372,17 @@
     },
     "yetone/magpie": {
       "best_rank": 7,
-      "appearances": 3,
-      "total_today_stars": 1208,
+      "appearances": 4,
+      "total_today_stars": 1540,
       "language": "Go",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
       "html_url": "https://github.com/yetone/magpie"
     },
     "commaai/openpilot": {
-      "best_rank": 10,
-      "appearances": 3,
-      "total_today_stars": 891,
+      "best_rank": 5,
+      "appearances": 4,
+      "total_today_stars": 1610,
       "language": "Python",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/16128714?v=4",
@@ -416,18 +416,18 @@
       "html_url": "https://github.com/jamwithai/production-agentic-rag-course"
     },
     "ardia-browser/ardia": {
-      "best_rank": 14,
-      "appearances": 3,
-      "total_today_stars": 475,
+      "best_rank": 13,
+      "appearances": 4,
+      "total_today_stars": 660,
       "language": "Rust",
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/355555179?v=4",
       "html_url": "https://github.com/ardia-browser/ardia"
     },
     "shanraisshan/claude-code-best-practice": {
-      "best_rank": 3,
-      "appearances": 3,
-      "total_today_stars": 2178,
+      "best_rank": 2,
+      "appearances": 4,
+      "total_today_stars": 3362,
       "language": "HTML",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "owner_avatar": "https://avatars.githubusercontent.com/u/11731897?v=4",
@@ -443,9 +443,9 @@
       "html_url": "https://github.com/beenuar/AiSOC"
     },
     "maboloshi/github-chinese": {
-      "best_rank": 16,
-      "appearances": 3,
-      "total_today_stars": 462,
+      "best_rank": 14,
+      "appearances": 4,
+      "total_today_stars": 624,
       "language": "JavaScript",
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "owner_avatar": "https://avatars.githubusercontent.com/u/7850715?v=4",
@@ -471,8 +471,8 @@
     },
     "Wei-Shaw/sub2api": {
       "best_rank": 19,
-      "appearances": 2,
-      "total_today_stars": 183,
+      "appearances": 3,
+      "total_today_stars": 257,
       "language": "Go",
       "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
       "owner_avatar": "https://avatars.githubusercontent.com/u/26101719?v=4",
@@ -498,8 +498,8 @@
     },
     "aquasecurity/trivy": {
       "best_rank": 10,
-      "appearances": 2,
-      "total_today_stars": 417,
+      "appearances": 3,
+      "total_today_stars": 740,
       "language": "Go",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "owner_avatar": "https://avatars.githubusercontent.com/u/12783832?v=4",
@@ -515,18 +515,18 @@
       "html_url": "https://github.com/konvajs/konva"
     },
     "morluto/rea": {
-      "best_rank": 5,
-      "appearances": 1,
-      "total_today_stars": 1215,
+      "best_rank": 3,
+      "appearances": 2,
+      "total_today_stars": 2378,
       "language": "TypeScript",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "owner_avatar": "https://avatars.githubusercontent.com/u/76467478?v=4",
       "html_url": "https://github.com/morluto/rea"
     },
     "yikart/AiToEarn": {
-      "best_rank": 11,
-      "appearances": 1,
-      "total_today_stars": 321,
+      "best_rank": 8,
+      "appearances": 2,
+      "total_today_stars": 802,
       "language": "TypeScript",
       "description": "Let's use AI to Earn!",
       "owner_avatar": "https://avatars.githubusercontent.com/u/194770693?v=4",
@@ -551,9 +551,9 @@
       "html_url": "https://github.com/FortoGraphy/prism-download-manager"
     },
     "google-gemini/gemini-skills": {
-      "best_rank": 14,
-      "appearances": 1,
-      "total_today_stars": 265,
+      "best_rank": 6,
+      "appearances": 2,
+      "total_today_stars": 983,
       "language": "Python",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "owner_avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
@@ -603,6 +603,132 @@
       "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/314135?v=4",
       "html_url": "https://github.com/cloudflare/cloudflare-os"
+    },
+    "stablyai/orca": {
+      "best_rank": 1,
+      "appearances": 1,
+      "total_today_stars": 2729,
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
+      "html_url": "https://github.com/stablyai/orca"
+    },
+    "0x4m4/hexstrike-ai": {
+      "best_rank": 7,
+      "appearances": 1,
+      "total_today_stars": 654,
+      "language": "Python",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/127080303?v=4",
+      "html_url": "https://github.com/0x4m4/hexstrike-ai"
+    },
+    "pbakaus/impeccable": {
+      "best_rank": 9,
+      "appearances": 1,
+      "total_today_stars": 418,
+      "language": "Rust",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/43004?v=4",
+      "html_url": "https://github.com/pbakaus/impeccable"
+    },
+    "garrytan/gstack": {
+      "best_rank": 12,
+      "appearances": 1,
+      "total_today_stars": 224,
+      "language": "TypeScript",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/19957?v=4",
+      "html_url": "https://github.com/garrytan/gstack"
+    },
+    "longbridge/nsh": {
+      "best_rank": 15,
+      "appearances": 1,
+      "total_today_stars": 155,
+      "language": "Rust",
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/68419756?v=4",
+      "html_url": "https://github.com/longbridge/nsh"
+    },
+    "tailscale/tailscale": {
+      "best_rank": 16,
+      "appearances": 1,
+      "total_today_stars": 96,
+      "language": "Go",
+      "description": "The easiest, most secure way to use WireGuard and 2FA.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/48932923?v=4",
+      "html_url": "https://github.com/tailscale/tailscale"
+    },
+    "grapedjuice/ytm-rs": {
+      "best_rank": 17,
+      "appearances": 1,
+      "total_today_stars": 92,
+      "language": "Rust",
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/82706397?v=4",
+      "html_url": "https://github.com/grapedjuice/ytm-rs"
+    },
+    "davidondrej/cloudroom": {
+      "best_rank": 18,
+      "appearances": 1,
+      "total_today_stars": 87,
+      "language": "TypeScript",
+      "description": "Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/131768515?v=4",
+      "html_url": "https://github.com/davidondrej/cloudroom"
+    },
+    "shadcn-ui/ui": {
+      "best_rank": 19,
+      "appearances": 1,
+      "total_today_stars": 85,
+      "language": "TypeScript",
+      "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/139895814?v=4",
+      "html_url": "https://github.com/shadcn-ui/ui"
+    },
+    "anthropics/claude-plugins-official": {
+      "best_rank": 20,
+      "appearances": 1,
+      "total_today_stars": 75,
+      "language": "Python",
+      "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
+      "html_url": "https://github.com/anthropics/claude-plugins-official"
+    },
+    "chinese-poetry/chinese-poetry": {
+      "best_rank": 22,
+      "appearances": 1,
+      "total_today_stars": 72,
+      "language": "JavaScript",
+      "description": "The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库,  唐宋两朝近一万四千古诗人,  接近5.5万首唐诗加26万宋诗.  两宋时期1564位词人，21050首词。",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/30764933?v=4",
+      "html_url": "https://github.com/chinese-poetry/chinese-poetry"
+    },
+    "langgenius/dify": {
+      "best_rank": 23,
+      "appearances": 1,
+      "total_today_stars": 69,
+      "language": "Python",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/127165244?v=4",
+      "html_url": "https://github.com/langgenius/dify"
+    },
+    "Tencent/LoopForge": {
+      "best_rank": 24,
+      "appearances": 1,
+      "total_today_stars": 69,
+      "language": "Go",
+      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/18461506?v=4",
+      "html_url": "https://github.com/Tencent/LoopForge"
+    },
+    "unitycatalog/unitycatalog": {
+      "best_rank": 25,
+      "appearances": 1,
+      "total_today_stars": 68,
+      "language": "Java",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/171874451?v=4",
+      "html_url": "https://github.com/unitycatalog/unitycatalog"
     }
   }
 }
