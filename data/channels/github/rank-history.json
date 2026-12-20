@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-19": {
-      "google-research/paper-orchestra": 1,
-      "pingdotgg/t3code": 2,
-      "dream-num/univer": 3,
-      "mvanhorn/last30days-skill": 4,
-      "Tencent/LoopForge": 5,
-      "jingyaogong/minimind": 6,
-      "alibaba/open-code-review": 7,
-      "getarcaneapp/arcane": 8,
-      "p-e-w/heretic": 9,
-      "ag-ui-protocol/ag-ui": 10,
-      "XiaoYouChR/Ghost-Downloader-3": 11,
-      "backnotprop/plannotator": 12,
-      "HKUDS/CLI-Anything": 13,
-      "agent-substrate/substrate": 14,
-      "google-labs-code/stitch-skills": 15,
-      "n8n-io/n8n": 16,
-      "cursor/plugins": 17,
-      "NVIDIA/SkillEvaluator": 18,
-      "jquery/jquery": 19,
-      "astral-sh/uv": 20,
-      "nvm-sh/nvm": 21,
-      "Vincentwei1021/video-shotcraft": 22,
-      "appwrite/appwrite": 23,
-      "DeanChensj/jiangshan-map": 24,
-      "nestjs/nest": 25
-    },
     "2026-11-20": {
       "google-research/paper-orchestra": 1,
       "mvanhorn/last30days-skill": 2,
@@ -809,6 +782,33 @@
       "langgenius/dify": 23,
       "Tencent/LoopForge": 24,
       "unitycatalog/unitycatalog": 25
+    },
+    "2026-12-20": {
+      "google-gemini/gemini-skills": 1,
+      "commaai/openpilot": 2,
+      "openai/plugins": 3,
+      "google/GNM": 4,
+      "NVIDIA/physicsnemo": 5,
+      "0x4m4/hexstrike-ai": 6,
+      "yetone/magpie": 7,
+      "yikart/AiToEarn": 8,
+      "aquasecurity/trivy": 9,
+      "p-e-w/heretic": 10,
+      "FortoGraphy/prism-download-manager": 11,
+      "immich-app/immich": 12,
+      "cube-js/cube": 13,
+      "CloakHQ/CloakBrowser": 14,
+      "ardia-browser/ardia": 15,
+      "seemoo-lab/openhaystack": 16,
+      "Anil-matcha/open-skydive": 17,
+      "Armur-Ai/Pentest-Swarm-AI": 18,
+      "longbridge/nsh": 19,
+      "Shubhamsaboo/awesome-llm-apps": 20,
+      "betterleaks/betterleaks": 21,
+      "ag-ui-protocol/ag-ui": 22,
+      "helloyanis/age-verification-bypass": 23,
+      "HKUDS/Vibe-Trading": 24,
+      "openbq-org/OpenBB": 25
     }
   }
 }

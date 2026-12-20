@@ -165,8 +165,8 @@
     },
     "Shubhamsaboo/awesome-llm-apps": {
       "best_rank": 19,
-      "appearances": 1,
-      "total_today_stars": 259,
+      "appearances": 2,
+      "total_today_stars": 370,
       "language": "Python",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/31396011?v=4",
@@ -290,9 +290,9 @@
       "html_url": "https://github.com/microsoft/markitdown"
     },
     "openai/plugins": {
-      "best_rank": 4,
-      "appearances": 5,
-      "total_today_stars": 3857,
+      "best_rank": 3,
+      "appearances": 6,
+      "total_today_stars": 4212,
       "language": "JavaScript",
       "description": "OpenAI Plugins",
       "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
@@ -372,17 +372,17 @@
     },
     "yetone/magpie": {
       "best_rank": 7,
-      "appearances": 4,
-      "total_today_stars": 1540,
+      "appearances": 5,
+      "total_today_stars": 1805,
       "language": "Go",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
       "html_url": "https://github.com/yetone/magpie"
     },
     "commaai/openpilot": {
-      "best_rank": 5,
-      "appearances": 4,
-      "total_today_stars": 1610,
+      "best_rank": 2,
+      "appearances": 5,
+      "total_today_stars": 1992,
       "language": "Python",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/16128714?v=4",
@@ -417,8 +417,8 @@
     },
     "ardia-browser/ardia": {
       "best_rank": 13,
-      "appearances": 4,
-      "total_today_stars": 660,
+      "appearances": 5,
+      "total_today_stars": 790,
       "language": "Rust",
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/355555179?v=4",
@@ -497,9 +497,9 @@
       "html_url": "https://github.com/promptfoo/promptfoo"
     },
     "aquasecurity/trivy": {
-      "best_rank": 10,
-      "appearances": 3,
-      "total_today_stars": 740,
+      "best_rank": 9,
+      "appearances": 4,
+      "total_today_stars": 959,
       "language": "Go",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "owner_avatar": "https://avatars.githubusercontent.com/u/12783832?v=4",
@@ -525,8 +525,8 @@
     },
     "yikart/AiToEarn": {
       "best_rank": 8,
-      "appearances": 2,
-      "total_today_stars": 802,
+      "appearances": 3,
+      "total_today_stars": 1035,
       "language": "TypeScript",
       "description": "Let's use AI to Earn!",
       "owner_avatar": "https://avatars.githubusercontent.com/u/194770693?v=4",
@@ -542,18 +542,18 @@
       "html_url": "https://github.com/truefoundry/trueforge"
     },
     "FortoGraphy/prism-download-manager": {
-      "best_rank": 13,
-      "appearances": 1,
-      "total_today_stars": 278,
+      "best_rank": 11,
+      "appearances": 2,
+      "total_today_stars": 477,
       "language": "Rust",
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/102880056?v=4",
       "html_url": "https://github.com/FortoGraphy/prism-download-manager"
     },
     "google-gemini/gemini-skills": {
-      "best_rank": 6,
-      "appearances": 2,
-      "total_today_stars": 983,
+      "best_rank": 1,
+      "appearances": 3,
+      "total_today_stars": 1447,
       "language": "Python",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "owner_avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
@@ -614,9 +614,9 @@
       "html_url": "https://github.com/stablyai/orca"
     },
     "0x4m4/hexstrike-ai": {
-      "best_rank": 7,
-      "appearances": 1,
-      "total_today_stars": 654,
+      "best_rank": 6,
+      "appearances": 2,
+      "total_today_stars": 953,
       "language": "Python",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/127080303?v=4",
@@ -642,8 +642,8 @@
     },
     "longbridge/nsh": {
       "best_rank": 15,
-      "appearances": 1,
-      "total_today_stars": 155,
+      "appearances": 2,
+      "total_today_stars": 272,
       "language": "Rust",
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/68419756?v=4",
@@ -729,6 +729,132 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "owner_avatar": "https://avatars.githubusercontent.com/u/171874451?v=4",
       "html_url": "https://github.com/unitycatalog/unitycatalog"
+    },
+    "google/GNM": {
+      "best_rank": 4,
+      "appearances": 1,
+      "total_today_stars": 351,
+      "language": "Python",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
+      "html_url": "https://github.com/google/GNM"
+    },
+    "NVIDIA/physicsnemo": {
+      "best_rank": 5,
+      "appearances": 1,
+      "total_today_stars": 304,
+      "language": "Python",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
+      "html_url": "https://github.com/NVIDIA/physicsnemo"
+    },
+    "p-e-w/heretic": {
+      "best_rank": 10,
+      "appearances": 1,
+      "total_today_stars": 212,
+      "language": "Python",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
+      "html_url": "https://github.com/p-e-w/heretic"
+    },
+    "immich-app/immich": {
+      "best_rank": 12,
+      "appearances": 1,
+      "total_today_stars": 165,
+      "language": "TypeScript",
+      "description": "High performance self-hosted photo and video management solution.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/109746326?v=4",
+      "html_url": "https://github.com/immich-app/immich"
+    },
+    "cube-js/cube": {
+      "best_rank": 13,
+      "appearances": 1,
+      "total_today_stars": 144,
+      "language": "Rust",
+      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/52467369?v=4",
+      "html_url": "https://github.com/cube-js/cube"
+    },
+    "CloakHQ/CloakBrowser": {
+      "best_rank": 14,
+      "appearances": 1,
+      "total_today_stars": 136,
+      "language": "Python",
+      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/263128610?v=4",
+      "html_url": "https://github.com/CloakHQ/CloakBrowser"
+    },
+    "seemoo-lab/openhaystack": {
+      "best_rank": 16,
+      "appearances": 1,
+      "total_today_stars": 128,
+      "language": "Swift",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/7370084?v=4",
+      "html_url": "https://github.com/seemoo-lab/openhaystack"
+    },
+    "Anil-matcha/open-skydive": {
+      "best_rank": 17,
+      "appearances": 1,
+      "total_today_stars": 128,
+      "language": "Python",
+      "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/4326215?v=4",
+      "html_url": "https://github.com/Anil-matcha/open-skydive"
+    },
+    "Armur-Ai/Pentest-Swarm-AI": {
+      "best_rank": 18,
+      "appearances": 1,
+      "total_today_stars": 126,
+      "language": "Go",
+      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/119650378?v=4",
+      "html_url": "https://github.com/Armur-Ai/Pentest-Swarm-AI"
+    },
+    "betterleaks/betterleaks": {
+      "best_rank": 21,
+      "appearances": 1,
+      "total_today_stars": 95,
+      "language": "Go",
+      "description": "Find leaked secrets everywhere.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/249348939?v=4",
+      "html_url": "https://github.com/betterleaks/betterleaks"
+    },
+    "ag-ui-protocol/ag-ui": {
+      "best_rank": 22,
+      "appearances": 1,
+      "total_today_stars": 94,
+      "language": "TypeScript",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/209775067?v=4",
+      "html_url": "https://github.com/ag-ui-protocol/ag-ui"
+    },
+    "helloyanis/age-verification-bypass": {
+      "best_rank": 23,
+      "appearances": 1,
+      "total_today_stars": 87,
+      "language": "JavaScript",
+      "description": "Extension to bypass age verification on some websites",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/40769776?v=4",
+      "html_url": "https://github.com/helloyanis/age-verification-bypass"
+    },
+    "HKUDS/Vibe-Trading": {
+      "best_rank": 24,
+      "appearances": 1,
+      "total_today_stars": 78,
+      "language": "Python",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
+      "html_url": "https://github.com/HKUDS/Vibe-Trading"
+    },
+    "openbq-org/OpenBB": {
+      "best_rank": 25,
+      "appearances": 1,
+      "total_today_stars": 78,
+      "language": "Python",
+      "description": "Open Data Platform for analysts, quants and AI agents.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/328144346?v=4",
+      "html_url": "https://github.com/openbq-org/OpenBB"
     }
   }
 }
