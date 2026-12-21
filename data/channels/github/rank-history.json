@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-20": {
-      "google-research/paper-orchestra": 1,
-      "mvanhorn/last30days-skill": 2,
-      "HKUDS/CLI-Anything": 3,
-      "firecrawl/firecrawl": 4,
-      "getarcaneapp/arcane": 5,
-      "solidjs/solid": 6,
-      "microsoft/markitdown": 7,
-      "cursor/plugins": 8,
-      "XiaoYouChR/Ghost-Downloader-3": 9,
-      "appwrite/appwrite": 10,
-      "google-labs-code/stitch-skills": 11,
-      "Tencent/LoopForge": 12,
-      "p-e-w/heretic": 13,
-      "openvinotoolkit/openvino": 14,
-      "Imbad0202/academic-research-skills": 15,
-      "agent-substrate/substrate": 16,
-      "jingyaogong/minimind": 17,
-      "github/spec-kit": 18,
-      "earendil-works/pi": 19,
-      "jquery/jquery": 20,
-      "multica-ai/multica": 21,
-      "t8y2/dbx": 22,
-      "colbymchenry/codegraph": 23,
-      "zhouxiaoka/autoclip": 24,
-      "FlashML-org/FreeVideo": 25
-    },
     "2026-11-21": {
       "firecrawl/firecrawl": 1,
       "Tencent/LoopForge": 2,
@@ -809,6 +782,33 @@
       "helloyanis/age-verification-bypass": 23,
       "HKUDS/Vibe-Trading": 24,
       "openbq-org/OpenBB": 25
+    },
+    "2026-12-21": {
+      "google/GNM": 1,
+      "immich-app/immich": 2,
+      "HKUDS/Vibe-Trading": 3,
+      "0x4m4/hexstrike-ai": 4,
+      "google-gemini/gemini-skills": 5,
+      "openhackai/OpenHack": 6,
+      "google-research/harness2": 7,
+      "tashfeenahmed/freellmapi": 8,
+      "NVIDIA/physicsnemo": 9,
+      "kalil0321/reverse-api-engineer": 10,
+      "antirez/ds4": 11,
+      "Anil-matcha/open-skydive": 12,
+      "SnailSploit/Claude-Red": 13,
+      "ardia-browser/ardia": 14,
+      "yikart/AiToEarn": 15,
+      "ollama/ollama": 16,
+      "google-gemini/gemini-api-cli": 17,
+      "TauricResearch/TradingAgents": 18,
+      "livekit/agents": 19,
+      "shadijhade/glint": 20,
+      "shy3130/tick-stock-panel": 21,
+      "cube-js/cube": 22,
+      "oven-sh/bun": 23,
+      "ag-ui-protocol/ag-ui": 24,
+      "CodebuffAI/freebuff": 25
     }
   }
 }
