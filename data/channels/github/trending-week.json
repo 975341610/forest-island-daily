@@ -3,8 +3,8 @@
   "repos": {
     "google/GNM": {
       "best_rank": 1,
-      "appearances": 1,
-      "total_today_stars": 1240,
+      "appearances": 2,
+      "total_today_stars": 3079,
       "language": "Python",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
@@ -12,8 +12,8 @@
     },
     "immich-app/immich": {
       "best_rank": 2,
-      "appearances": 1,
-      "total_today_stars": 682,
+      "appearances": 2,
+      "total_today_stars": 1440,
       "language": "TypeScript",
       "description": "High performance self-hosted photo and video management solution.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/109746326?v=4",
@@ -21,8 +21,8 @@
     },
     "HKUDS/Vibe-Trading": {
       "best_rank": 3,
-      "appearances": 1,
-      "total_today_stars": 659,
+      "appearances": 2,
+      "total_today_stars": 970,
       "language": "Python",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
@@ -47,18 +47,18 @@
       "html_url": "https://github.com/google-gemini/gemini-skills"
     },
     "openhackai/OpenHack": {
-      "best_rank": 6,
-      "appearances": 1,
-      "total_today_stars": 511,
+      "best_rank": 3,
+      "appearances": 2,
+      "total_today_stars": 1645,
       "language": "TypeScript",
       "description": "The #1 Open Source Pentest Harness",
       "owner_avatar": "https://avatars.githubusercontent.com/u/244944567?v=4",
       "html_url": "https://github.com/openhackai/OpenHack"
     },
     "google-research/harness2": {
-      "best_rank": 7,
-      "appearances": 1,
-      "total_today_stars": 352,
+      "best_rank": 4,
+      "appearances": 2,
+      "total_today_stars": 1293,
       "language": "Python",
       "description": "",
       "owner_avatar": "https://avatars.githubusercontent.com/u/43830688?v=4",
@@ -66,8 +66,8 @@
     },
     "tashfeenahmed/freellmapi": {
       "best_rank": 8,
-      "appearances": 1,
-      "total_today_stars": 337,
+      "appearances": 2,
+      "total_today_stars": 700,
       "language": "TypeScript",
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/9307356?v=4",
@@ -84,8 +84,8 @@
     },
     "kalil0321/reverse-api-engineer": {
       "best_rank": 10,
-      "appearances": 1,
-      "total_today_stars": 277,
+      "appearances": 2,
+      "total_today_stars": 618,
       "language": "Python",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/92564081?v=4",
@@ -120,8 +120,8 @@
     },
     "ardia-browser/ardia": {
       "best_rank": 14,
-      "appearances": 1,
-      "total_today_stars": 174,
+      "appearances": 2,
+      "total_today_stars": 399,
       "language": "Rust",
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/355555179?v=4",
@@ -174,8 +174,8 @@
     },
     "shadijhade/glint": {
       "best_rank": 20,
-      "appearances": 1,
-      "total_today_stars": 74,
+      "appearances": 2,
+      "total_today_stars": 198,
       "language": "Rust",
       "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/85060487?v=4",
@@ -209,9 +209,9 @@
       "html_url": "https://github.com/oven-sh/bun"
     },
     "ag-ui-protocol/ag-ui": {
-      "best_rank": 24,
-      "appearances": 1,
-      "total_today_stars": 57,
+      "best_rank": 9,
+      "appearances": 2,
+      "total_today_stars": 507,
       "language": "TypeScript",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/209775067?v=4",
@@ -225,6 +225,141 @@
       "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/189203002?v=4",
       "html_url": "https://github.com/CodebuffAI/freebuff"
+    },
+    "NVIDIA/NOCA": {
+      "best_rank": 1,
+      "appearances": 1,
+      "total_today_stars": 3282,
+      "language": "Python",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
+      "html_url": "https://github.com/NVIDIA/NOCA"
+    },
+    "p-e-w/heretic": {
+      "best_rank": 5,
+      "appearances": 1,
+      "total_today_stars": 894,
+      "language": "Python",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
+      "html_url": "https://github.com/p-e-w/heretic"
+    },
+    "NVIDIA/garak": {
+      "best_rank": 7,
+      "appearances": 1,
+      "total_today_stars": 678,
+      "language": "Python",
+      "description": "the LLM vulnerability scanner",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
+      "html_url": "https://github.com/NVIDIA/garak"
+    },
+    "MengTo/Skills": {
+      "best_rank": 8,
+      "appearances": 1,
+      "total_today_stars": 505,
+      "language": "HTML",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1065452?v=4",
+      "html_url": "https://github.com/MengTo/Skills"
+    },
+    "pbakaus/impeccable": {
+      "best_rank": 10,
+      "appearances": 1,
+      "total_today_stars": 400,
+      "language": "Rust",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/43004?v=4",
+      "html_url": "https://github.com/pbakaus/impeccable"
+    },
+    "deepseek-ai/3FS": {
+      "best_rank": 11,
+      "appearances": 1,
+      "total_today_stars": 396,
+      "language": "C++",
+      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
+      "html_url": "https://github.com/deepseek-ai/3FS"
+    },
+    "RinDig/icm-architect": {
+      "best_rank": 12,
+      "appearances": 1,
+      "total_today_stars": 385,
+      "language": "Python",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/173111614?v=4",
+      "html_url": "https://github.com/RinDig/icm-architect"
+    },
+    "InukaAsith/TwinDesk": {
+      "best_rank": 17,
+      "appearances": 1,
+      "total_today_stars": 213,
+      "language": "JavaScript",
+      "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/70461117?v=4",
+      "html_url": "https://github.com/InukaAsith/TwinDesk"
+    },
+    "pascalorg/editor": {
+      "best_rank": 18,
+      "appearances": 1,
+      "total_today_stars": 181,
+      "language": "TypeScript",
+      "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/214160140?v=4",
+      "html_url": "https://github.com/pascalorg/editor"
+    },
+    "anthropics/claude-code": {
+      "best_rank": 19,
+      "appearances": 1,
+      "total_today_stars": 175,
+      "language": "TypeScript",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
+      "html_url": "https://github.com/anthropics/claude-code"
+    },
+    "HuskerMinion/techo5": {
+      "best_rank": 20,
+      "appearances": 1,
+      "total_today_stars": 159,
+      "language": "Go",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/28571744?v=4",
+      "html_url": "https://github.com/HuskerMinion/techo5"
+    },
+    "wilsonfreitas/awesome-quant": {
+      "best_rank": 21,
+      "appearances": 1,
+      "total_today_stars": 143,
+      "language": "Python",
+      "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1583922?v=4",
+      "html_url": "https://github.com/wilsonfreitas/awesome-quant"
+    },
+    "microsoft/agent-governance-toolkit": {
+      "best_rank": 23,
+      "appearances": 1,
+      "total_today_stars": 123,
+      "language": "Python",
+      "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
+      "html_url": "https://github.com/microsoft/agent-governance-toolkit"
+    },
+    "can1357/oh-my-pi": {
+      "best_rank": 24,
+      "appearances": 1,
+      "total_today_stars": 123,
+      "language": "TypeScript",
+      "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/11807264?v=4",
+      "html_url": "https://github.com/can1357/oh-my-pi"
+    },
+    "scenario-labs/skills": {
+      "best_rank": 25,
+      "appearances": 1,
+      "total_today_stars": 115,
+      "language": "Python",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/71755875?v=4",
+      "html_url": "https://github.com/scenario-labs/skills"
     }
   }
 }

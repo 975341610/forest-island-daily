@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-21": {
-      "firecrawl/firecrawl": 1,
-      "Tencent/LoopForge": 2,
-      "XiaoYouChR/Ghost-Downloader-3": 3,
-      "zhouxiaoka/autoclip": 4,
-      "jingyaogong/minimind": 5,
-      "HKUDS/CLI-Anything": 6,
-      "mvanhorn/last30days-skill": 7,
-      "Tracer-Cloud/opensre": 8,
-      "google-research/paper-orchestra": 9,
-      "google-labs-code/stitch-skills": 10,
-      "cursor/plugins": 11,
-      "FlashML-org/FreeVideo": 12,
-      "microsoft/markitdown": 13,
-      "nginx/nginx": 14,
-      "agent-substrate/substrate": 15,
-      "openvinotoolkit/openvino": 16,
-      "phone-harness/phone-harness": 17,
-      "p-e-w/heretic": 18,
-      "multica-ai/multica": 19,
-      "github/spec-kit": 20,
-      "earendil-works/pi": 21,
-      "t8y2/dbx": 22,
-      "colbymchenry/codegraph": 23,
-      "Imbad0202/academic-research-skills": 24,
-      "solidjs/solid": 25
-    },
     "2026-11-22": {
       "firecrawl/firecrawl": 1,
       "XiaoYouChR/Ghost-Downloader-3": 2,
@@ -809,6 +782,33 @@
       "oven-sh/bun": 23,
       "ag-ui-protocol/ag-ui": 24,
       "CodebuffAI/freebuff": 25
+    },
+    "2026-12-22": {
+      "NVIDIA/NOCA": 1,
+      "google/GNM": 2,
+      "openhackai/OpenHack": 3,
+      "google-research/harness2": 4,
+      "p-e-w/heretic": 5,
+      "immich-app/immich": 6,
+      "NVIDIA/garak": 7,
+      "MengTo/Skills": 8,
+      "ag-ui-protocol/ag-ui": 9,
+      "pbakaus/impeccable": 10,
+      "deepseek-ai/3FS": 11,
+      "RinDig/icm-architect": 12,
+      "tashfeenahmed/freellmapi": 13,
+      "kalil0321/reverse-api-engineer": 14,
+      "HKUDS/Vibe-Trading": 15,
+      "ardia-browser/ardia": 16,
+      "InukaAsith/TwinDesk": 17,
+      "pascalorg/editor": 18,
+      "anthropics/claude-code": 19,
+      "HuskerMinion/techo5": 20,
+      "wilsonfreitas/awesome-quant": 21,
+      "shadijhade/glint": 22,
+      "microsoft/agent-governance-toolkit": 23,
+      "can1357/oh-my-pi": 24,
+      "scenario-labs/skills": 25
     }
   }
 }
