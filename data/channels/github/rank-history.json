@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-22": {
-      "firecrawl/firecrawl": 1,
-      "XiaoYouChR/Ghost-Downloader-3": 2,
-      "HKUDS/CLI-Anything": 3,
-      "zhouxiaoka/autoclip": 4,
-      "mvanhorn/last30days-skill": 5,
-      "jingyaogong/minimind": 6,
-      "Tracer-Cloud/opensre": 7,
-      "FlashML-org/FreeVideo": 8,
-      "google-labs-code/stitch-skills": 9,
-      "google-research/paper-orchestra": 10,
-      "cursor/plugins": 11,
-      "Tencent/LoopForge": 12,
-      "openvinotoolkit/openvino": 13,
-      "nginx/nginx": 14,
-      "microsoft/markitdown": 15,
-      "p-e-w/heretic": 16,
-      "earendil-works/pi": 17,
-      "multica-ai/multica": 18,
-      "github/spec-kit": 19,
-      "phone-harness/phone-harness": 20,
-      "superdesigndev/treg": 21,
-      "Imbad0202/academic-research-skills": 22,
-      "datazip-inc/olake-go": 23,
-      "Fission-AI/OpenSpec": 24,
-      "agent-substrate/substrate": 25
-    },
     "2026-11-23": {
       "firecrawl/firecrawl": 1,
       "XiaoYouChR/Ghost-Downloader-3": 2,
@@ -809,6 +782,33 @@
       "microsoft/agent-governance-toolkit": 23,
       "can1357/oh-my-pi": 24,
       "scenario-labs/skills": 25
+    },
+    "2026-12-23": {
+      "stablyai/orca": 1,
+      "NVIDIA/NOCA": 2,
+      "google/GNM": 3,
+      "Ray-lea/Argus": 4,
+      "ruvnet/RuView": 5,
+      "openhackai/OpenHack": 6,
+      "BaaRai/ARTEX": 7,
+      "NVIDIA/garak": 8,
+      "twobirdsfly/Hentai-Park": 9,
+      "MengTo/Skills": 10,
+      "HKUDS/Vibe-Trading": 11,
+      "deepseek-ai/3FS": 12,
+      "google-research/harness2": 13,
+      "pbakaus/impeccable": 14,
+      "nextlevelbuilder/ui-ux-pro-max-skill": 15,
+      "earendil-works/pi": 16,
+      "grapedjuice/ytm-rs": 17,
+      "mvanhorn/last30days-skill": 18,
+      "HuskerMinion/techo5": 19,
+      "THU-MAIC/OpenMAIC": 20,
+      "ardia-browser/ardia": 21,
+      "citrolabs/ego-lite": 22,
+      "usestrix/strix": 23,
+      "immich-app/immich": 24,
+      "colbymchenry/codegraph": 25
     }
   }
 }
