@@ -3,8 +3,8 @@
   "repos": {
     "google/GNM": {
       "best_rank": 1,
-      "appearances": 3,
-      "total_today_stars": 5391,
+      "appearances": 4,
+      "total_today_stars": 6426,
       "language": "Python",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
@@ -83,9 +83,9 @@
       "html_url": "https://github.com/NVIDIA/physicsnemo"
     },
     "kalil0321/reverse-api-engineer": {
-      "best_rank": 10,
-      "appearances": 2,
-      "total_today_stars": 618,
+      "best_rank": 5,
+      "appearances": 3,
+      "total_today_stars": 1469,
       "language": "Python",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/92564081?v=4",
@@ -119,9 +119,9 @@
       "html_url": "https://github.com/SnailSploit/Claude-Red"
     },
     "ardia-browser/ardia": {
-      "best_rank": 14,
-      "appearances": 3,
-      "total_today_stars": 672,
+      "best_rank": 12,
+      "appearances": 4,
+      "total_today_stars": 918,
       "language": "Rust",
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/355555179?v=4",
@@ -201,8 +201,8 @@
     },
     "oven-sh/bun": {
       "best_rank": 23,
-      "appearances": 1,
-      "total_today_stars": 59,
+      "appearances": 2,
+      "total_today_stars": 113,
       "language": "Rust",
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "owner_avatar": "https://avatars.githubusercontent.com/u/108928776?v=4",
@@ -228,8 +228,8 @@
     },
     "NVIDIA/NOCA": {
       "best_rank": 1,
-      "appearances": 2,
-      "total_today_stars": 5800,
+      "appearances": 3,
+      "total_today_stars": 8757,
       "language": "Python",
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
@@ -308,9 +308,9 @@
       "html_url": "https://github.com/pascalorg/editor"
     },
     "anthropics/claude-code": {
-      "best_rank": 19,
-      "appearances": 1,
-      "total_today_stars": 175,
+      "best_rank": 16,
+      "appearances": 2,
+      "total_today_stars": 313,
       "language": "TypeScript",
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
@@ -318,8 +318,8 @@
     },
     "HuskerMinion/techo5": {
       "best_rank": 19,
-      "appearances": 2,
-      "total_today_stars": 449,
+      "appearances": 3,
+      "total_today_stars": 493,
       "language": "Go",
       "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/28571744?v=4",
@@ -371,9 +371,9 @@
       "html_url": "https://github.com/stablyai/orca"
     },
     "Ray-lea/Argus": {
-      "best_rank": 4,
-      "appearances": 1,
-      "total_today_stars": 1934,
+      "best_rank": 2,
+      "appearances": 2,
+      "total_today_stars": 3593,
       "language": "Rust",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/101520596?v=4",
@@ -381,8 +381,8 @@
     },
     "ruvnet/RuView": {
       "best_rank": 5,
-      "appearances": 1,
-      "total_today_stars": 1367,
+      "appearances": 2,
+      "total_today_stars": 2016,
       "language": "Rust",
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/2934394?v=4",
@@ -407,18 +407,18 @@
       "html_url": "https://github.com/twobirdsfly/Hentai-Park"
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
-      "best_rank": 15,
-      "appearances": 1,
-      "total_today_stars": 432,
+      "best_rank": 3,
+      "appearances": 2,
+      "total_today_stars": 1681,
       "language": "Python",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/246974152?v=4",
       "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
     "earendil-works/pi": {
-      "best_rank": 16,
-      "appearances": 1,
-      "total_today_stars": 321,
+      "best_rank": 7,
+      "appearances": 2,
+      "total_today_stars": 847,
       "language": "TypeScript",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "owner_avatar": "https://avatars.githubusercontent.com/u/207902832?v=4",
@@ -477,6 +477,132 @@
       "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
       "owner_avatar": "https://avatars.githubusercontent.com/u/18431132?v=4",
       "html_url": "https://github.com/colbymchenry/codegraph"
+    },
+    "google/skills": {
+      "best_rank": 8,
+      "appearances": 1,
+      "total_today_stars": 441,
+      "language": "Python",
+      "description": "Agent Skills for Google products and technologies",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
+      "html_url": "https://github.com/google/skills"
+    },
+    "alibaba/open-code-review": {
+      "best_rank": 9,
+      "appearances": 1,
+      "total_today_stars": 414,
+      "language": "Go",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1961952?v=4",
+      "html_url": "https://github.com/alibaba/open-code-review"
+    },
+    "tt-a1i/archify": {
+      "best_rank": 10,
+      "appearances": 1,
+      "total_today_stars": 307,
+      "language": "JavaScript",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/53142663?v=4",
+      "html_url": "https://github.com/tt-a1i/archify"
+    },
+    "hugohe3/ppt-master": {
+      "best_rank": 11,
+      "appearances": 1,
+      "total_today_stars": 254,
+      "language": "Python",
+      "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/188330578?v=4",
+      "html_url": "https://github.com/hugohe3/ppt-master"
+    },
+    "nautechsystems/nautilus_trader": {
+      "best_rank": 13,
+      "appearances": 1,
+      "total_today_stars": 142,
+      "language": "Rust",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/33360632?v=4",
+      "html_url": "https://github.com/nautechsystems/nautilus_trader"
+    },
+    "vercel-labs/skills": {
+      "best_rank": 14,
+      "appearances": 1,
+      "total_today_stars": 141,
+      "language": "TypeScript",
+      "description": "The open agent skills tool - npx skills",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/108547162?v=4",
+      "html_url": "https://github.com/vercel-labs/skills"
+    },
+    "n8n-io/n8n": {
+      "best_rank": 15,
+      "appearances": 1,
+      "total_today_stars": 139,
+      "language": "TypeScript",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
+      "html_url": "https://github.com/n8n-io/n8n"
+    },
+    "rust-lang/rust": {
+      "best_rank": 17,
+      "appearances": 1,
+      "total_today_stars": 111,
+      "language": "Rust",
+      "description": "Empowering everyone to build reliable and efficient software.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/5430905?v=4",
+      "html_url": "https://github.com/rust-lang/rust"
+    },
+    "motiondivision/motion": {
+      "best_rank": 18,
+      "appearances": 1,
+      "total_today_stars": 86,
+      "language": "TypeScript",
+      "description": "A modern animation library for React and JavaScript",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/84441432?v=4",
+      "html_url": "https://github.com/motiondivision/motion"
+    },
+    "onlook-dev/onlook": {
+      "best_rank": 19,
+      "appearances": 1,
+      "total_today_stars": 85,
+      "language": "TypeScript",
+      "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/157326433?v=4",
+      "html_url": "https://github.com/onlook-dev/onlook"
+    },
+    "greensock/GSAP": {
+      "best_rank": 20,
+      "appearances": 1,
+      "total_today_stars": 71,
+      "language": "JavaScript",
+      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/2386673?v=4",
+      "html_url": "https://github.com/greensock/GSAP"
+    },
+    "beenuar/AiSOC": {
+      "best_rank": 21,
+      "appearances": 1,
+      "total_today_stars": 64,
+      "language": "Python",
+      "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/19245630?v=4",
+      "html_url": "https://github.com/beenuar/AiSOC"
+    },
+    "huggingface/transformers": {
+      "best_rank": 22,
+      "appearances": 1,
+      "total_today_stars": 59,
+      "language": "Python",
+      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
+      "html_url": "https://github.com/huggingface/transformers"
+    },
+    "golang/go": {
+      "best_rank": 24,
+      "appearances": 1,
+      "total_today_stars": 45,
+      "language": "Go",
+      "description": "The Go programming language",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/4314092?v=4",
+      "html_url": "https://github.com/golang/go"
     }
   }
 }

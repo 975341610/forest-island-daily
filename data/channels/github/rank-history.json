@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-23": {
-      "firecrawl/firecrawl": 1,
-      "XiaoYouChR/Ghost-Downloader-3": 2,
-      "HKUDS/CLI-Anything": 3,
-      "mvanhorn/last30days-skill": 4,
-      "zhouxiaoka/autoclip": 5,
-      "google-labs-code/stitch-skills": 6,
-      "jingyaogong/minimind": 7,
-      "microsoft/markitdown": 8,
-      "Tracer-Cloud/opensre": 9,
-      "cursor/plugins": 10,
-      "google-research/paper-orchestra": 11,
-      "FlashML-org/FreeVideo": 12,
-      "nginx/nginx": 13,
-      "earendil-works/pi": 14,
-      "openvinotoolkit/openvino": 15,
-      "Tencent/LoopForge": 16,
-      "jquery/jquery": 17,
-      "p-e-w/heretic": 18,
-      "appwrite/appwrite": 19,
-      "multica-ai/multica": 20,
-      "Imbad0202/academic-research-skills": 21,
-      "github/spec-kit": 22,
-      "colbymchenry/codegraph": 23,
-      "datazip-inc/olake-go": 24,
-      "vercel-labs/agent-skills": 25
-    },
     "2026-11-24": {
       "XiaoYouChR/Ghost-Downloader-3": 1,
       "firecrawl/firecrawl": 2,
@@ -809,6 +782,33 @@
       "usestrix/strix": 23,
       "immich-app/immich": 24,
       "colbymchenry/codegraph": 25
+    },
+    "2026-12-24": {
+      "NVIDIA/NOCA": 1,
+      "Ray-lea/Argus": 2,
+      "nextlevelbuilder/ui-ux-pro-max-skill": 3,
+      "google/GNM": 4,
+      "kalil0321/reverse-api-engineer": 5,
+      "ruvnet/RuView": 6,
+      "earendil-works/pi": 7,
+      "google/skills": 8,
+      "alibaba/open-code-review": 9,
+      "tt-a1i/archify": 10,
+      "hugohe3/ppt-master": 11,
+      "ardia-browser/ardia": 12,
+      "nautechsystems/nautilus_trader": 13,
+      "vercel-labs/skills": 14,
+      "n8n-io/n8n": 15,
+      "anthropics/claude-code": 16,
+      "rust-lang/rust": 17,
+      "motiondivision/motion": 18,
+      "onlook-dev/onlook": 19,
+      "greensock/GSAP": 20,
+      "beenuar/AiSOC": 21,
+      "huggingface/transformers": 22,
+      "oven-sh/bun": 23,
+      "golang/go": 24,
+      "HuskerMinion/techo5": 25
     }
   }
 }
