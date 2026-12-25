@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-24": {
-      "XiaoYouChR/Ghost-Downloader-3": 1,
-      "firecrawl/firecrawl": 2,
-      "zhouxiaoka/autoclip": 3,
-      "jingyaogong/minimind": 4,
-      "mvanhorn/last30days-skill": 5,
-      "HKUDS/CLI-Anything": 6,
-      "Tracer-Cloud/opensre": 7,
-      "google-labs-code/stitch-skills": 8,
-      "multica-ai/multica": 9,
-      "cursor/plugins": 10,
-      "FlashML-org/FreeVideo": 11,
-      "microsoft/markitdown": 12,
-      "google-research/paper-orchestra": 13,
-      "Tencent/LoopForge": 14,
-      "p-e-w/heretic": 15,
-      "earendil-works/pi": 16,
-      "openvinotoolkit/openvino": 17,
-      "nginx/nginx": 18,
-      "Imbad0202/academic-research-skills": 19,
-      "github/spec-kit": 20,
-      "colbymchenry/codegraph": 21,
-      "Fission-AI/OpenSpec": 22,
-      "t8y2/dbx": 23,
-      "phone-harness/phone-harness": 24,
-      "agentscope-ai/agentscope": 25
-    },
     "2026-11-25": {
       "XiaoYouChR/Ghost-Downloader-3": 1,
       "HKUDS/CLI-Anything": 2,
@@ -809,6 +782,33 @@
       "oven-sh/bun": 23,
       "golang/go": 24,
       "HuskerMinion/techo5": 25
+    },
+    "2026-12-25": {
+      "stablyai/orca": 1,
+      "RxinnotRstar/Rxinns-video-museum": 2,
+      "NVIDIA/NOCA": 3,
+      "nextlevelbuilder/ui-ux-pro-max-skill": 4,
+      "pingdotgg/t3code": 5,
+      "kalil0321/reverse-api-engineer": 6,
+      "google-gemini/demolab": 7,
+      "pbakaus/impeccable": 8,
+      "alibaba/open-code-review": 9,
+      "anthropics/sandbox-runtime": 10,
+      "earendil-works/pi": 11,
+      "awslabs/aidlc-workflows": 12,
+      "anthropics/skills": 13,
+      "HKUDS/Vibe-Trading": 14,
+      "ruvnet/RuView": 15,
+      "Thysrael/Horizon": 16,
+      "n8n-io/n8n": 17,
+      "google/skills": 18,
+      "elvisc06/antigravity-context-viewer": 19,
+      "Vincentwei1021/video-shotcraft": 20,
+      "addyosmani/agent-skills": 21,
+      "jazzenchen/agent-hud-open": 22,
+      "multica-ai/multica": 23,
+      "ollama/ollama": 24,
+      "Shubhamsaboo/awesome-llm-apps": 25
     }
   }
 }

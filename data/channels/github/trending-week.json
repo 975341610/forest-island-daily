@@ -21,8 +21,8 @@
     },
     "HKUDS/Vibe-Trading": {
       "best_rank": 3,
-      "appearances": 3,
-      "total_today_stars": 1808,
+      "appearances": 4,
+      "total_today_stars": 2200,
       "language": "Python",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
@@ -84,8 +84,8 @@
     },
     "kalil0321/reverse-api-engineer": {
       "best_rank": 5,
-      "appearances": 3,
-      "total_today_stars": 1469,
+      "appearances": 4,
+      "total_today_stars": 2455,
       "language": "Python",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/92564081?v=4",
@@ -138,8 +138,8 @@
     },
     "ollama/ollama": {
       "best_rank": 16,
-      "appearances": 1,
-      "total_today_stars": 140,
+      "appearances": 2,
+      "total_today_stars": 280,
       "language": "Go",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/151674099?v=4",
@@ -228,8 +228,8 @@
     },
     "NVIDIA/NOCA": {
       "best_rank": 1,
-      "appearances": 3,
-      "total_today_stars": 8757,
+      "appearances": 4,
+      "total_today_stars": 10426,
       "language": "Python",
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
@@ -263,9 +263,9 @@
       "html_url": "https://github.com/MengTo/Skills"
     },
     "pbakaus/impeccable": {
-      "best_rank": 10,
-      "appearances": 2,
-      "total_today_stars": 868,
+      "best_rank": 8,
+      "appearances": 3,
+      "total_today_stars": 1326,
       "language": "Rust",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/43004?v=4",
@@ -363,8 +363,8 @@
     },
     "stablyai/orca": {
       "best_rank": 1,
-      "appearances": 1,
-      "total_today_stars": 2960,
+      "appearances": 2,
+      "total_today_stars": 5995,
       "language": "TypeScript",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
@@ -381,8 +381,8 @@
     },
     "ruvnet/RuView": {
       "best_rank": 5,
-      "appearances": 2,
-      "total_today_stars": 2016,
+      "appearances": 3,
+      "total_today_stars": 2394,
       "language": "Rust",
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/2934394?v=4",
@@ -408,8 +408,8 @@
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "best_rank": 3,
-      "appearances": 2,
-      "total_today_stars": 1681,
+      "appearances": 3,
+      "total_today_stars": 2932,
       "language": "Python",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/246974152?v=4",
@@ -417,8 +417,8 @@
     },
     "earendil-works/pi": {
       "best_rank": 7,
-      "appearances": 2,
-      "total_today_stars": 847,
+      "appearances": 3,
+      "total_today_stars": 1269,
       "language": "TypeScript",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "owner_avatar": "https://avatars.githubusercontent.com/u/207902832?v=4",
@@ -480,8 +480,8 @@
     },
     "google/skills": {
       "best_rank": 8,
-      "appearances": 1,
-      "total_today_stars": 441,
+      "appearances": 2,
+      "total_today_stars": 708,
       "language": "Python",
       "description": "Agent Skills for Google products and technologies",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
@@ -489,8 +489,8 @@
     },
     "alibaba/open-code-review": {
       "best_rank": 9,
-      "appearances": 1,
-      "total_today_stars": 414,
+      "appearances": 2,
+      "total_today_stars": 858,
       "language": "Go",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1961952?v=4",
@@ -534,8 +534,8 @@
     },
     "n8n-io/n8n": {
       "best_rank": 15,
-      "appearances": 1,
-      "total_today_stars": 139,
+      "appearances": 2,
+      "total_today_stars": 480,
       "language": "TypeScript",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
@@ -603,6 +603,123 @@
       "description": "The Go programming language",
       "owner_avatar": "https://avatars.githubusercontent.com/u/4314092?v=4",
       "html_url": "https://github.com/golang/go"
+    },
+    "RxinnotRstar/Rxinns-video-museum": {
+      "best_rank": 2,
+      "appearances": 1,
+      "total_today_stars": 1935,
+      "language": "JavaScript",
+      "description": "收录某些奇怪的视频。",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/56676566?v=4",
+      "html_url": "https://github.com/RxinnotRstar/Rxinns-video-museum"
+    },
+    "pingdotgg/t3code": {
+      "best_rank": 5,
+      "appearances": 1,
+      "total_today_stars": 1051,
+      "language": "TypeScript",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
+      "html_url": "https://github.com/pingdotgg/t3code"
+    },
+    "google-gemini/demolab": {
+      "best_rank": 7,
+      "appearances": 1,
+      "total_today_stars": 560,
+      "language": "JavaScript",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
+      "html_url": "https://github.com/google-gemini/demolab"
+    },
+    "anthropics/sandbox-runtime": {
+      "best_rank": 10,
+      "appearances": 1,
+      "total_today_stars": 435,
+      "language": "TypeScript",
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
+      "html_url": "https://github.com/anthropics/sandbox-runtime"
+    },
+    "awslabs/aidlc-workflows": {
+      "best_rank": 12,
+      "appearances": 1,
+      "total_today_stars": 415,
+      "language": "TypeScript",
+      "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/3299148?v=4",
+      "html_url": "https://github.com/awslabs/aidlc-workflows"
+    },
+    "anthropics/skills": {
+      "best_rank": 13,
+      "appearances": 1,
+      "total_today_stars": 414,
+      "language": "Python",
+      "description": "Public repository for Agent Skills",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
+      "html_url": "https://github.com/anthropics/skills"
+    },
+    "Thysrael/Horizon": {
+      "best_rank": 16,
+      "appearances": 1,
+      "total_today_stars": 361,
+      "language": "Python",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/72613958?v=4",
+      "html_url": "https://github.com/Thysrael/Horizon"
+    },
+    "elvisc06/antigravity-context-viewer": {
+      "best_rank": 19,
+      "appearances": 1,
+      "total_today_stars": 232,
+      "language": "JavaScript",
+      "description": "Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed & 52-week token analytics for Google Antigravity Desktop & CLI (21 UI languages).",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/222974762?v=4",
+      "html_url": "https://github.com/elvisc06/antigravity-context-viewer"
+    },
+    "Vincentwei1021/video-shotcraft": {
+      "best_rank": 20,
+      "appearances": 1,
+      "total_today_stars": 200,
+      "language": "TypeScript",
+      "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/18239147?v=4",
+      "html_url": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    "addyosmani/agent-skills": {
+      "best_rank": 21,
+      "appearances": 1,
+      "total_today_stars": 179,
+      "language": "JavaScript",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/110953?v=4",
+      "html_url": "https://github.com/addyosmani/agent-skills"
+    },
+    "jazzenchen/agent-hud-open": {
+      "best_rank": 22,
+      "appearances": 1,
+      "total_today_stars": 153,
+      "language": "Rust",
+      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/138549279?v=4",
+      "html_url": "https://github.com/jazzenchen/agent-hud-open"
+    },
+    "multica-ai/multica": {
+      "best_rank": 23,
+      "appearances": 1,
+      "total_today_stars": 151,
+      "language": "Go",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/254743058?v=4",
+      "html_url": "https://github.com/multica-ai/multica"
+    },
+    "Shubhamsaboo/awesome-llm-apps": {
+      "best_rank": 25,
+      "appearances": 1,
+      "total_today_stars": 138,
+      "language": "Python",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/31396011?v=4",
+      "html_url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
     }
   }
 }
