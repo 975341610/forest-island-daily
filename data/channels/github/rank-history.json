@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-25": {
-      "XiaoYouChR/Ghost-Downloader-3": 1,
-      "HKUDS/CLI-Anything": 2,
-      "firecrawl/firecrawl": 3,
-      "zhouxiaoka/autoclip": 4,
-      "jingyaogong/minimind": 5,
-      "mvanhorn/last30days-skill": 6,
-      "google-labs-code/stitch-skills": 7,
-      "Tracer-Cloud/opensre": 8,
-      "cursor/plugins": 9,
-      "FlashML-org/FreeVideo": 10,
-      "qqxpee/antigravity2-cn": 11,
-      "p-e-w/heretic": 12,
-      "multica-ai/multica": 13,
-      "earendil-works/pi": 14,
-      "microsoft/markitdown": 15,
-      "openvinotoolkit/openvino": 16,
-      "Imbad0202/academic-research-skills": 17,
-      "google-research/paper-orchestra": 18,
-      "nginx/nginx": 19,
-      "github/spec-kit": 20,
-      "Tencent/LoopForge": 21,
-      "colbymchenry/codegraph": 22,
-      "t8y2/dbx": 23,
-      "phone-harness/phone-harness": 24,
-      "agentscope-ai/agentscope": 25
-    },
     "2026-11-26": {
       "firecrawl/firecrawl": 1,
       "HKUDS/CLI-Anything": 2,
@@ -809,6 +782,33 @@
       "multica-ai/multica": 23,
       "ollama/ollama": 24,
       "Shubhamsaboo/awesome-llm-apps": 25
+    },
+    "2026-12-26": {
+      "stablyai/orca": 1,
+      "ccch1mneyyy/dsh-Go": 2,
+      "nextlevelbuilder/ui-ux-pro-max-skill": 3,
+      "RxinnotRstar/Rxinns-video-museum": 4,
+      "kalil0321/reverse-api-engineer": 5,
+      "pingdotgg/t3code": 6,
+      "future-agi/future-agi": 7,
+      "Thysrael/Horizon": 8,
+      "google-gemini/demolab": 9,
+      "alibaba/open-code-review": 10,
+      "earendil-works/pi": 11,
+      "lemomo-ai/lemo-opuscar": 12,
+      "anthropics/sandbox-runtime": 13,
+      "thesysdev/openui": 14,
+      "google/skills": 15,
+      "yetone/magpie": 16,
+      "armanlife/arman-vpn-client": 17,
+      "NousResearch/hermes-agent": 18,
+      "Gamer92000/echo-dot-assist": 19,
+      "cheaper-inference/OmniRoute": 20,
+      "meta/astryx": 21,
+      "agegr/pi-web": 22,
+      "apple-aiml-research/ml-sharp": 23,
+      "0x0funky/agent-sprite-forge": 24,
+      "multica-ai/multica": 25
     }
   }
 }
