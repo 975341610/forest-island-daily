@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-26": {
-      "firecrawl/firecrawl": 1,
-      "HKUDS/CLI-Anything": 2,
-      "XiaoYouChR/Ghost-Downloader-3": 3,
-      "mvanhorn/last30days-skill": 4,
-      "zhouxiaoka/autoclip": 5,
-      "jingyaogong/minimind": 6,
-      "cursor/plugins": 7,
-      "google-labs-code/stitch-skills": 8,
-      "Tracer-Cloud/opensre": 9,
-      "microsoft/markitdown": 10,
-      "p-e-w/heretic": 11,
-      "multica-ai/multica": 12,
-      "openvinotoolkit/openvino": 13,
-      "nginx/nginx": 14,
-      "earendil-works/pi": 15,
-      "Imbad0202/academic-research-skills": 16,
-      "google-research/paper-orchestra": 17,
-      "github/spec-kit": 18,
-      "phone-harness/phone-harness": 19,
-      "Tencent/LoopForge": 20,
-      "Fission-AI/OpenSpec": 21,
-      "t8y2/dbx": 22,
-      "FlashML-org/FreeVideo": 23,
-      "colbymchenry/codegraph": 24,
-      "vxcontrol/pentagi": 25
-    },
     "2026-11-27": {
       "firecrawl/firecrawl": 1,
       "XiaoYouChR/Ghost-Downloader-3": 2,
@@ -809,6 +782,33 @@
       "apple-aiml-research/ml-sharp": 23,
       "0x0funky/agent-sprite-forge": 24,
       "multica-ai/multica": 25
+    },
+    "2026-12-27": {
+      "stablyai/orca": 1,
+      "kalil0321/reverse-api-engineer": 2,
+      "nextlevelbuilder/ui-ux-pro-max-skill": 3,
+      "Thysrael/Horizon": 4,
+      "pingdotgg/t3code": 5,
+      "BaaRai/ARTEX": 6,
+      "thesysdev/openui": 7,
+      "RxinnotRstar/Rxinns-video-museum": 8,
+      "future-agi/future-agi": 9,
+      "google-gemini/demolab": 10,
+      "0x0funky/agent-sprite-forge": 11,
+      "armanlife/arman-vpn-client": 12,
+      "alibaba/open-code-review": 13,
+      "yushui2022/Moltskin-Browser": 14,
+      "cheaper-inference/OmniRoute": 15,
+      "yetone/magpie": 16,
+      "mlflow/mlflow": 17,
+      "anthropics/claude-code-action": 18,
+      "microsoft/graphrag": 19,
+      "ccch1mneyyy/dsh-TUI": 20,
+      "google/or-tools": 21,
+      "Jakeschincariol/youtube-agent-skill": 22,
+      "meta/astryx": 23,
+      "agegr/pi-web": 24,
+      "alphaXiv/OpenResearch": 25
     }
   }
 }
