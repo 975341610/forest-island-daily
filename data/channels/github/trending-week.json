@@ -1,914 +1,230 @@
 {
-  "week_start": "2026-12-21",
+  "week_start": "2026-12-28",
   "repos": {
-    "google/GNM": {
+    "Panniantong/Agent-Reach": {
       "best_rank": 1,
-      "appearances": 4,
-      "total_today_stars": 6426,
+      "appearances": 1,
+      "total_today_stars": 1913,
       "language": "Python",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
-      "html_url": "https://github.com/google/GNM"
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/73925474?v=4",
+      "html_url": "https://github.com/Panniantong/Agent-Reach"
     },
-    "immich-app/immich": {
+    "Thysrael/Horizon": {
       "best_rank": 2,
-      "appearances": 3,
-      "total_today_stars": 1650,
-      "language": "TypeScript",
-      "description": "High performance self-hosted photo and video management solution.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/109746326?v=4",
-      "html_url": "https://github.com/immich-app/immich"
+      "appearances": 1,
+      "total_today_stars": 1579,
+      "language": "Python",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/72613958?v=4",
+      "html_url": "https://github.com/Thysrael/Horizon"
     },
-    "HKUDS/Vibe-Trading": {
+    "HeyPuter/everything": {
       "best_rank": 3,
-      "appearances": 4,
-      "total_today_stars": 2200,
-      "language": "Python",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
-      "html_url": "https://github.com/HKUDS/Vibe-Trading"
-    },
-    "0x4m4/hexstrike-ai": {
-      "best_rank": 4,
       "appearances": 1,
-      "total_today_stars": 636,
-      "language": "Python",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/127080303?v=4",
-      "html_url": "https://github.com/0x4m4/hexstrike-ai"
-    },
-    "google-gemini/gemini-skills": {
-      "best_rank": 5,
-      "appearances": 1,
-      "total_today_stars": 564,
-      "language": "Python",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
-      "html_url": "https://github.com/google-gemini/gemini-skills"
-    },
-    "openhackai/OpenHack": {
-      "best_rank": 3,
-      "appearances": 3,
-      "total_today_stars": 2734,
-      "language": "TypeScript",
-      "description": "The #1 Open Source Pentest Harness",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/244944567?v=4",
-      "html_url": "https://github.com/openhackai/OpenHack"
-    },
-    "google-research/harness2": {
-      "best_rank": 4,
-      "appearances": 3,
-      "total_today_stars": 1803,
-      "language": "Python",
-      "description": "",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/43830688?v=4",
-      "html_url": "https://github.com/google-research/harness2"
-    },
-    "tashfeenahmed/freellmapi": {
-      "best_rank": 8,
-      "appearances": 2,
-      "total_today_stars": 700,
-      "language": "TypeScript",
-      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/9307356?v=4",
-      "html_url": "https://github.com/tashfeenahmed/freellmapi"
-    },
-    "NVIDIA/physicsnemo": {
-      "best_rank": 9,
-      "appearances": 1,
-      "total_today_stars": 325,
-      "language": "Python",
-      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
-      "html_url": "https://github.com/NVIDIA/physicsnemo"
+      "total_today_stars": 1529,
+      "language": "JavaScript",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/103972607?v=4",
+      "html_url": "https://github.com/HeyPuter/everything"
     },
     "kalil0321/reverse-api-engineer": {
-      "best_rank": 2,
-      "appearances": 6,
-      "total_today_stars": 5339,
+      "best_rank": 4,
+      "appearances": 1,
+      "total_today_stars": 1242,
       "language": "Python",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/92564081?v=4",
       "html_url": "https://github.com/kalil0321/reverse-api-engineer"
     },
-    "antirez/ds4": {
-      "best_rank": 11,
-      "appearances": 1,
-      "total_today_stars": 202,
-      "language": "C",
-      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/65632?v=4",
-      "html_url": "https://github.com/antirez/ds4"
-    },
-    "Anil-matcha/open-skydive": {
-      "best_rank": 12,
-      "appearances": 1,
-      "total_today_stars": 190,
-      "language": "Python",
-      "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/4326215?v=4",
-      "html_url": "https://github.com/Anil-matcha/open-skydive"
-    },
-    "SnailSploit/Claude-Red": {
-      "best_rank": 13,
-      "appearances": 1,
-      "total_today_stars": 188,
-      "language": "Python",
-      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/95986478?v=4",
-      "html_url": "https://github.com/SnailSploit/Claude-Red"
-    },
-    "ardia-browser/ardia": {
-      "best_rank": 12,
-      "appearances": 4,
-      "total_today_stars": 918,
-      "language": "Rust",
-      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/355555179?v=4",
-      "html_url": "https://github.com/ardia-browser/ardia"
-    },
-    "yikart/AiToEarn": {
-      "best_rank": 15,
-      "appearances": 1,
-      "total_today_stars": 167,
-      "language": "TypeScript",
-      "description": "Let's use AI to Earn!",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/194770693?v=4",
-      "html_url": "https://github.com/yikart/AiToEarn"
-    },
-    "ollama/ollama": {
-      "best_rank": 16,
-      "appearances": 2,
-      "total_today_stars": 280,
-      "language": "Go",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/151674099?v=4",
-      "html_url": "https://github.com/ollama/ollama"
-    },
-    "google-gemini/gemini-api-cli": {
-      "best_rank": 17,
-      "appearances": 1,
-      "total_today_stars": 120,
-      "language": "Go",
-      "description": "An (experimental) CLI for the Gemini API",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
-      "html_url": "https://github.com/google-gemini/gemini-api-cli"
-    },
-    "TauricResearch/TradingAgents": {
-      "best_rank": 18,
-      "appearances": 1,
-      "total_today_stars": 102,
-      "language": "TypeScript",
-      "description": "TradingAgents: Towards Agentic Finance Research",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/192884433?v=4",
-      "html_url": "https://github.com/TauricResearch/TradingAgents"
-    },
-    "livekit/agents": {
-      "best_rank": 19,
-      "appearances": 1,
-      "total_today_stars": 81,
-      "language": "Python",
-      "description": "A framework for building realtime voice AI agents 🤖🎙️📹 ",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/69438833?v=4",
-      "html_url": "https://github.com/livekit/agents"
-    },
-    "shadijhade/glint": {
-      "best_rank": 20,
-      "appearances": 2,
-      "total_today_stars": 198,
-      "language": "Rust",
-      "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/85060487?v=4",
-      "html_url": "https://github.com/shadijhade/glint"
-    },
-    "shy3130/tick-stock-panel": {
-      "best_rank": 21,
-      "appearances": 1,
-      "total_today_stars": 69,
-      "language": "Python",
-      "description": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/6329373?v=4",
-      "html_url": "https://github.com/shy3130/tick-stock-panel"
-    },
-    "cube-js/cube": {
-      "best_rank": 22,
-      "appearances": 1,
-      "total_today_stars": 64,
-      "language": "Rust",
-      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/52467369?v=4",
-      "html_url": "https://github.com/cube-js/cube"
-    },
-    "oven-sh/bun": {
-      "best_rank": 23,
-      "appearances": 2,
-      "total_today_stars": 113,
-      "language": "Rust",
-      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/108928776?v=4",
-      "html_url": "https://github.com/oven-sh/bun"
-    },
-    "ag-ui-protocol/ag-ui": {
-      "best_rank": 9,
-      "appearances": 2,
-      "total_today_stars": 507,
-      "language": "TypeScript",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/209775067?v=4",
-      "html_url": "https://github.com/ag-ui-protocol/ag-ui"
-    },
-    "CodebuffAI/freebuff": {
-      "best_rank": 25,
-      "appearances": 1,
-      "total_today_stars": 45,
-      "language": "TypeScript",
-      "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/189203002?v=4",
-      "html_url": "https://github.com/CodebuffAI/freebuff"
-    },
-    "NVIDIA/NOCA": {
-      "best_rank": 1,
-      "appearances": 4,
-      "total_today_stars": 10426,
-      "language": "Python",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
-      "html_url": "https://github.com/NVIDIA/NOCA"
-    },
-    "p-e-w/heretic": {
+    "thisnick/agent-wechat": {
       "best_rank": 5,
       "appearances": 1,
-      "total_today_stars": 894,
-      "language": "Python",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
-      "html_url": "https://github.com/p-e-w/heretic"
-    },
-    "NVIDIA/garak": {
-      "best_rank": 7,
-      "appearances": 2,
-      "total_today_stars": 1703,
-      "language": "Python",
-      "description": "the LLM vulnerability scanner",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
-      "html_url": "https://github.com/NVIDIA/garak"
-    },
-    "MengTo/Skills": {
-      "best_rank": 8,
-      "appearances": 2,
-      "total_today_stars": 1425,
-      "language": "HTML",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/1065452?v=4",
-      "html_url": "https://github.com/MengTo/Skills"
-    },
-    "pbakaus/impeccable": {
-      "best_rank": 8,
-      "appearances": 3,
-      "total_today_stars": 1326,
+      "total_today_stars": 1183,
       "language": "Rust",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/43004?v=4",
-      "html_url": "https://github.com/pbakaus/impeccable"
-    },
-    "deepseek-ai/3FS": {
-      "best_rank": 11,
-      "appearances": 2,
-      "total_today_stars": 964,
-      "language": "C++",
-      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
-      "html_url": "https://github.com/deepseek-ai/3FS"
-    },
-    "RinDig/icm-architect": {
-      "best_rank": 12,
-      "appearances": 1,
-      "total_today_stars": 385,
-      "language": "Python",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/173111614?v=4",
-      "html_url": "https://github.com/RinDig/icm-architect"
-    },
-    "InukaAsith/TwinDesk": {
-      "best_rank": 17,
-      "appearances": 1,
-      "total_today_stars": 213,
-      "language": "JavaScript",
-      "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/70461117?v=4",
-      "html_url": "https://github.com/InukaAsith/TwinDesk"
-    },
-    "pascalorg/editor": {
-      "best_rank": 18,
-      "appearances": 1,
-      "total_today_stars": 181,
-      "language": "TypeScript",
-      "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/214160140?v=4",
-      "html_url": "https://github.com/pascalorg/editor"
-    },
-    "anthropics/claude-code": {
-      "best_rank": 16,
-      "appearances": 2,
-      "total_today_stars": 313,
-      "language": "TypeScript",
-      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
-      "html_url": "https://github.com/anthropics/claude-code"
-    },
-    "HuskerMinion/techo5": {
-      "best_rank": 19,
-      "appearances": 3,
-      "total_today_stars": 493,
-      "language": "Go",
-      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/28571744?v=4",
-      "html_url": "https://github.com/HuskerMinion/techo5"
-    },
-    "wilsonfreitas/awesome-quant": {
-      "best_rank": 21,
-      "appearances": 1,
-      "total_today_stars": 143,
-      "language": "Python",
-      "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/1583922?v=4",
-      "html_url": "https://github.com/wilsonfreitas/awesome-quant"
-    },
-    "microsoft/agent-governance-toolkit": {
-      "best_rank": 23,
-      "appearances": 1,
-      "total_today_stars": 123,
-      "language": "Python",
-      "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-      "html_url": "https://github.com/microsoft/agent-governance-toolkit"
-    },
-    "can1357/oh-my-pi": {
-      "best_rank": 24,
-      "appearances": 1,
-      "total_today_stars": 123,
-      "language": "TypeScript",
-      "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/11807264?v=4",
-      "html_url": "https://github.com/can1357/oh-my-pi"
-    },
-    "scenario-labs/skills": {
-      "best_rank": 25,
-      "appearances": 1,
-      "total_today_stars": 115,
-      "language": "Python",
-      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/71755875?v=4",
-      "html_url": "https://github.com/scenario-labs/skills"
-    },
-    "stablyai/orca": {
-      "best_rank": 1,
-      "appearances": 4,
-      "total_today_stars": 10789,
-      "language": "TypeScript",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
-      "html_url": "https://github.com/stablyai/orca"
-    },
-    "Ray-lea/Argus": {
-      "best_rank": 2,
-      "appearances": 2,
-      "total_today_stars": 3593,
-      "language": "Rust",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/101520596?v=4",
-      "html_url": "https://github.com/Ray-lea/Argus"
-    },
-    "ruvnet/RuView": {
-      "best_rank": 5,
-      "appearances": 3,
-      "total_today_stars": 2394,
-      "language": "Rust",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/2934394?v=4",
-      "html_url": "https://github.com/ruvnet/RuView"
-    },
-    "BaaRai/ARTEX": {
-      "best_rank": 6,
-      "appearances": 2,
-      "total_today_stars": 2224,
-      "language": "Go",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
-      "html_url": "https://github.com/BaaRai/ARTEX"
-    },
-    "twobirdsfly/Hentai-Park": {
-      "best_rank": 9,
-      "appearances": 1,
-      "total_today_stars": 1015,
-      "language": "TypeScript",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/96719161?v=4",
-      "html_url": "https://github.com/twobirdsfly/Hentai-Park"
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/11659178?v=4",
+      "html_url": "https://github.com/thisnick/agent-wechat"
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
-      "best_rank": 3,
-      "appearances": 5,
-      "total_today_stars": 6193,
+      "best_rank": 6,
+      "appearances": 1,
+      "total_today_stars": 1120,
       "language": "Python",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/246974152?v=4",
       "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
-    "earendil-works/pi": {
+    "morluto/rea": {
       "best_rank": 7,
-      "appearances": 4,
-      "total_today_stars": 1682,
+      "appearances": 1,
+      "total_today_stars": 1019,
       "language": "TypeScript",
-      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/207902832?v=4",
-      "html_url": "https://github.com/earendil-works/pi"
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/76467478?v=4",
+      "html_url": "https://github.com/morluto/rea"
     },
-    "grapedjuice/ytm-rs": {
-      "best_rank": 17,
-      "appearances": 1,
-      "total_today_stars": 321,
-      "language": "Rust",
-      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/82706397?v=4",
-      "html_url": "https://github.com/grapedjuice/ytm-rs"
-    },
-    "mvanhorn/last30days-skill": {
-      "best_rank": 18,
-      "appearances": 1,
-      "total_today_stars": 315,
-      "language": "Python",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
-      "html_url": "https://github.com/mvanhorn/last30days-skill"
-    },
-    "THU-MAIC/OpenMAIC": {
-      "best_rank": 20,
-      "appearances": 1,
-      "total_today_stars": 273,
-      "language": "TypeScript",
-      "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/163809488?v=4",
-      "html_url": "https://github.com/THU-MAIC/OpenMAIC"
-    },
-    "citrolabs/ego-lite": {
-      "best_rank": 22,
-      "appearances": 1,
-      "total_today_stars": 222,
-      "language": "JavaScript",
-      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/234319236?v=4",
-      "html_url": "https://github.com/citrolabs/ego-lite"
-    },
-    "usestrix/strix": {
-      "best_rank": 23,
-      "appearances": 1,
-      "total_today_stars": 215,
-      "language": "Python",
-      "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/187630752?v=4",
-      "html_url": "https://github.com/usestrix/strix"
-    },
-    "colbymchenry/codegraph": {
-      "best_rank": 25,
-      "appearances": 1,
-      "total_today_stars": 189,
-      "language": "TypeScript",
-      "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/18431132?v=4",
-      "html_url": "https://github.com/colbymchenry/codegraph"
-    },
-    "google/skills": {
+    "opendatalab/MinerU": {
       "best_rank": 8,
-      "appearances": 3,
-      "total_today_stars": 1062,
+      "appearances": 1,
+      "total_today_stars": 963,
       "language": "Python",
-      "description": "Agent Skills for Google products and technologies",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
-      "html_url": "https://github.com/google/skills"
-    },
-    "alibaba/open-code-review": {
-      "best_rank": 9,
-      "appearances": 4,
-      "total_today_stars": 1760,
-      "language": "Go",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/1961952?v=4",
-      "html_url": "https://github.com/alibaba/open-code-review"
-    },
-    "tt-a1i/archify": {
-      "best_rank": 10,
-      "appearances": 1,
-      "total_today_stars": 307,
-      "language": "JavaScript",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/53142663?v=4",
-      "html_url": "https://github.com/tt-a1i/archify"
-    },
-    "hugohe3/ppt-master": {
-      "best_rank": 11,
-      "appearances": 1,
-      "total_today_stars": 254,
-      "language": "Python",
-      "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/188330578?v=4",
-      "html_url": "https://github.com/hugohe3/ppt-master"
-    },
-    "nautechsystems/nautilus_trader": {
-      "best_rank": 13,
-      "appearances": 1,
-      "total_today_stars": 142,
-      "language": "Rust",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/33360632?v=4",
-      "html_url": "https://github.com/nautechsystems/nautilus_trader"
-    },
-    "vercel-labs/skills": {
-      "best_rank": 14,
-      "appearances": 1,
-      "total_today_stars": 141,
-      "language": "TypeScript",
-      "description": "The open agent skills tool - npx skills",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/108547162?v=4",
-      "html_url": "https://github.com/vercel-labs/skills"
-    },
-    "n8n-io/n8n": {
-      "best_rank": 15,
-      "appearances": 2,
-      "total_today_stars": 480,
-      "language": "TypeScript",
-      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
-      "html_url": "https://github.com/n8n-io/n8n"
-    },
-    "rust-lang/rust": {
-      "best_rank": 17,
-      "appearances": 1,
-      "total_today_stars": 111,
-      "language": "Rust",
-      "description": "Empowering everyone to build reliable and efficient software.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/5430905?v=4",
-      "html_url": "https://github.com/rust-lang/rust"
-    },
-    "motiondivision/motion": {
-      "best_rank": 18,
-      "appearances": 1,
-      "total_today_stars": 86,
-      "language": "TypeScript",
-      "description": "A modern animation library for React and JavaScript",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/84441432?v=4",
-      "html_url": "https://github.com/motiondivision/motion"
-    },
-    "onlook-dev/onlook": {
-      "best_rank": 19,
-      "appearances": 1,
-      "total_today_stars": 85,
-      "language": "TypeScript",
-      "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/157326433?v=4",
-      "html_url": "https://github.com/onlook-dev/onlook"
-    },
-    "greensock/GSAP": {
-      "best_rank": 20,
-      "appearances": 1,
-      "total_today_stars": 71,
-      "language": "JavaScript",
-      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/2386673?v=4",
-      "html_url": "https://github.com/greensock/GSAP"
-    },
-    "beenuar/AiSOC": {
-      "best_rank": 21,
-      "appearances": 1,
-      "total_today_stars": 64,
-      "language": "Python",
-      "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/19245630?v=4",
-      "html_url": "https://github.com/beenuar/AiSOC"
-    },
-    "huggingface/transformers": {
-      "best_rank": 22,
-      "appearances": 1,
-      "total_today_stars": 59,
-      "language": "Python",
-      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
-      "html_url": "https://github.com/huggingface/transformers"
-    },
-    "golang/go": {
-      "best_rank": 24,
-      "appearances": 1,
-      "total_today_stars": 45,
-      "language": "Go",
-      "description": "The Go programming language",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/4314092?v=4",
-      "html_url": "https://github.com/golang/go"
-    },
-    "RxinnotRstar/Rxinns-video-museum": {
-      "best_rank": 2,
-      "appearances": 3,
-      "total_today_stars": 4391,
-      "language": "JavaScript",
-      "description": "收录某些奇怪的视频。",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/56676566?v=4",
-      "html_url": "https://github.com/RxinnotRstar/Rxinns-video-museum"
-    },
-    "pingdotgg/t3code": {
-      "best_rank": 5,
-      "appearances": 3,
-      "total_today_stars": 3551,
-      "language": "TypeScript",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
-      "html_url": "https://github.com/pingdotgg/t3code"
-    },
-    "google-gemini/demolab": {
-      "best_rank": 7,
-      "appearances": 3,
-      "total_today_stars": 2170,
-      "language": "JavaScript",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
-      "html_url": "https://github.com/google-gemini/demolab"
-    },
-    "anthropics/sandbox-runtime": {
-      "best_rank": 10,
-      "appearances": 2,
-      "total_today_stars": 797,
-      "language": "TypeScript",
-      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
-      "html_url": "https://github.com/anthropics/sandbox-runtime"
-    },
-    "awslabs/aidlc-workflows": {
-      "best_rank": 12,
-      "appearances": 1,
-      "total_today_stars": 415,
-      "language": "TypeScript",
-      "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/3299148?v=4",
-      "html_url": "https://github.com/awslabs/aidlc-workflows"
-    },
-    "anthropics/skills": {
-      "best_rank": 13,
-      "appearances": 1,
-      "total_today_stars": 414,
-      "language": "Python",
-      "description": "Public repository for Agent Skills",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
-      "html_url": "https://github.com/anthropics/skills"
-    },
-    "Thysrael/Horizon": {
-      "best_rank": 4,
-      "appearances": 3,
-      "total_today_stars": 2587,
-      "language": "Python",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/72613958?v=4",
-      "html_url": "https://github.com/Thysrael/Horizon"
-    },
-    "elvisc06/antigravity-context-viewer": {
-      "best_rank": 19,
-      "appearances": 1,
-      "total_today_stars": 232,
-      "language": "JavaScript",
-      "description": "Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed & 52-week token analytics for Google Antigravity Desktop & CLI (21 UI languages).",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/222974762?v=4",
-      "html_url": "https://github.com/elvisc06/antigravity-context-viewer"
-    },
-    "Vincentwei1021/video-shotcraft": {
-      "best_rank": 20,
-      "appearances": 1,
-      "total_today_stars": 200,
-      "language": "TypeScript",
-      "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/18239147?v=4",
-      "html_url": "https://github.com/Vincentwei1021/video-shotcraft"
-    },
-    "addyosmani/agent-skills": {
-      "best_rank": 21,
-      "appearances": 1,
-      "total_today_stars": 179,
-      "language": "JavaScript",
-      "description": "Production-grade engineering skills for AI coding agents.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/110953?v=4",
-      "html_url": "https://github.com/addyosmani/agent-skills"
-    },
-    "jazzenchen/agent-hud-open": {
-      "best_rank": 22,
-      "appearances": 1,
-      "total_today_stars": 153,
-      "language": "Rust",
-      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/138549279?v=4",
-      "html_url": "https://github.com/jazzenchen/agent-hud-open"
-    },
-    "multica-ai/multica": {
-      "best_rank": 23,
-      "appearances": 2,
-      "total_today_stars": 291,
-      "language": "Go",
-      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/254743058?v=4",
-      "html_url": "https://github.com/multica-ai/multica"
-    },
-    "Shubhamsaboo/awesome-llm-apps": {
-      "best_rank": 25,
-      "appearances": 1,
-      "total_today_stars": 138,
-      "language": "Python",
-      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/31396011?v=4",
-      "html_url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
-    },
-    "ccch1mneyyy/dsh-Go": {
-      "best_rank": 2,
-      "appearances": 1,
-      "total_today_stars": 2375,
-      "language": "Dart",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/268149062?v=4",
-      "html_url": "https://github.com/ccch1mneyyy/dsh-Go"
-    },
-    "future-agi/future-agi": {
-      "best_rank": 7,
-      "appearances": 2,
-      "total_today_stars": 2086,
-      "language": "Python",
-      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/147392366?v=4",
-      "html_url": "https://github.com/future-agi/future-agi"
-    },
-    "lemomo-ai/lemo-opuscar": {
-      "best_rank": 12,
-      "appearances": 1,
-      "total_today_stars": 369,
-      "language": "JavaScript",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/97503247?v=4",
-      "html_url": "https://github.com/lemomo-ai/lemo-opuscar"
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/97503431?v=4",
+      "html_url": "https://github.com/opendatalab/MinerU"
     },
     "thesysdev/openui": {
-      "best_rank": 7,
-      "appearances": 2,
-      "total_today_stars": 1292,
+      "best_rank": 9,
+      "appearances": 1,
+      "total_today_stars": 783,
       "language": "TypeScript",
       "description": "The Open Standard for Generative UI",
       "owner_avatar": "https://avatars.githubusercontent.com/u/155424887?v=4",
       "html_url": "https://github.com/thesysdev/openui"
     },
-    "yetone/magpie": {
-      "best_rank": 16,
-      "appearances": 2,
-      "total_today_stars": 651,
-      "language": "Go",
-      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
-      "html_url": "https://github.com/yetone/magpie"
-    },
-    "armanlife/arman-vpn-client": {
-      "best_rank": 12,
-      "appearances": 2,
-      "total_today_stars": 808,
-      "language": "Go",
-      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/33343170?v=4",
-      "html_url": "https://github.com/armanlife/arman-vpn-client"
-    },
-    "NousResearch/hermes-agent": {
-      "best_rank": 18,
-      "appearances": 1,
-      "total_today_stars": 283,
-      "language": "Python",
-      "description": "The agent that grows with you",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/134168893?v=4",
-      "html_url": "https://github.com/NousResearch/hermes-agent"
-    },
-    "Gamer92000/echo-dot-assist": {
-      "best_rank": 19,
-      "appearances": 1,
-      "total_today_stars": 281,
-      "language": "C",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/42619277?v=4",
-      "html_url": "https://github.com/Gamer92000/echo-dot-assist"
-    },
-    "cheaper-inference/OmniRoute": {
-      "best_rank": 15,
-      "appearances": 2,
-      "total_today_stars": 609,
-      "language": "TypeScript",
-      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/320819803?v=4",
-      "html_url": "https://github.com/cheaper-inference/OmniRoute"
-    },
-    "meta/astryx": {
-      "best_rank": 21,
-      "appearances": 2,
-      "total_today_stars": 454,
-      "language": "TypeScript",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/69631?v=4",
-      "html_url": "https://github.com/meta/astryx"
-    },
-    "agegr/pi-web": {
-      "best_rank": 22,
-      "appearances": 2,
-      "total_today_stars": 409,
-      "language": "TypeScript",
-      "description": "Web UI for the pi coding agent",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/12794925?v=4",
-      "html_url": "https://github.com/agegr/pi-web"
-    },
-    "apple-aiml-research/ml-sharp": {
-      "best_rank": 23,
-      "appearances": 1,
-      "total_today_stars": 220,
-      "language": "Python",
-      "description": "Sharp Monocular View Synthesis in Less Than a Second",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/321491504?v=4",
-      "html_url": "https://github.com/apple-aiml-research/ml-sharp"
-    },
     "0x0funky/agent-sprite-forge": {
-      "best_rank": 11,
-      "appearances": 2,
-      "total_today_stars": 654,
+      "best_rank": 10,
+      "appearances": 1,
+      "total_today_stars": 770,
       "language": "Python",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/148287731?v=4",
       "html_url": "https://github.com/0x0funky/agent-sprite-forge"
     },
-    "yushui2022/Moltskin-Browser": {
-      "best_rank": 14,
+    "sergebulaev/linkedin-skills": {
+      "best_rank": 11,
       "appearances": 1,
-      "total_today_stars": 370,
+      "total_today_stars": 675,
       "language": "Python",
-      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/117440161?v=4",
-      "html_url": "https://github.com/yushui2022/Moltskin-Browser"
-    },
-    "mlflow/mlflow": {
-      "best_rank": 17,
-      "appearances": 1,
-      "total_today_stars": 299,
-      "language": "Python",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/39938107?v=4",
-      "html_url": "https://github.com/mlflow/mlflow"
-    },
-    "anthropics/claude-code-action": {
-      "best_rank": 18,
-      "appearances": 1,
-      "total_today_stars": 253,
-      "language": "TypeScript",
-      "description": "",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
-      "html_url": "https://github.com/anthropics/claude-code-action"
-    },
-    "microsoft/graphrag": {
-      "best_rank": 19,
-      "appearances": 1,
-      "total_today_stars": 239,
-      "language": "Python",
-      "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-      "html_url": "https://github.com/microsoft/graphrag"
-    },
-    "ccch1mneyyy/dsh-TUI": {
-      "best_rank": 20,
-      "appearances": 1,
-      "total_today_stars": 235,
-      "language": "TypeScript",
-      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/268149062?v=4",
-      "html_url": "https://github.com/ccch1mneyyy/dsh-TUI"
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/241980?v=4",
+      "html_url": "https://github.com/sergebulaev/linkedin-skills"
     },
     "google/or-tools": {
-      "best_rank": 21,
+      "best_rank": 12,
       "appearances": 1,
-      "total_today_stars": 207,
+      "total_today_stars": 649,
       "language": "C++",
       "description": "Google's Operations Research tools:",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
       "html_url": "https://github.com/google/or-tools"
     },
-    "Jakeschincariol/youtube-agent-skill": {
+    "future-agi/future-agi": {
+      "best_rank": 13,
+      "appearances": 1,
+      "total_today_stars": 628,
+      "language": "Python",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/147392366?v=4",
+      "html_url": "https://github.com/future-agi/future-agi"
+    },
+    "heygen-com/hyperframes": {
+      "best_rank": 14,
+      "appearances": 1,
+      "total_today_stars": 606,
+      "language": "TypeScript",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/65394575?v=4",
+      "html_url": "https://github.com/heygen-com/hyperframes"
+    },
+    "alibaba/open-code-review": {
+      "best_rank": 15,
+      "appearances": 1,
+      "total_today_stars": 534,
+      "language": "Go",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1961952?v=4",
+      "html_url": "https://github.com/alibaba/open-code-review"
+    },
+    "google-gemini/demolab": {
+      "best_rank": 16,
+      "appearances": 1,
+      "total_today_stars": 504,
+      "language": "JavaScript",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
+      "html_url": "https://github.com/google-gemini/demolab"
+    },
+    "anhao/ai-pose-gallery-zh": {
+      "best_rank": 17,
+      "appearances": 1,
+      "total_today_stars": 492,
+      "language": "TypeScript",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/9844218?v=4",
+      "html_url": "https://github.com/anhao/ai-pose-gallery-zh"
+    },
+    "meta/astryx": {
+      "best_rank": 18,
+      "appearances": 1,
+      "total_today_stars": 366,
+      "language": "TypeScript",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/69631?v=4",
+      "html_url": "https://github.com/meta/astryx"
+    },
+    "cheaper-inference/OmniRoute": {
+      "best_rank": 19,
+      "appearances": 1,
+      "total_today_stars": 318,
+      "language": "TypeScript",
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/320819803?v=4",
+      "html_url": "https://github.com/cheaper-inference/OmniRoute"
+    },
+    "anthropics/claude-code-action": {
+      "best_rank": 20,
+      "appearances": 1,
+      "total_today_stars": 287,
+      "language": "TypeScript",
+      "description": "",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
+      "html_url": "https://github.com/anthropics/claude-code-action"
+    },
+    "huggingface/funes": {
+      "best_rank": 21,
+      "appearances": 1,
+      "total_today_stars": 287,
+      "language": "Rust",
+      "description": "Durable, searchable memory of your past agent sessions.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
+      "html_url": "https://github.com/huggingface/funes"
+    },
+    "NVIDIA/warp": {
       "best_rank": 22,
       "appearances": 1,
-      "total_today_stars": 188,
+      "total_today_stars": 230,
       "language": "Python",
-      "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/196724947?v=4",
-      "html_url": "https://github.com/Jakeschincariol/youtube-agent-skill"
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
+      "html_url": "https://github.com/NVIDIA/warp"
     },
-    "alphaXiv/OpenResearch": {
+    "yushui2022/Moltskin-Browser": {
+      "best_rank": 23,
+      "appearances": 1,
+      "total_today_stars": 227,
+      "language": "Python",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/117440161?v=4",
+      "html_url": "https://github.com/yushui2022/Moltskin-Browser"
+    },
+    "paperclipai/paperclip": {
+      "best_rank": 24,
+      "appearances": 1,
+      "total_today_stars": 212,
+      "language": "TypeScript",
+      "description": "The open-source app everyone uses to manage agents at work",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/264498616?v=4",
+      "html_url": "https://github.com/paperclipai/paperclip"
+    },
+    "openai/whisper": {
       "best_rank": 25,
       "appearances": 1,
-      "total_today_stars": 151,
-      "language": "Rust",
-      "description": "Turn your coding agents into research agents",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/153782766?v=4",
-      "html_url": "https://github.com/alphaXiv/OpenResearch"
+      "total_today_stars": 204,
+      "language": "Python",
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
+      "html_url": "https://github.com/openai/whisper"
     }
   }
 }

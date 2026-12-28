@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-27": {
-      "firecrawl/firecrawl": 1,
-      "XiaoYouChR/Ghost-Downloader-3": 2,
-      "zhouxiaoka/autoclip": 3,
-      "mvanhorn/last30days-skill": 4,
-      "HKUDS/CLI-Anything": 5,
-      "jingyaogong/minimind": 6,
-      "superdesigndev/treg": 7,
-      "Tracer-Cloud/opensre": 8,
-      "google-labs-code/stitch-skills": 9,
-      "cursor/plugins": 10,
-      "earendil-works/pi": 11,
-      "openvinotoolkit/openvino": 12,
-      "multica-ai/multica": 13,
-      "microsoft/markitdown": 14,
-      "nginx/nginx": 15,
-      "p-e-w/heretic": 16,
-      "Imbad0202/academic-research-skills": 17,
-      "github/spec-kit": 18,
-      "t8y2/dbx": 19,
-      "google-research/paper-orchestra": 20,
-      "FlashML-org/FreeVideo": 21,
-      "phone-harness/phone-harness": 22,
-      "colbymchenry/codegraph": 23,
-      "Tencent/LoopForge": 24,
-      "getarcaneapp/arcane": 25
-    },
     "2026-11-28": {
       "XiaoYouChR/Ghost-Downloader-3": 1,
       "firecrawl/firecrawl": 2,
@@ -809,6 +782,33 @@
       "meta/astryx": 23,
       "agegr/pi-web": 24,
       "alphaXiv/OpenResearch": 25
+    },
+    "2026-12-28": {
+      "Panniantong/Agent-Reach": 1,
+      "Thysrael/Horizon": 2,
+      "HeyPuter/everything": 3,
+      "kalil0321/reverse-api-engineer": 4,
+      "thisnick/agent-wechat": 5,
+      "nextlevelbuilder/ui-ux-pro-max-skill": 6,
+      "morluto/rea": 7,
+      "opendatalab/MinerU": 8,
+      "thesysdev/openui": 9,
+      "0x0funky/agent-sprite-forge": 10,
+      "sergebulaev/linkedin-skills": 11,
+      "google/or-tools": 12,
+      "future-agi/future-agi": 13,
+      "heygen-com/hyperframes": 14,
+      "alibaba/open-code-review": 15,
+      "google-gemini/demolab": 16,
+      "anhao/ai-pose-gallery-zh": 17,
+      "meta/astryx": 18,
+      "cheaper-inference/OmniRoute": 19,
+      "anthropics/claude-code-action": 20,
+      "huggingface/funes": 21,
+      "NVIDIA/warp": 22,
+      "yushui2022/Moltskin-Browser": 23,
+      "paperclipai/paperclip": 24,
+      "openai/whisper": 25
     }
   }
 }
