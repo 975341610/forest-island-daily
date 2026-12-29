@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-28": {
-      "XiaoYouChR/Ghost-Downloader-3": 1,
-      "firecrawl/firecrawl": 2,
-      "zhouxiaoka/autoclip": 3,
-      "mvanhorn/last30days-skill": 4,
-      "HKUDS/CLI-Anything": 5,
-      "jingyaogong/minimind": 6,
-      "github/spec-kit": 7,
-      "Tracer-Cloud/opensre": 8,
-      "google-labs-code/stitch-skills": 9,
-      "superdesigndev/treg": 10,
-      "cursor/plugins": 11,
-      "earendil-works/pi": 12,
-      "NYLLON-SOFTWARE/SignuDoc": 13,
-      "phone-harness/phone-harness": 14,
-      "microsoft/markitdown": 15,
-      "t8y2/dbx": 16,
-      "Imbad0202/academic-research-skills": 17,
-      "openvinotoolkit/openvino": 18,
-      "p-e-w/heretic": 19,
-      "nginx/nginx": 20,
-      "multica-ai/multica": 21,
-      "agent-substrate/substrate": 22,
-      "colbymchenry/codegraph": 23,
-      "google-research/paper-orchestra": 24,
-      "Tencent/LoopForge": 25
-    },
     "2026-11-29": {
       "firecrawl/firecrawl": 1,
       "XiaoYouChR/Ghost-Downloader-3": 2,
@@ -809,6 +782,33 @@
       "yushui2022/Moltskin-Browser": 23,
       "paperclipai/paperclip": 24,
       "openai/whisper": 25
+    },
+    "2026-12-29": {
+      "HeyPuter/everything": 1,
+      "Panniantong/Agent-Reach": 2,
+      "Thysrael/Horizon": 3,
+      "BitterSecurity/Decepticon": 4,
+      "0x0funky/agent-sprite-forge": 5,
+      "BaaRai/ARTEX": 6,
+      "opendatalab/MinerU": 7,
+      "lusor-ai/lusor": 8,
+      "sergebulaev/linkedin-skills": 9,
+      "kalil0321/reverse-api-engineer": 10,
+      "thisnick/agent-wechat": 11,
+      "anhao/ai-pose-gallery-zh": 12,
+      "thesysdev/openui": 13,
+      "openai/whisper": 14,
+      "NVIDIA/warp": 15,
+      "heygen-com/hyperframes": 16,
+      "google/or-tools": 17,
+      "yushui2022/Moltskin-Browser": 18,
+      "google-gemini/demolab": 19,
+      "tashfeenahmed/freellmapi": 20,
+      "OpenBMB/VoxCPM": 21,
+      "Jakeschincariol/youtube-agent-skill": 22,
+      "agegr/pi-web": 23,
+      "Companion-Inc/feynman": 24,
+      "iptv-org/iptv": 25
     }
   }
 }
