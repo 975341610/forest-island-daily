@@ -3,8 +3,8 @@
   "repos": {
     "Panniantong/Agent-Reach": {
       "best_rank": 1,
-      "appearances": 2,
-      "total_today_stars": 4145,
+      "appearances": 3,
+      "total_today_stars": 5821,
       "language": "Python",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/73925474?v=4",
@@ -12,8 +12,8 @@
     },
     "Thysrael/Horizon": {
       "best_rank": 2,
-      "appearances": 2,
-      "total_today_stars": 3432,
+      "appearances": 3,
+      "total_today_stars": 4629,
       "language": "Python",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "owner_avatar": "https://avatars.githubusercontent.com/u/72613958?v=4",
@@ -21,8 +21,8 @@
     },
     "HeyPuter/everything": {
       "best_rank": 1,
-      "appearances": 2,
-      "total_today_stars": 3909,
+      "appearances": 3,
+      "total_today_stars": 4601,
       "language": "JavaScript",
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/103972607?v=4",
@@ -38,9 +38,9 @@
       "html_url": "https://github.com/kalil0321/reverse-api-engineer"
     },
     "thisnick/agent-wechat": {
-      "best_rank": 5,
-      "appearances": 2,
-      "total_today_stars": 2024,
+      "best_rank": 3,
+      "appearances": 3,
+      "total_today_stars": 3901,
       "language": "Rust",
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "owner_avatar": "https://avatars.githubusercontent.com/u/11659178?v=4",
@@ -66,8 +66,8 @@
     },
     "opendatalab/MinerU": {
       "best_rank": 7,
-      "appearances": 2,
-      "total_today_stars": 2034,
+      "appearances": 3,
+      "total_today_stars": 3059,
       "language": "Python",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/97503431?v=4",
@@ -75,17 +75,17 @@
     },
     "thesysdev/openui": {
       "best_rank": 9,
-      "appearances": 2,
-      "total_today_stars": 1496,
+      "appearances": 3,
+      "total_today_stars": 1905,
       "language": "TypeScript",
       "description": "The Open Standard for Generative UI",
       "owner_avatar": "https://avatars.githubusercontent.com/u/155424887?v=4",
       "html_url": "https://github.com/thesysdev/openui"
     },
     "0x0funky/agent-sprite-forge": {
-      "best_rank": 5,
-      "appearances": 2,
-      "total_today_stars": 2262,
+      "best_rank": 2,
+      "appearances": 3,
+      "total_today_stars": 4348,
       "language": "Python",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/148287731?v=4",
@@ -119,9 +119,9 @@
       "html_url": "https://github.com/future-agi/future-agi"
     },
     "heygen-com/hyperframes": {
-      "best_rank": 14,
-      "appearances": 2,
-      "total_today_stars": 1280,
+      "best_rank": 10,
+      "appearances": 3,
+      "total_today_stars": 2002,
       "language": "TypeScript",
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/65394575?v=4",
@@ -147,8 +147,8 @@
     },
     "anhao/ai-pose-gallery-zh": {
       "best_rank": 12,
-      "appearances": 2,
-      "total_today_stars": 1292,
+      "appearances": 3,
+      "total_today_stars": 1669,
       "language": "TypeScript",
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "owner_avatar": "https://avatars.githubusercontent.com/u/9844218?v=4",
@@ -200,9 +200,9 @@
       "html_url": "https://github.com/NVIDIA/warp"
     },
     "yushui2022/Moltskin-Browser": {
-      "best_rank": 18,
-      "appearances": 2,
-      "total_today_stars": 759,
+      "best_rank": 15,
+      "appearances": 3,
+      "total_today_stars": 1239,
       "language": "Python",
       "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
       "owner_avatar": "https://avatars.githubusercontent.com/u/117440161?v=4",
@@ -227,18 +227,18 @@
       "html_url": "https://github.com/openai/whisper"
     },
     "BitterSecurity/Decepticon": {
-      "best_rank": 4,
-      "appearances": 1,
-      "total_today_stars": 1546,
+      "best_rank": 1,
+      "appearances": 2,
+      "total_today_stars": 4054,
       "language": "Python",
       "description": "Autonomous Hacking Agent for Red Team",
       "owner_avatar": "https://avatars.githubusercontent.com/u/211282590?v=4",
       "html_url": "https://github.com/BitterSecurity/Decepticon"
     },
     "BaaRai/ARTEX": {
-      "best_rank": 6,
-      "appearances": 1,
-      "total_today_stars": 1411,
+      "best_rank": 5,
+      "appearances": 2,
+      "total_today_stars": 3077,
       "language": "Go",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
@@ -246,26 +246,26 @@
     },
     "lusor-ai/lusor": {
       "best_rank": 8,
-      "appearances": 1,
-      "total_today_stars": 920,
+      "appearances": 2,
+      "total_today_stars": 1582,
       "language": "TypeScript",
       "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/280057085?v=4",
       "html_url": "https://github.com/lusor-ai/lusor"
     },
     "tashfeenahmed/freellmapi": {
-      "best_rank": 20,
-      "appearances": 1,
-      "total_today_stars": 393,
+      "best_rank": 18,
+      "appearances": 2,
+      "total_today_stars": 786,
       "language": "TypeScript",
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/9307356?v=4",
       "html_url": "https://github.com/tashfeenahmed/freellmapi"
     },
     "OpenBMB/VoxCPM": {
-      "best_rank": 21,
-      "appearances": 1,
-      "total_today_stars": 345,
+      "best_rank": 9,
+      "appearances": 2,
+      "total_today_stars": 1209,
       "language": "Python",
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "owner_avatar": "https://avatars.githubusercontent.com/u/89920203?v=4",
@@ -306,6 +306,96 @@
       "description": "Collection of publicly available IPTV channels from all over the world",
       "owner_avatar": "https://avatars.githubusercontent.com/u/55937028?v=4",
       "html_url": "https://github.com/iptv-org/iptv"
+    },
+    "pingdotgg/t3code": {
+      "best_rank": 6,
+      "appearances": 1,
+      "total_today_stars": 1526,
+      "language": "TypeScript",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
+      "html_url": "https://github.com/pingdotgg/t3code"
+    },
+    "pbakaus/impeccable": {
+      "best_rank": 13,
+      "appearances": 1,
+      "total_today_stars": 561,
+      "language": "Rust",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/43004?v=4",
+      "html_url": "https://github.com/pbakaus/impeccable"
+    },
+    "physicsdolphin/nv-uefi-unlocker": {
+      "best_rank": 14,
+      "appearances": 1,
+      "total_today_stars": 541,
+      "language": "Rust",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/93106514?v=4",
+      "html_url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+    },
+    "bytedance/deer-flow": {
+      "best_rank": 17,
+      "appearances": 1,
+      "total_today_stars": 401,
+      "language": "Python",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/4158466?v=4",
+      "html_url": "https://github.com/bytedance/deer-flow"
+    },
+    "NousResearch/hermes-agent": {
+      "best_rank": 19,
+      "appearances": 1,
+      "total_today_stars": 390,
+      "language": "Python",
+      "description": "The agent that grows with you",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/134168893?v=4",
+      "html_url": "https://github.com/NousResearch/hermes-agent"
+    },
+    "kingcharleslzy-ai/dsh-purge": {
+      "best_rank": 21,
+      "appearances": 1,
+      "total_today_stars": 331,
+      "language": "JavaScript",
+      "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/260348840?v=4",
+      "html_url": "https://github.com/kingcharleslzy-ai/dsh-purge"
+    },
+    "shinyobjectz/raea": {
+      "best_rank": 22,
+      "appearances": 1,
+      "total_today_stars": 295,
+      "language": "TypeScript",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/198368214?v=4",
+      "html_url": "https://github.com/shinyobjectz/raea"
+    },
+    "cloudflare/security-audit-skill": {
+      "best_rank": 23,
+      "appearances": 1,
+      "total_today_stars": 293,
+      "language": "JavaScript",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/314135?v=4",
+      "html_url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    "infiniflow/ragflow": {
+      "best_rank": 24,
+      "appearances": 1,
+      "total_today_stars": 280,
+      "language": "Go",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/69962740?v=4",
+      "html_url": "https://github.com/infiniflow/ragflow"
+    },
+    "usestrix/strix": {
+      "best_rank": 25,
+      "appearances": 1,
+      "total_today_stars": 268,
+      "language": "Python",
+      "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/187630752?v=4",
+      "html_url": "https://github.com/usestrix/strix"
     }
   }
 }
