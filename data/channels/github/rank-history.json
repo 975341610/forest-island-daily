@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-11-30": {
-      "firecrawl/firecrawl": 1,
-      "HKUDS/CLI-Anything": 2,
-      "XiaoYouChR/Ghost-Downloader-3": 3,
-      "zhouxiaoka/autoclip": 4,
-      "mvanhorn/last30days-skill": 5,
-      "jingyaogong/minimind": 6,
-      "google-labs-code/stitch-skills": 7,
-      "Tracer-Cloud/opensre": 8,
-      "github/spec-kit": 9,
-      "p-e-w/heretic": 10,
-      "earendil-works/pi": 11,
-      "cursor/plugins": 12,
-      "phone-harness/phone-harness": 13,
-      "microsoft/markitdown": 14,
-      "google-research/paper-orchestra": 15,
-      "colbymchenry/codegraph": 16,
-      "openvinotoolkit/openvino": 17,
-      "NYLLON-SOFTWARE/SignuDoc": 18,
-      "multica-ai/multica": 19,
-      "malisper/pgrust": 20,
-      "nginx/nginx": 21,
-      "FlashML-org/FreeVideo": 22,
-      "Imbad0202/academic-research-skills": 23,
-      "vercel-labs/agent-skills": 24,
-      "tianma-if/edgeever": 25
-    },
     "2026-12-01": {
       "XiaoYouChR/Ghost-Downloader-3": 1,
       "firecrawl/firecrawl": 2,
@@ -809,6 +782,33 @@
       "cloudflare/security-audit-skill": 23,
       "infiniflow/ragflow": 24,
       "usestrix/strix": 25
+    },
+    "2026-12-31": {
+      "cursor/plugins": 1,
+      "0x0funky/agent-sprite-forge": 2,
+      "BitterSecurity/Decepticon": 3,
+      "BaaRai/ARTEX": 4,
+      "HeyPuter/everything": 5,
+      "morluto/rea": 6,
+      "shinyobjectz/raea": 7,
+      "pingdotgg/t3code": 8,
+      "Panniantong/Agent-Reach": 9,
+      "physicsdolphin/nv-uefi-unlocker": 10,
+      "togg53192-cmd/jailbreaks": 11,
+      "pbakaus/impeccable": 12,
+      "thisnick/agent-wechat": 13,
+      "NousResearch/hermes-agent": 14,
+      "heygen-com/hyperframes": 15,
+      "infiniflow/ragflow": 16,
+      "yushui2022/Moltskin-Browser": 17,
+      "firecrawl/firecrawl": 18,
+      "OpenBMB/VoxCPM": 19,
+      "opendatalab/MinerU": 20,
+      "heydamir/unslop": 21,
+      "cheaper-inference/OmniRoute": 22,
+      "bytedance/deer-flow": 23,
+      "jub0t/Concat": 24,
+      "anhao/ai-pose-gallery-zh": 25
     }
   }
 }
