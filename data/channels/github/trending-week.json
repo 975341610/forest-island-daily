@@ -21,8 +21,8 @@
     },
     "HeyPuter/everything": {
       "best_rank": 1,
-      "appearances": 4,
-      "total_today_stars": 6245,
+      "appearances": 5,
+      "total_today_stars": 6758,
       "language": "JavaScript",
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/103972607?v=4",
@@ -56,9 +56,9 @@
       "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
     "morluto/rea": {
-      "best_rank": 6,
-      "appearances": 2,
-      "total_today_stars": 2650,
+      "best_rank": 4,
+      "appearances": 3,
+      "total_today_stars": 4066,
       "language": "TypeScript",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "owner_avatar": "https://avatars.githubusercontent.com/u/76467478?v=4",
@@ -66,8 +66,8 @@
     },
     "opendatalab/MinerU": {
       "best_rank": 7,
-      "appearances": 4,
-      "total_today_stars": 3462,
+      "appearances": 5,
+      "total_today_stars": 4430,
       "language": "Python",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/97503431?v=4",
@@ -84,8 +84,8 @@
     },
     "0x0funky/agent-sprite-forge": {
       "best_rank": 2,
-      "appearances": 4,
-      "total_today_stars": 6674,
+      "appearances": 5,
+      "total_today_stars": 7934,
       "language": "Python",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/148287731?v=4",
@@ -200,9 +200,9 @@
       "html_url": "https://github.com/NVIDIA/warp"
     },
     "yushui2022/Moltskin-Browser": {
-      "best_rank": 15,
-      "appearances": 4,
-      "total_today_stars": 1759,
+      "best_rank": 13,
+      "appearances": 5,
+      "total_today_stars": 2262,
       "language": "Python",
       "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
       "owner_avatar": "https://avatars.githubusercontent.com/u/117440161?v=4",
@@ -228,17 +228,17 @@
     },
     "BitterSecurity/Decepticon": {
       "best_rank": 1,
-      "appearances": 3,
-      "total_today_stars": 6106,
+      "appearances": 4,
+      "total_today_stars": 7519,
       "language": "Python",
       "description": "Autonomous Hacking Agent for Red Team",
       "owner_avatar": "https://avatars.githubusercontent.com/u/211282590?v=4",
       "html_url": "https://github.com/BitterSecurity/Decepticon"
     },
     "BaaRai/ARTEX": {
-      "best_rank": 4,
-      "appearances": 3,
-      "total_today_stars": 4755,
+      "best_rank": 3,
+      "appearances": 4,
+      "total_today_stars": 6175,
       "language": "Go",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
@@ -264,8 +264,8 @@
     },
     "OpenBMB/VoxCPM": {
       "best_rank": 9,
-      "appearances": 3,
-      "total_today_stars": 1704,
+      "appearances": 4,
+      "total_today_stars": 2387,
       "language": "Python",
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "owner_avatar": "https://avatars.githubusercontent.com/u/89920203?v=4",
@@ -317,18 +317,18 @@
       "html_url": "https://github.com/pingdotgg/t3code"
     },
     "pbakaus/impeccable": {
-      "best_rank": 12,
-      "appearances": 2,
-      "total_today_stars": 1626,
+      "best_rank": 9,
+      "appearances": 3,
+      "total_today_stars": 2563,
       "language": "Rust",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/43004?v=4",
       "html_url": "https://github.com/pbakaus/impeccable"
     },
     "physicsdolphin/nv-uefi-unlocker": {
-      "best_rank": 10,
-      "appearances": 2,
-      "total_today_stars": 1711,
+      "best_rank": 2,
+      "appearances": 3,
+      "total_today_stars": 3485,
       "language": "Rust",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/93106514?v=4",
@@ -336,17 +336,17 @@
     },
     "bytedance/deer-flow": {
       "best_rank": 17,
-      "appearances": 2,
-      "total_today_stars": 730,
+      "appearances": 3,
+      "total_today_stars": 1106,
       "language": "Python",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/4158466?v=4",
       "html_url": "https://github.com/bytedance/deer-flow"
     },
     "NousResearch/hermes-agent": {
-      "best_rank": 14,
-      "appearances": 2,
-      "total_today_stars": 1166,
+      "best_rank": 11,
+      "appearances": 3,
+      "total_today_stars": 1785,
       "language": "Python",
       "description": "The agent that grows with you",
       "owner_avatar": "https://avatars.githubusercontent.com/u/134168893?v=4",
@@ -363,8 +363,8 @@
     },
     "shinyobjectz/raea": {
       "best_rank": 7,
-      "appearances": 2,
-      "total_today_stars": 1784,
+      "appearances": 3,
+      "total_today_stars": 2102,
       "language": "TypeScript",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/198368214?v=4",
@@ -381,8 +381,8 @@
     },
     "infiniflow/ragflow": {
       "best_rank": 16,
-      "appearances": 2,
-      "total_today_stars": 915,
+      "appearances": 3,
+      "total_today_stars": 1336,
       "language": "Go",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/69962740?v=4",
@@ -399,8 +399,8 @@
     },
     "cursor/plugins": {
       "best_rank": 1,
-      "appearances": 1,
-      "total_today_stars": 2574,
+      "appearances": 2,
+      "total_today_stars": 4520,
       "language": "TypeScript",
       "description": "Cursor plugin specification and official plugins",
       "owner_avatar": "https://avatars.githubusercontent.com/u/126759922?v=4",
@@ -416,9 +416,9 @@
       "html_url": "https://github.com/togg53192-cmd/jailbreaks"
     },
     "firecrawl/firecrawl": {
-      "best_rank": 18,
-      "appearances": 1,
-      "total_today_stars": 515,
+      "best_rank": 7,
+      "appearances": 2,
+      "total_today_stars": 1704,
       "language": "TypeScript",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/135057108?v=4",
@@ -434,13 +434,85 @@
       "html_url": "https://github.com/heydamir/unslop"
     },
     "jub0t/Concat": {
-      "best_rank": 24,
-      "appearances": 1,
-      "total_today_stars": 308,
+      "best_rank": 15,
+      "appearances": 2,
+      "total_today_stars": 735,
       "language": "Rust",
       "description": "The open-source CapCut alternative (with MCP).",
       "owner_avatar": "https://avatars.githubusercontent.com/u/57962439?v=4",
       "html_url": "https://github.com/jub0t/Concat"
+    },
+    "Ebony-Vinyl/dsh-our-free-model": {
+      "best_rank": 14,
+      "appearances": 1,
+      "total_today_stars": 444,
+      "language": "JavaScript",
+      "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/245557608?v=4",
+      "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
+    },
+    "google/osv-scanner": {
+      "best_rank": 18,
+      "appearances": 1,
+      "total_today_stars": 358,
+      "language": "Go",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
+      "html_url": "https://github.com/google/osv-scanner"
+    },
+    "LadybirdBrowser/ladybird": {
+      "best_rank": 20,
+      "appearances": 1,
+      "total_today_stars": 303,
+      "language": "Rust",
+      "description": "Truly independent web browser",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/134672918?v=4",
+      "html_url": "https://github.com/LadybirdBrowser/ladybird"
+    },
+    "t8y2/motty": {
+      "best_rank": 21,
+      "appearances": 1,
+      "total_today_stars": 271,
+      "language": "Go",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/77960507?v=4",
+      "html_url": "https://github.com/t8y2/motty"
+    },
+    "huggingface/speech-to-speech": {
+      "best_rank": 22,
+      "appearances": 1,
+      "total_today_stars": 258,
+      "language": "Python",
+      "description": "Build voice agents with open-source models",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
+      "html_url": "https://github.com/huggingface/speech-to-speech"
+    },
+    "google-gemini/gemini-api-cli": {
+      "best_rank": 23,
+      "appearances": 1,
+      "total_today_stars": 228,
+      "language": "Go",
+      "description": "An (experimental) CLI for the Gemini API",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
+      "html_url": "https://github.com/google-gemini/gemini-api-cli"
+    },
+    "Bennettxai/FounderOS": {
+      "best_rank": 24,
+      "appearances": 1,
+      "total_today_stars": 216,
+      "language": "TypeScript",
+      "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/203468938?v=4",
+      "html_url": "https://github.com/Bennettxai/FounderOS"
+    },
+    "OpenBMB/MiniCPM-o": {
+      "best_rank": 25,
+      "appearances": 1,
+      "total_today_stars": 213,
+      "language": "Python",
+      "description": "See, listen, and speak while thinking and acting.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/89920203?v=4",
+      "html_url": "https://github.com/OpenBMB/MiniCPM-o"
     }
   }
 }
