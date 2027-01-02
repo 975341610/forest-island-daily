@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-12-02": {
-      "firecrawl/firecrawl": 1,
-      "zhouxiaoka/autoclip": 2,
-      "XiaoYouChR/Ghost-Downloader-3": 3,
-      "mvanhorn/last30days-skill": 4,
-      "HKUDS/CLI-Anything": 5,
-      "jingyaogong/minimind": 6,
-      "p-e-w/heretic": 7,
-      "google-labs-code/stitch-skills": 8,
-      "Tracer-Cloud/opensre": 9,
-      "cursor/plugins": 10,
-      "earendil-works/pi": 11,
-      "microsoft/markitdown": 12,
-      "github/spec-kit": 13,
-      "multica-ai/multica": 14,
-      "Tencent/LoopForge": 15,
-      "openvinotoolkit/openvino": 16,
-      "Imbad0202/academic-research-skills": 17,
-      "vxcontrol/pentagi": 18,
-      "nginx/nginx": 19,
-      "t8y2/dbx": 20,
-      "Fission-AI/OpenSpec": 21,
-      "colbymchenry/codegraph": 22,
-      "FlashML-org/FreeVideo": 23,
-      "vercel-labs/agent-skills": 24,
-      "google-research/paper-orchestra": 25
-    },
     "2026-12-04": {
       "firecrawl/firecrawl": 1,
       "XiaoYouChR/Ghost-Downloader-3": 2,
@@ -809,6 +782,33 @@
       "google-gemini/gemini-api-cli": 23,
       "Bennettxai/FounderOS": 24,
       "OpenBMB/MiniCPM-o": 25
+    },
+    "2027-01-02": {
+      "physicsdolphin/nv-uefi-unlocker": 1,
+      "shinyobjectz/raea": 2,
+      "firecrawl/firecrawl": 3,
+      "0x0funky/agent-sprite-forge": 4,
+      "BaaRai/ARTEX": 5,
+      "opendatalab/MinerU": 6,
+      "heygen-com/hyperframes": 7,
+      "cursor/plugins": 8,
+      "tt-a1i/archify": 9,
+      "KeygraphHQ/shannon": 10,
+      "pbakaus/impeccable": 11,
+      "DavidHDev/react-bits": 12,
+      "OpenBMB/MiniCPM-o": 13,
+      "hatchet-dev/hatchet": 14,
+      "Tencent/WeKnora": 15,
+      "jub0t/Concat": 16,
+      "kingcharleslzy-ai/dsh-purge": 17,
+      "yushui2022/Moltskin-Browser": 18,
+      "FortoGraphy/prism-download-manager": 19,
+      "Bennettxai/FounderOS": 20,
+      "huggingface/speech-to-speech": 21,
+      "s1dashu/quiet-md": 22,
+      "iptv-org/iptv": 23,
+      "NVIDIA/SkillEvaluator": 24,
+      "jazzenchen/agent-hud-open": 25
     }
   }
 }

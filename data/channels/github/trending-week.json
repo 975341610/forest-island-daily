@@ -65,9 +65,9 @@
       "html_url": "https://github.com/morluto/rea"
     },
     "opendatalab/MinerU": {
-      "best_rank": 7,
-      "appearances": 5,
-      "total_today_stars": 4430,
+      "best_rank": 6,
+      "appearances": 6,
+      "total_today_stars": 5044,
       "language": "Python",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/97503431?v=4",
@@ -84,8 +84,8 @@
     },
     "0x0funky/agent-sprite-forge": {
       "best_rank": 2,
-      "appearances": 5,
-      "total_today_stars": 7934,
+      "appearances": 6,
+      "total_today_stars": 8818,
       "language": "Python",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/148287731?v=4",
@@ -119,9 +119,9 @@
       "html_url": "https://github.com/future-agi/future-agi"
     },
     "heygen-com/hyperframes": {
-      "best_rank": 10,
-      "appearances": 4,
-      "total_today_stars": 2717,
+      "best_rank": 7,
+      "appearances": 5,
+      "total_today_stars": 3246,
       "language": "TypeScript",
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/65394575?v=4",
@@ -201,8 +201,8 @@
     },
     "yushui2022/Moltskin-Browser": {
       "best_rank": 13,
-      "appearances": 5,
-      "total_today_stars": 2262,
+      "appearances": 6,
+      "total_today_stars": 2479,
       "language": "Python",
       "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
       "owner_avatar": "https://avatars.githubusercontent.com/u/117440161?v=4",
@@ -237,8 +237,8 @@
     },
     "BaaRai/ARTEX": {
       "best_rank": 3,
-      "appearances": 4,
-      "total_today_stars": 6175,
+      "appearances": 5,
+      "total_today_stars": 7044,
       "language": "Go",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
@@ -299,9 +299,9 @@
       "html_url": "https://github.com/Companion-Inc/feynman"
     },
     "iptv-org/iptv": {
-      "best_rank": 25,
-      "appearances": 1,
-      "total_today_stars": 141,
+      "best_rank": 23,
+      "appearances": 2,
+      "total_today_stars": 327,
       "language": "TypeScript",
       "description": "Collection of publicly available IPTV channels from all over the world",
       "owner_avatar": "https://avatars.githubusercontent.com/u/55937028?v=4",
@@ -318,17 +318,17 @@
     },
     "pbakaus/impeccable": {
       "best_rank": 9,
-      "appearances": 3,
-      "total_today_stars": 2563,
+      "appearances": 4,
+      "total_today_stars": 3003,
       "language": "Rust",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/43004?v=4",
       "html_url": "https://github.com/pbakaus/impeccable"
     },
     "physicsdolphin/nv-uefi-unlocker": {
-      "best_rank": 2,
-      "appearances": 3,
-      "total_today_stars": 3485,
+      "best_rank": 1,
+      "appearances": 4,
+      "total_today_stars": 5049,
       "language": "Rust",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/93106514?v=4",
@@ -353,18 +353,18 @@
       "html_url": "https://github.com/NousResearch/hermes-agent"
     },
     "kingcharleslzy-ai/dsh-purge": {
-      "best_rank": 21,
-      "appearances": 1,
-      "total_today_stars": 331,
+      "best_rank": 17,
+      "appearances": 2,
+      "total_today_stars": 577,
       "language": "JavaScript",
       "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
       "owner_avatar": "https://avatars.githubusercontent.com/u/260348840?v=4",
       "html_url": "https://github.com/kingcharleslzy-ai/dsh-purge"
     },
     "shinyobjectz/raea": {
-      "best_rank": 7,
-      "appearances": 3,
-      "total_today_stars": 2102,
+      "best_rank": 2,
+      "appearances": 4,
+      "total_today_stars": 3116,
       "language": "TypeScript",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/198368214?v=4",
@@ -399,8 +399,8 @@
     },
     "cursor/plugins": {
       "best_rank": 1,
-      "appearances": 2,
-      "total_today_stars": 4520,
+      "appearances": 3,
+      "total_today_stars": 5017,
       "language": "TypeScript",
       "description": "Cursor plugin specification and official plugins",
       "owner_avatar": "https://avatars.githubusercontent.com/u/126759922?v=4",
@@ -416,9 +416,9 @@
       "html_url": "https://github.com/togg53192-cmd/jailbreaks"
     },
     "firecrawl/firecrawl": {
-      "best_rank": 7,
-      "appearances": 2,
-      "total_today_stars": 1704,
+      "best_rank": 3,
+      "appearances": 3,
+      "total_today_stars": 2613,
       "language": "TypeScript",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/135057108?v=4",
@@ -435,8 +435,8 @@
     },
     "jub0t/Concat": {
       "best_rank": 15,
-      "appearances": 2,
-      "total_today_stars": 735,
+      "appearances": 3,
+      "total_today_stars": 1006,
       "language": "Rust",
       "description": "The open-source CapCut alternative (with MCP).",
       "owner_avatar": "https://avatars.githubusercontent.com/u/57962439?v=4",
@@ -479,9 +479,9 @@
       "html_url": "https://github.com/t8y2/motty"
     },
     "huggingface/speech-to-speech": {
-      "best_rank": 22,
-      "appearances": 1,
-      "total_today_stars": 258,
+      "best_rank": 21,
+      "appearances": 2,
+      "total_today_stars": 453,
       "language": "Python",
       "description": "Build voice agents with open-source models",
       "owner_avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
@@ -497,22 +497,103 @@
       "html_url": "https://github.com/google-gemini/gemini-api-cli"
     },
     "Bennettxai/FounderOS": {
-      "best_rank": 24,
-      "appearances": 1,
-      "total_today_stars": 216,
+      "best_rank": 20,
+      "appearances": 2,
+      "total_today_stars": 413,
       "language": "TypeScript",
       "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/203468938?v=4",
       "html_url": "https://github.com/Bennettxai/FounderOS"
     },
     "OpenBMB/MiniCPM-o": {
-      "best_rank": 25,
-      "appearances": 1,
-      "total_today_stars": 213,
+      "best_rank": 13,
+      "appearances": 2,
+      "total_today_stars": 575,
       "language": "Python",
       "description": "See, listen, and speak while thinking and acting.",
       "owner_avatar": "https://avatars.githubusercontent.com/u/89920203?v=4",
       "html_url": "https://github.com/OpenBMB/MiniCPM-o"
+    },
+    "tt-a1i/archify": {
+      "best_rank": 9,
+      "appearances": 1,
+      "total_today_stars": 469,
+      "language": "JavaScript",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/53142663?v=4",
+      "html_url": "https://github.com/tt-a1i/archify"
+    },
+    "KeygraphHQ/shannon": {
+      "best_rank": 10,
+      "appearances": 1,
+      "total_today_stars": 444,
+      "language": "TypeScript",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/182008209?v=4",
+      "html_url": "https://github.com/KeygraphHQ/shannon"
+    },
+    "DavidHDev/react-bits": {
+      "best_rank": 12,
+      "appearances": 1,
+      "total_today_stars": 397,
+      "language": "JavaScript",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/48634587?v=4",
+      "html_url": "https://github.com/DavidHDev/react-bits"
+    },
+    "hatchet-dev/hatchet": {
+      "best_rank": 14,
+      "appearances": 1,
+      "total_today_stars": 309,
+      "language": "Go",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/118301880?v=4",
+      "html_url": "https://github.com/hatchet-dev/hatchet"
+    },
+    "Tencent/WeKnora": {
+      "best_rank": 15,
+      "appearances": 1,
+      "total_today_stars": 278,
+      "language": "Go",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/18461506?v=4",
+      "html_url": "https://github.com/Tencent/WeKnora"
+    },
+    "FortoGraphy/prism-download-manager": {
+      "best_rank": 19,
+      "appearances": 1,
+      "total_today_stars": 215,
+      "language": "Rust",
+      "description": "Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/102880056?v=4",
+      "html_url": "https://github.com/FortoGraphy/prism-download-manager"
+    },
+    "s1dashu/quiet-md": {
+      "best_rank": 22,
+      "appearances": 1,
+      "total_today_stars": 191,
+      "language": "Rust",
+      "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/129982137?v=4",
+      "html_url": "https://github.com/s1dashu/quiet-md"
+    },
+    "NVIDIA/SkillEvaluator": {
+      "best_rank": 24,
+      "appearances": 1,
+      "total_today_stars": 177,
+      "language": "Python",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
+      "html_url": "https://github.com/NVIDIA/SkillEvaluator"
+    },
+    "jazzenchen/agent-hud-open": {
+      "best_rank": 25,
+      "appearances": 1,
+      "total_today_stars": 166,
+      "language": "Rust",
+      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/138549279?v=4",
+      "html_url": "https://github.com/jazzenchen/agent-hud-open"
     }
   }
 }
